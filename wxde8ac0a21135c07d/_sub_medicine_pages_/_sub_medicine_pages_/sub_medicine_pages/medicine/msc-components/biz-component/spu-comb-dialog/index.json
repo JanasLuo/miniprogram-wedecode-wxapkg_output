@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"header":"./header/index","spu-count":"./spu-count/index","loading-view":"../../component/base-view/loading-view/index","modal-rich":"../../component/modal-rich/modal","hudloading-view":"../../component/base-view/hudloading-view/index","cell-price-new":"../../../msc-components/biz-component/biz-product-cell/cell-price-new/index"}}

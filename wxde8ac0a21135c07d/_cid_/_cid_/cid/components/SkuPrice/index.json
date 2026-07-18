@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"standard-price":"./StandardPrice/index","hand-price":"./HandPrice/index"},"renderer":"skyline"}

@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"search-bar":"../mallv2/search-bar/search-bar","entry-hb":"../pages/components/components-cate/entry-hb/index","red-rain":"../pages/components/redRain/index"},"componentPlaceholder":{"entry-hb":"view","red-rain":"view"},"__warning__":"invalid page.json [\"componentPlaceholder\"]"}

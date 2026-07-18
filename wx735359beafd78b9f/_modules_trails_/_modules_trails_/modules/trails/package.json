@@ -1,0 +1,1 @@
+{"name":"trails","version":"1.0.0","license":"MIT","scripts":{"test":"echo \"Error: no test specified\" && exit 1"},"dependencies":{"@tencent/ec-canvas":"^0.0.1"}}

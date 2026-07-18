@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"cm-messages-entry":"../cm-messages-entry/cm-messages-entry","report":"../../packages/common-components/components/report/index","share-modal":"../../packages/common-components/components/share-modal/index"},"componentPlaceholder":{"report":"view","share-modal":"view"}}

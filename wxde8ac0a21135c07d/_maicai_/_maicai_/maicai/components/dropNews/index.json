@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"popup":"../../bitc/popup/index","count-down":"../commons/countDown/index","bitc-image":"../../bitc/image/index","sku-price":"../priceNew/index","mv-component":"../mvComp/mvComponent/index","image":"../../agent/image/index"}}

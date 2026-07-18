@@ -1,0 +1,47 @@
+$gwx_XC_60=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx_XC_60 || [];
+function gz$gwx_XC_60_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx_XC_60_1)return __WXML_GLOBAL__.ops_cached.$gwx_XC_60_1
+__WXML_GLOBAL__.ops_cached.$gwx_XC_60_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+})(__WXML_GLOBAL__.ops_cached.$gwx_XC_60_1);return __WXML_GLOBAL__.ops_cached.$gwx_XC_60_1
+}
+__WXML_GLOBAL__.ops_set.$gwx_XC_60=z;
+__WXML_GLOBAL__.ops_init.$gwx_XC_60=true;
+var x=['./pages/signform_testevent/signform_testevent.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx_XC_60_1()
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx_XC_60";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx_XC_60();	if (__vd_version_info__.delayedGwx) __wxAppCode__['pages/signform_testevent/signform_testevent.wxml'] = [$gwx_XC_60, './pages/signform_testevent/signform_testevent.wxml'];else __wxAppCode__['pages/signform_testevent/signform_testevent.wxml'] = $gwx_XC_60( './pages/signform_testevent/signform_testevent.wxml' );
+	;__wxRoute = "pages/signform_testevent/signform_testevent";__wxRouteBegin = true;__wxAppCurrentFile__="pages/signform_testevent/signform_testevent.js";define("pages/signform_testevent/signform_testevent.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";var t=getApp(),a=require("../../utils/util");Page({data:{matchId:0,xiangmu:[],test:[],subject:[]},onLoad:function(e){this.setData({matchId:e.id});var n=this;a.requestGet(t.globalData.url+"xqwl-competition/api/teamInfo/findIteminfo",{tournamentId:e.tournamentId},(function(t){n.setData({xiangmu:t.data.data})})),a.requestGet(t.globalData.url+"xqwl-integral/api/testmatchscore/findTestType",{itemId:e.id,tournamentId:e.tournamentId,matchId:"02G002V003"},(function(e){n.setData({subject:e.data.data}),a.requestGet(t.globalData.url+"xqwl-integral/api/testmatchscore/tsetSignTheTable",{itemId:"0b1c2d2870a74f3ca5910c8f956fca16-04",tournamentId:"0b1c2d2870a74f3ca5910c8f956fca16"},(function(t){n.setData({test:t.data.data})}))}))},matchTap:function(t){this.setData({matchId:t.currentTarget.dataset.id})},click:function(t){var a=t.currentTarget.dataset.tid,e=t.currentTarget.dataset.itemid,n=t.currentTarget.dataset.matchid,i=t.currentTarget.dataset.name,r=t.currentTarget.dataset.team;wx.navigateTo({url:"/pages/scoredetails_test_table/scoredetails_test_table?tid="+a+"&itemid="+e+"&matchid="+n+"&team="+r+"&name="+i})},onShareAppMessage:function(){}});
+},{isPage:true,isComponent:true,currentFile:'pages/signform_testevent/signform_testevent.js'});require("pages/signform_testevent/signform_testevent.js");

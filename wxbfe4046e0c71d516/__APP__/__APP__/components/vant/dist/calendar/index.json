@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"header":"/components/vant/dist/calendar/components/header/index","month":"/components/vant/dist/calendar/components/month/index","van-button":"/components/vant/dist/button/index","van-popup":"/components/vant/dist/popup/index","van-toast":"/components/vant/dist/toast/index"}}

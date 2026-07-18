@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"selectItem":"./selectItem/index","businessArea":"./businessArea/index","mp-dom-exposure":"../../../../components/domExposure/index","kingkong":"../kingkong/index","skeleton":"../../../../components/skeleton/index"}}

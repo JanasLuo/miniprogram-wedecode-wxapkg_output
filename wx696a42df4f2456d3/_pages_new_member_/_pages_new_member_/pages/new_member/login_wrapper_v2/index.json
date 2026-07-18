@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"maintain":"../../../components/common/maintain","ht-modal":"../../../components/modal/modal","login-phone-sms-code":"./login_phone_smscode","login-bind-phone":"./login_bind_phone"}}

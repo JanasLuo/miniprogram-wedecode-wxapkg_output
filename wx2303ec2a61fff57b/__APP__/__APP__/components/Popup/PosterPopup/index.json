@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"van-overlay":"../../../miniprogram_npm/@vant/weapp/overlay/index","painter":"/components/painter/painter","wxml-to-canvas":"../../../miniprogram_npm/wxml-to-canvas/index"}}

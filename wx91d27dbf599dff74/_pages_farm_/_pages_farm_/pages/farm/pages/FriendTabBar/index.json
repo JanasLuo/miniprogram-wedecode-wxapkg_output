@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"bottom-list":"../../components/BottomList/index","friend-list":"./friendList","time-line":"./timeline","award-result-modal":"./_modals/awardResultModal/index","del-friend-confirm-modal":"./_modals/delFriendConfirmModal/index"}}

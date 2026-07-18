@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"activity-bar":"../../pages/index/_index/party_type_modal/activity_bar","adapter-xr-empty":"../../components/common/adapterXrBtn","address-alert-confirm":"../../pages/index/_index/party_type_modal/address_alert_confirm","party-privilege-select":"../party_privilege_select/index"},"componentPlaceholder":{"party-privilege-select":"view"}}

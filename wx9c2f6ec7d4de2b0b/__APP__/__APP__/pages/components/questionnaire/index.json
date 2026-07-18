@@ -1,0 +1,1 @@
+{"navigationBarTitleText":"问卷首页","usingComponents":{"qt-radio":"./widgets/radio/index","qt-checkbox":"./widgets/checkbox/index","qt-rate":"./widgets/rate/index","qt-slider":"./widgets/slider/index","qt-input":"./widgets/input/index","qt-textarea":"./widgets/textarea/index","qt-images":"./widgets/imagePage/wrapper","modal":"../modal/modal"}}

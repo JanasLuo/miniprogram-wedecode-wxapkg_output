@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"BlueButton":"/UI/Components/Base/Buttons/Button/Button","ActivityBanner":"/Components/ActivityBanner/ActivityBanner","MemberEntry":"/Components/MemberEntry/index","MemberlevelBadge":"/Components/MemberLevelBadge/index"}}

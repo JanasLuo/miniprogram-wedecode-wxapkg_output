@@ -1,0 +1,358 @@
+$gwx42_XC_0=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx42_XC_0 || [];
+function gz$gwx42_XC_0_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx42_XC_0_1)return __WXML_GLOBAL__.ops_cached.$gwx42_XC_0_1
+__WXML_GLOBAL__.ops_cached.$gwx42_XC_0_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([a,[3,'background-color: '],[[2,'?:'],[[7],[3,'movieInfo']],[[6],[[7],[3,'movieInfo']],[3,'backgroundColor']],[1,'#222']],[3,'; height: 50vh']])
+Z([[2,'!'],[[7],[3,'loading']]])
+Z([3,'collect-ticket-page'])
+Z([3,'header-bg'])
+Z([a,z[0][1],z[0][2]])
+Z([3,'fans-message'])
+Z([3,'popup-icon'])
+Z([3,'https://p0.pipi.cn/mediaplus/fe_rock_web/cdf05c5cf8777e5c293f672151f37c98fb90d.png?imageMogr2/thumbnail/2500x2500%3E'])
+Z([a,[[6],[[7],[3,'activityInfo']],[3,'userNick']],[3,'：'],[[6],[[7],[3,'activityInfo']],[3,'greetings']]])
+Z([3,'邀您免费观影，快去报名领取吧！'])
+Z([3,'actor-avatar'])
+Z([[6],[[7],[3,'activityInfo']],[3,'celebrityAvatar']])
+Z([3,'actor-name text-ellipsis'])
+Z([a,[[6],[[7],[3,'activityInfo']],[3,'celebrityName']]])
+Z([3,'ticket-info text-ellipsis'])
+Z([a,[3,'获得'],[[6],[[7],[3,'activityInfo']],[3,'realTotalShowNum']],[3,'场影人云包场 共'],[[6],[[7],[3,'activityInfo']],[3,'ticketIssueTotalCount']],[3,'张票']])
+Z([3,'hr'])
+Z([3,'role-name-wrap'])
+Z([3,'role-name'])
+Z([3,'《'])
+Z([3,'text-ellipsis'])
+Z([a,[[6],[[7],[3,'movieInfo']],[3,'movieName']]])
+Z([3,'》'])
+Z([3,'name-desc'])
+Z([a,[[6],[[7],[3,'activityInfo']],[3,'movieNameSuffix']]])
+Z([3,'content-wrap'])
+Z([3,'status-info-wrap'])
+Z([[2,'||'],[[2,'==='],[[6],[[7],[3,'userApplyInfo']],[3,'userApplyStatus']],[1,2]],[[2,'==='],[[6],[[7],[3,'userApplyInfo']],[3,'userApplyStatus']],[1,3]]])
+Z([3,'status-icon'])
+Z([[2,'?:'],[[2,'==='],[[6],[[7],[3,'userApplyInfo']],[3,'userApplyStatus']],[1,2]],[1,'https://p0.pipi.cn/mediaplus/fe_rock_web/cdf05c5c77ee329a13c8be63933d5e755f07f.png?imageMogr2/thumbnail/2500x2500%3E'],[1,'https://p0.pipi.cn/mediaplus/fe_rock_web/cdf05c5c77ee32b786494863933d5e75baf28.png?imageMogr2/thumbnail/2500x2500%3E']])
+Z([3,'flex-center'])
+Z([[2,'&&'],[[2,'==='],[[6],[[7],[3,'userApplyInfo']],[3,'userApplyStatus']],[1,0]],[[2,'==='],[[6],[[7],[3,'activityInfo']],[3,'activityStatus']],[1,1]]])
+Z([3,'title-icon'])
+Z([3,'https://p0.pipi.cn/mediaplus/fe_rock_web/cdf05c5cf8777e6cb4b81927b951b5725dc26.png?imageMogr2/thumbnail/2500x2500%3E'])
+Z([a,[3,'title '],[[6],[[7],[3,'userApplyInfo']],[3,'userApplyClassName']]])
+Z([a,[[6],[[7],[3,'userApplyInfo']],[3,'userApplyStatusTitle']]])
+Z([3,'onTapOrderTicket'])
+Z([3,'flex-center sub-title-info'])
+Z([a,[3,'sub-title '],z[34][2]])
+Z([a,[[6],[[7],[3,'userApplyInfo']],[3,'userApplyStatusDesc']]])
+Z([[2,'==='],[[6],[[7],[3,'userApplyInfo']],[3,'userApplyStatus']],[1,2]])
+Z([3,'arrow-icon'])
+Z([1,'https://p0.pipi.cn/mediaplus/fe_rock_web/cdf05c5c77ee3214dcfa46f1a5b198aab6b24.png?imageMogr2/thumbnail/2500x2500%3E'])
+Z([3,'onTapMovie'])
+Z([3,'movie-info-wrap'])
+Z([3,'b_movie_zaab86wk_mc'])
+Z([3,'movie-img'])
+Z([[6],[[7],[3,'movieInfo']],[3,'imageUrl']])
+Z([3,'movie-info'])
+Z([3,'movie-name text-ellipsis'])
+Z([a,z[21][1]])
+Z([3,'publish-time'])
+Z([a,[[6],[[7],[3,'movieInfo']],[3,'pubDesc']]])
+Z([3,'cinema-info-list'])
+Z([[7],[3,'showList']])
+Z([3,'showId'])
+Z([3,'cinema-info-card'])
+Z([3,'onTapCinema'])
+Z([[6],[[7],[3,'item']],[3,'cinemaId']])
+Z([3,'b_movie_z86qelv4_mc'])
+Z([3,'cinema-name text-ellipsis'])
+Z([a,[[2,'||'],[[6],[[7],[3,'item']],[3,'cinemaName']],[1,'']]])
+Z([3,'flex-row-center common-font hall-info'])
+Z([3,'hall-name text-ellipsis'])
+Z([a,[[2,'||'],[[6],[[7],[3,'item']],[3,'address']],[1,'']]])
+Z([3,'distance'])
+Z([a,[[2,'||'],[[6],[[7],[3,'item']],[3,'distance']],[1,'']]])
+Z([3,'flex-row-center'])
+Z([3,'common-font'])
+Z([a,[3,'放映时间 '],[[2,'||'],[[6],[[7],[3,'item']],[3,'showTimeDesc']],[1,'']]])
+Z([3,'showApplication'])
+Z([a,[3,'ticket-btn '],[[2,'&&'],[[2,'!'],[[6],[[7],[3,'item']],[3,'buttonIsClick']]],[1,'disabled-btn']]])
+Z([[6],[[7],[3,'item']],[3,'buttonIsClick']])
+Z([[6],[[7],[3,'item']],[3,'showId']])
+Z([a,[[6],[[7],[3,'item']],[3,'buttonDesc']]])
+Z([[7],[3,'isShowApplication']])
+Z([3,'application'])
+Z([3,'remarks-box'])
+Z([3,'closeApplication'])
+Z([3,'close-btn'])
+Z([3,'b_movie_3fjk9vg7_mc'])
+Z([3,'https://p0.pipi.cn/mediaplus/fe_rock_web/cdf05c5c77e77e801477e192d435bbd482a95.png?imageMogr2/thumbnail/2500x2500%3E'])
+Z([3,'title'])
+Z([3,'填写报名信息'])
+Z([3,'onRemarksInput'])
+Z([3,'input'])
+Z([3,'填写领票申请信息，更易领到票哦'])
+Z([3,'color: rgba(153, 153, 153, 0.6);'])
+Z([3,'text'])
+Z([[7],[3,'remarksInput']])
+Z([3,'submitApply'])
+Z([3,'submit'])
+Z([3,'b_movie_51okl84g_mc'])
+Z([a,[3,'opacity: '],[[2,'&&'],[[7],[3,'remarksInput']],[1,1]]])
+Z([3,'提交'])
+Z([3,'submitEmpty'])
+Z([3,'submit-empty'])
+Z([3,'b_movie_azx447ue_mc'])
+Z([3,'暂不填写，直接提交'])
+Z([3,'initData'])
+Z([3,'抱歉，好像迷路了'])
+Z([[6],[[7],[3,'exception']],[3,'type']])
+Z(z[101])
+})(__WXML_GLOBAL__.ops_cached.$gwx42_XC_0_1);return __WXML_GLOBAL__.ops_cached.$gwx42_XC_0_1
+}
+__WXML_GLOBAL__.ops_set.$gwx42_XC_0=z;
+__WXML_GLOBAL__.ops_init.$gwx42_XC_0=true;
+var x=['./pages/xuanfa/celebrity/collect-ticket.wxml','/footer.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx42_XC_0_1()
+var oJ=e_[x[0]].j
+var lK=_n('view')
+_rz(z,lK,'style',0,e,s,gg)
+var aL=_v()
+_(lK,aL)
+if(_oz(z,1,e,s,gg)){aL.wxVkey=1
+var tM=_n('view')
+_rz(z,tM,'class',2,e,s,gg)
+var bO=_mz(z,'view',['class',3,'style',1],[],e,s,gg)
+var oP=_n('view')
+_rz(z,oP,'class',5,e,s,gg)
+var xQ=_mz(z,'image',['class',6,'src',1],[],e,s,gg)
+_(oP,xQ)
+var oR=_n('text')
+var fS=_oz(z,8,e,s,gg)
+_(oR,fS)
+_(oP,oR)
+var cT=_n('text')
+var hU=_oz(z,9,e,s,gg)
+_(cT,hU)
+_(oP,cT)
+_(bO,oP)
+var oV=_n('view')
+_rz(z,oV,'class',10,e,s,gg)
+var cW=_n('image')
+_rz(z,cW,'src',11,e,s,gg)
+_(oV,cW)
+_(bO,oV)
+var oX=_n('view')
+_rz(z,oX,'class',12,e,s,gg)
+var lY=_oz(z,13,e,s,gg)
+_(oX,lY)
+_(bO,oX)
+var aZ=_n('view')
+_rz(z,aZ,'class',14,e,s,gg)
+var t1=_oz(z,15,e,s,gg)
+_(aZ,t1)
+_(bO,aZ)
+var e2=_n('view')
+_rz(z,e2,'class',16,e,s,gg)
+_(bO,e2)
+var b3=_n('view')
+_rz(z,b3,'class',17,e,s,gg)
+var o4=_n('view')
+_rz(z,o4,'class',18,e,s,gg)
+var x5=_oz(z,19,e,s,gg)
+_(o4,x5)
+var o6=_n('view')
+_rz(z,o6,'class',20,e,s,gg)
+var f7=_oz(z,21,e,s,gg)
+_(o6,f7)
+_(o4,o6)
+var c8=_oz(z,22,e,s,gg)
+_(o4,c8)
+_(b3,o4)
+var h9=_n('view')
+_rz(z,h9,'class',23,e,s,gg)
+var o0=_oz(z,24,e,s,gg)
+_(h9,o0)
+_(b3,h9)
+_(bO,b3)
+_(tM,bO)
+var cAB=_n('view')
+_rz(z,cAB,'class',25,e,s,gg)
+var oBB=_n('view')
+_rz(z,oBB,'class',26,e,s,gg)
+var lCB=_v()
+_(oBB,lCB)
+if(_oz(z,27,e,s,gg)){lCB.wxVkey=1
+var aDB=_mz(z,'image',['class',28,'src',1],[],e,s,gg)
+_(lCB,aDB)
+}
+var tEB=_n('view')
+_rz(z,tEB,'class',30,e,s,gg)
+var eFB=_v()
+_(tEB,eFB)
+if(_oz(z,31,e,s,gg)){eFB.wxVkey=1
+var bGB=_mz(z,'image',['class',32,'src',1],[],e,s,gg)
+_(eFB,bGB)
+}
+var oHB=_n('text')
+_rz(z,oHB,'class',34,e,s,gg)
+var xIB=_oz(z,35,e,s,gg)
+_(oHB,xIB)
+_(tEB,oHB)
+eFB.wxXCkey=1
+_(oBB,tEB)
+var oJB=_mz(z,'view',['bindtap',36,'class',1],[],e,s,gg)
+var cLB=_n('text')
+_rz(z,cLB,'class',38,e,s,gg)
+var hMB=_oz(z,39,e,s,gg)
+_(cLB,hMB)
+_(oJB,cLB)
+var fKB=_v()
+_(oJB,fKB)
+if(_oz(z,40,e,s,gg)){fKB.wxVkey=1
+var oNB=_mz(z,'image',['class',41,'src',1],[],e,s,gg)
+_(fKB,oNB)
+}
+fKB.wxXCkey=1
+_(oBB,oJB)
+lCB.wxXCkey=1
+_(cAB,oBB)
+var cOB=_mz(z,'view',['bindtap',43,'class',1,'data-val_bid',2],[],e,s,gg)
+var oPB=_mz(z,'image',['class',46,'src',1],[],e,s,gg)
+_(cOB,oPB)
+var lQB=_n('view')
+_rz(z,lQB,'class',48,e,s,gg)
+var aRB=_n('view')
+_rz(z,aRB,'class',49,e,s,gg)
+var tSB=_oz(z,50,e,s,gg)
+_(aRB,tSB)
+_(lQB,aRB)
+var eTB=_n('view')
+_rz(z,eTB,'class',51,e,s,gg)
+var bUB=_oz(z,52,e,s,gg)
+_(eTB,bUB)
+_(lQB,eTB)
+_(cOB,lQB)
+_(cAB,cOB)
+var oVB=_n('view')
+_rz(z,oVB,'class',53,e,s,gg)
+var xWB=_v()
+_(oVB,xWB)
+var oXB=function(cZB,fYB,h1B,gg){
+var c3B=_n('view')
+_rz(z,c3B,'class',56,cZB,fYB,gg)
+var o4B=_mz(z,'view',['bindtap',57,'data-id',1,'data-val_bid',2],[],cZB,fYB,gg)
+var l5B=_n('view')
+_rz(z,l5B,'class',60,cZB,fYB,gg)
+var a6B=_oz(z,61,cZB,fYB,gg)
+_(l5B,a6B)
+_(o4B,l5B)
+var t7B=_n('view')
+_rz(z,t7B,'class',62,cZB,fYB,gg)
+var e8B=_n('view')
+_rz(z,e8B,'class',63,cZB,fYB,gg)
+var b9B=_oz(z,64,cZB,fYB,gg)
+_(e8B,b9B)
+_(t7B,e8B)
+var o0B=_n('view')
+_rz(z,o0B,'class',65,cZB,fYB,gg)
+var xAC=_oz(z,66,cZB,fYB,gg)
+_(o0B,xAC)
+_(t7B,o0B)
+_(o4B,t7B)
+_(c3B,o4B)
+var oBC=_n('view')
+_rz(z,oBC,'class',67,cZB,fYB,gg)
+var fCC=_n('view')
+_rz(z,fCC,'class',68,cZB,fYB,gg)
+var cDC=_oz(z,69,cZB,fYB,gg)
+_(fCC,cDC)
+_(oBC,fCC)
+var hEC=_mz(z,'button',['bindtap',70,'class',1,'data-click',2,'data-id',3],[],cZB,fYB,gg)
+var oFC=_oz(z,74,cZB,fYB,gg)
+_(hEC,oFC)
+_(oBC,hEC)
+_(c3B,oBC)
+_(h1B,c3B)
+return h1B
+}
+xWB.wxXCkey=2
+_2z(z,54,oXB,e,s,gg,xWB,'item','index','showId')
+_(cAB,oVB)
+_(tM,cAB)
+var eN=_v()
+_(tM,eN)
+if(_oz(z,75,e,s,gg)){eN.wxVkey=1
+var cGC=_n('view')
+_rz(z,cGC,'class',76,e,s,gg)
+var oHC=_n('view')
+_rz(z,oHC,'class',77,e,s,gg)
+var lIC=_mz(z,'image',['bindtap',78,'class',1,'data-val_bid',2,'src',3],[],e,s,gg)
+_(oHC,lIC)
+var aJC=_n('view')
+_rz(z,aJC,'class',82,e,s,gg)
+var tKC=_oz(z,83,e,s,gg)
+_(aJC,tKC)
+_(oHC,aJC)
+var eLC=_mz(z,'input',['bindinput',84,'class',1,'placeholder',2,'placeholderStyle',3,'type',4,'value',5],[],e,s,gg)
+_(oHC,eLC)
+var bMC=_mz(z,'view',['bindtap',90,'class',1,'data-val_bid',2,'style',3],[],e,s,gg)
+var oNC=_oz(z,94,e,s,gg)
+_(bMC,oNC)
+_(oHC,bMC)
+var xOC=_mz(z,'view',['bindtap',95,'class',1,'data-val_bid',2],[],e,s,gg)
+var oPC=_oz(z,98,e,s,gg)
+_(xOC,oPC)
+_(oHC,xOC)
+_(cGC,oHC)
+_(eN,cGC)
+}
+eN.wxXCkey=1
+_(aL,tM)
+}
+aL.wxXCkey=1
+_(r,lK)
+var fQC=_mz(z,'exception',['bindrefresh',99,'errMsg',1,'type',2,'visible',3],[],e,s,gg)
+_(r,fQC)
+_ic(x[1],e_,x[0],e,s,r,gg);
+oJ.pop()
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[x[1]]}
+if(path&&e_[path]){
+outerGlobal.__wxml_comp_version__=0.02
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx42_XC_0";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+if(typeof(outerGlobal.__webview_engine_version__)!='undefined'&&outerGlobal.__webview_engine_version__+1e-6>=0.02+1e-6&&outerGlobal.__mergeData__)
+{
+env=outerGlobal.__mergeData__(env,dd);
+}
+try{
+main(env,{},root,global);
+_tsd(root)
+if(typeof(outerGlobal.__webview_engine_version__)=='undefined'|| outerGlobal.__webview_engine_version__+1e-6<0.01+1e-6){return _ev(root);}
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx42_XC_0();	if (__vd_version_info__.delayedGwx) __wxAppCode__['pages/xuanfa/celebrity/collect-ticket.wxml'] = [$gwx42_XC_0, './pages/xuanfa/celebrity/collect-ticket.wxml'];else __wxAppCode__['pages/xuanfa/celebrity/collect-ticket.wxml'] = $gwx42_XC_0( './pages/xuanfa/celebrity/collect-ticket.wxml' );
+	
+var noCss=typeof __vd_version_info__!=='undefined'&&__vd_version_info__.noCss===true;if(!noCss){__wxAppCode__['pages/xuanfa/celebrity/collect-ticket.wxss'] = setCssToHead(["@font-face{font-family:YOUSHEhaoshenti;font-style:normal;font-weight:400;src:url(https://obj.pipi.cn/festatic/common/media/1704964576991-YSHaoShenTi.ttf)}\n.",[1],"collect-ticket-page{display:-webkit-flex;display:flex;-webkit-flex:1;flex:1;-webkit-flex-direction:column;flex-direction:column}\n.",[1],"collect-ticket-page .",[1],"header-bg{padding-bottom:",[0,60],";width:100%}\n.",[1],"collect-ticket-page .",[1],"header-bg,.",[1],"collect-ticket-page .",[1],"header-bg .",[1],"fans-message{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}\n.",[1],"collect-ticket-page .",[1],"header-bg .",[1],"fans-message{background:rgba(255,250,214,.1);border-radius:",[0,16],";box-sizing:border-box;color:#fff;font-family:YOUSHEhaoshenti;font-size:",[0,28],";font-weight:400;-webkit-justify-content:center;justify-content:center;letter-spacing:",[0,-1.4],";line-height:",[0,44],";margin-top:",[0,30],";min-height:",[0,128],";padding:",[0,20]," 0;position:relative;text-align:center;width:",[0,710],"}\n.",[1],"collect-ticket-page .",[1],"header-bg .",[1],"fans-message .",[1],"popup-icon{bottom:",[0,-15],";height:",[0,15],";left:50%;position:absolute;-webkit-transform:translateX(-50%);transform:translateX(-50%);width:",[0,50],"}\n.",[1],"collect-ticket-page .",[1],"header-bg .",[1],"actor-avatar{border:1px solid rgba(255,214,169,.6);border-radius:50%;box-sizing:border-box;height:",[0,120],";margin-top:",[0,25],";width:",[0,120],"}\n.",[1],"collect-ticket-page .",[1],"header-bg .",[1],"actor-avatar wx-image{border-radius:50%;height:100%;width:100%}\n.",[1],"collect-ticket-page .",[1],"header-bg .",[1],"actor-name{color:#fffad6;font-family:YOUSHEhaoshenti;font-size:",[0,44],";font-weight:400;height:",[0,52],";letter-spacing:0;line-height:",[0,52],";margin-top:",[0,10],";text-align:center;width:",[0,710],"}\n.",[1],"collect-ticket-page .",[1],"header-bg .",[1],"ticket-info{color:#fffad6;font-family:YOUSHEhaoshenti;font-size:",[0,32],";font-weight:400;height:",[0,50],";letter-spacing:",[0,-1.6],";line-height:",[0,50],";margin-top:",[0,8],";text-align:center;width:",[0,710],"}\n.",[1],"collect-ticket-page .",[1],"header-bg .",[1],"hr{background-image:linear-gradient(90deg,rgba(255,250,214,0),#fffad6 51%,rgba(255,248,209,0));height:",[0,1],";margin-top:",[0,8],";opacity:.4;width:",[0,435],"}\n.",[1],"collect-ticket-page .",[1],"header-bg .",[1],"role-name-wrap{-webkit-align-items:center;align-items:center;color:#fffad6;display:-webkit-flex;display:flex;font-family:YOUSHEhaoshenti;font-size:",[0,24],";font-weight:400;height:",[0,32],";-webkit-justify-content:center;justify-content:center;letter-spacing:",[0,-1.2],";line-height:",[0,32],";margin-top:",[0,11],";width:",[0,710],"}\n.",[1],"collect-ticket-page .",[1],"header-bg .",[1],"role-name-wrap .",[1],"role-name{display:contents;white-space:pre}\n.",[1],"collect-ticket-page .",[1],"header-bg .",[1],"role-name-wrap .",[1],"name-desc{white-space:nowrap}\n.",[1],"collect-ticket-page .",[1],"content-wrap{background-image:linear-gradient(179deg,#fff 29%,#f5f5f5 47%);border-radius:",[0,30]," ",[0,30]," 0 0;box-sizing:border-box;display:-webkit-flex;display:flex;-webkit-flex:1;flex:1;-webkit-flex-direction:column;flex-direction:column;margin-top:",[0,-30],";padding:0 ",[0,20]," env(safe-area-inset-bottom);width:100%}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"status-info-wrap{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;padding:",[0,40]," 0;position:relative}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"status-info-wrap .",[1],"status-icon{border-top-right-radius:",[0,30],";height:",[0,120],";position:absolute;right:",[0,-20],";top:0;width:",[0,120],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"status-info-wrap .",[1],"flex-center{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"status-info-wrap .",[1],"title{color:#222;font-family:PingFangSC-Medium;font-size:",[0,36],";font-weight:500;letter-spacing:0;line-height:",[0,44],";text-align:center}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"status-info-wrap .",[1],"title-icon{height:",[0,28],";margin-right:",[0,8],";width:",[0,24],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"status-info-wrap .",[1],"sub-title-info{margin-top:",[0,12],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"status-info-wrap .",[1],"sub-title{color:#666;font-family:PingFangSC-Regular;font-size:",[0,24],";font-weight:400;letter-spacing:0;line-height:",[0,32],";text-align:right}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"status-info-wrap .",[1],"red-status{color:#f1303d}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"status-info-wrap .",[1],"arrow-icon{height:",[0,18],";margin-left:",[0,6],";width:",[0,12],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"movie-info-wrap{-webkit-align-items:center;align-items:center;background:#fff2f5;border-radius:",[0,16],";display:-webkit-flex;display:flex;padding:",[0,20],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"movie-info-wrap .",[1],"movie-img{border:",[0,1]," solid hsla(0,0%,100%,.1);border-radius:",[0,6],";height:",[0,80],";min-width:",[0,58],";width:",[0,58],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"movie-info-wrap .",[1],"movie-info{margin-left:",[0,12],";max-width:",[0,600],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"movie-info-wrap .",[1],"movie-info .",[1],"movie-name{color:#222;font-family:PingFangSC-Medium;font-size:",[0,26],";font-weight:500;line-height:",[0,32],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"movie-info-wrap .",[1],"movie-info .",[1],"publish-time{color:#333;font-family:PingFangSC-Regular;font-size:",[0,22],";font-weight:400;line-height:",[0,26],";margin-top:",[0,10],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"cinema-info-list{margin-top:",[0,20],";padding-bottom:",[0,60],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"cinema-info-list .",[1],"cinema-info-card{background:#fff;border-radius:",[0,16],";margin-bottom:",[0,20],";padding:",[0,30],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"cinema-info-list .",[1],"cinema-info-card .",[1],"cinema-name{color:#222;font-family:PingFangSC-Medium;font-size:",[0,30],";font-weight:500;line-height:",[0,38],";max-width:",[0,650],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"cinema-info-list .",[1],"cinema-info-card .",[1],"flex-row-center{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"cinema-info-list .",[1],"cinema-info-card .",[1],"common-font{color:#666;font-family:PingFangSC-Regular;font-size:",[0,24],";font-weight:400;line-height:",[0,32],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"cinema-info-list .",[1],"cinema-info-card .",[1],"hall-info{margin:",[0,10]," 0 ",[0,30],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"cinema-info-list .",[1],"cinema-info-card .",[1],"hall-info .",[1],"hall-name{width:",[0,500],"}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"cinema-info-list .",[1],"cinema-info-card .",[1],"ticket-btn{background:#eb0029!important;border-radius:",[0,24],";color:#fff;font-family:PingFangSC-Medium;font-size:",[0,24],";font-weight:500;height:",[0,48],";line-height:",[0,48],";margin:0;min-width:",[0,144],";text-align:center}\n.",[1],"collect-ticket-page .",[1],"content-wrap .",[1],"cinema-info-list .",[1],"cinema-info-card .",[1],"disabled-btn{opacity:.4}\n.",[1],"collect-ticket-page .",[1],"application{background:rgba(0,0,0,.5);height:100%;left:0;position:fixed;top:0;width:100%;z-index:30}\n.",[1],"collect-ticket-page .",[1],"application .",[1],"remarks-box{background:#fff;border-radius:",[0,30],";box-sizing:border-box;left:50%;padding:",[0,60]," ",[0,30]," ",[0,30],";position:absolute;text-align:center;top:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);width:",[0,630],"}\n.",[1],"collect-ticket-page .",[1],"application .",[1],"remarks-box .",[1],"close-btn{height:",[0,44],";position:absolute;right:",[0,30],";top:",[0,30],";width:",[0,44],"}\n.",[1],"collect-ticket-page .",[1],"application .",[1],"remarks-box .",[1],"title{color:#222;font-family:PingFangSC-Medium;font-size:",[0,36],";font-weight:500;line-height:",[0,44],";margin-bottom:",[0,30],"}\n.",[1],"collect-ticket-page .",[1],"application .",[1],"remarks-box .",[1],"input{background:#f8f8f8;border-radius:10px;box-sizing:border-box;height:",[0,88],";margin-bottom:",[0,60],";padding-left:",[0,20],";text-align:left;width:100%}\n.",[1],"collect-ticket-page .",[1],"application .",[1],"remarks-box .",[1],"input::-webkit-input-placeholder{color:#999}\n.",[1],"collect-ticket-page .",[1],"application .",[1],"remarks-box .",[1],"input::placeholder{color:#999}\n.",[1],"collect-ticket-page .",[1],"application .",[1],"remarks-box .",[1],"submit{background:#eb0029;border-radius:",[0,45],";color:#fff;font-family:PingFangSC-Regular;font-size:",[0,28],";height:",[0,80],";line-height:",[0,80],";opacity:.4;width:100%}\n.",[1],"collect-ticket-page .",[1],"application .",[1],"remarks-box .",[1],"submit-empty{color:#222;font-size:",[0,28],";font-weight:400;line-height:",[0,34],";margin:",[0,30]," auto auto;text-align:center}\n",],"Some selectors are not allowed in component wxss, including tag name selectors, ID selectors, and attribute selectors.(./pages/xuanfa/celebrity/collect-ticket.wxss:1:1344)",{path:"./pages/xuanfa/celebrity/collect-ticket.wxss"});
+}

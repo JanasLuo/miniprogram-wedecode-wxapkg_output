@@ -1,0 +1,65 @@
+$gwx7_XC_1=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx7_XC_1 || [];
+function gz$gwx7_XC_1_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx7_XC_1_1)return __WXML_GLOBAL__.ops_cached.$gwx7_XC_1_1
+__WXML_GLOBAL__.ops_cached.$gwx7_XC_1_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([3,'bindCancelDateRegisterDate'])
+Z([3,'bindDateChangeRegisterDate'])
+Z([3,'content'])
+Z([[7],[3,'custom1']])
+Z([3,''])
+Z([3,'year'])
+Z([3,'date'])
+Z([3,'registerDate'])
+Z(z[4])
+Z([[6],[[7],[3,'memeberInfo']],[3,'registerDate']])
+Z([[2,'!'],[[6],[[7],[3,'memeberInfo']],[3,'registerDate']]])
+})(__WXML_GLOBAL__.ops_cached.$gwx7_XC_1_1);return __WXML_GLOBAL__.ops_cached.$gwx7_XC_1_1
+}
+__WXML_GLOBAL__.ops_set.$gwx7_XC_1=z;
+__WXML_GLOBAL__.ops_init.$gwx7_XC_1=true;
+var x=['./partner/pages/Applyuniversity/Applyuniversity.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx7_XC_1_1()
+var xC=_mz(z,'picker',['bindcancel',0,'bindchange',1,'class',1,'customItem',2,'end',3,'fields',4,'mode',5,'name',6,'start',7,'value',8],[],e,s,gg)
+var oD=_v()
+_(xC,oD)
+if(_oz(z,10,e,s,gg)){oD.wxVkey=1
+}
+oD.wxXCkey=1
+_(r,xC)
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx7_XC_1";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx7_XC_1();	if (__vd_version_info__.delayedGwx) __wxAppCode__['partner/pages/Applyuniversity/Applyuniversity.wxml'] = [$gwx7_XC_1, './partner/pages/Applyuniversity/Applyuniversity.wxml'];else __wxAppCode__['partner/pages/Applyuniversity/Applyuniversity.wxml'] = $gwx7_XC_1( './partner/pages/Applyuniversity/Applyuniversity.wxml' );
+	;__wxRoute = "partner/pages/Applyuniversity/Applyuniversity";__wxRouteBegin = true;__wxAppCurrentFile__="partner/pages/Applyuniversity/Applyuniversity.js";define("partner/pages/Applyuniversity/Applyuniversity.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";var e=require("../../../@babel/runtime/helpers/defineProperty"),t=getApp(),n=require("../../../utils/util.js");Page({data:{arrySex:[{id:1,value:"男"},{id:2,value:"女"}],arryIdType:["居民身份证","港澳台居民往来内地通行证","护照","其他"],isCanChangeAvatar:!0,region:[],selectRegion:0,customItem:"全部",memeberInfo:{},from:"",joinClub:!0,proviList:["北京","安徽","福建","广东","广西","重庆","贵州","甘肃","河北","吉林","黑龙江","江苏","江西","河南","湖北","湖南","海南","山西","内蒙古","辽宁","上海","山东","四川","陕西","青海","宁夏","天津","浙江","云南","西藏","新疆","其他"],option1:["","居民身份证","港澳台居民往来内地通行证","护照","其他"],option2:["","2.0级别及以下","2.5级别","3.0级别","3.5级别","4.0级别","4.5级别","5.0级别","5.5级别","6.0级别及以上"],option3:["","业余","一级运动员","二级运动员","三级运动员","运动健将","国际级运动健将"],option4:["","专科","本科","硕士","博士","博士后",""],index1:0,index2:0,index3:0,index4:0},onLoad:function(e){var a=this;t.getOpenid().then((function(o){200==o.status?(a.setData({openId:wx.getStorageSync("openId")}),console.log("openId = ",a.data.openId)):console.log(o.data),n.requestGet(t.globalData.url+"tp-base/api/customermemberinfo/getMyUniversityInfo",{wxOpenid:wx.getStorageSync("openId"),vendorId:e.partnerId},(function(e){200==e.data.code&&a.setData({memeberInfo:e.data.data,index4:e.data.data.education,index2:e.data.data.tennisLevel,region:e.data.data.province,index3:e.data.data.playerLevel,joinClub:!1})}))}));var o=!0,i=wx.getSystemInfoSync().SDKVersion;o=n.compareVersion(i,"2.21.2")>=0;var l=e.from;a=this;this.setData({isCanChangeAvatar:o,openId:wx.getStorageSync("openId"),from:l,vendorId:e.partnerId})},getUserProfile:function(e){console.log("getUserProfile");var t=this;wx.getUserProfile({desc:"使用微信的个人信息",lang:"zh_CN",success:function(e){console.log(e);var n=t.data.userInfo;n.nickName=e.userInfo.nickName,n.avatarUrl=e.userInfo.avatarUrl,t.setData({userInfo:n}),console.log(e.userInfo.avatarUrl)}})},getPhoneNumber:function(e){var a=this,o=wx.getSystemInfoSync().SDKVersion;n.compareVersion(o,"2.19.2")>=0?n.requestGet(t.globalData.url+"tp-base/api/getPhoneNumber",{code:e.detail.code},(function(e){console.log(e);var t=a.data.memeberInfo,n=e.data.phone_info;n&&n.phoneNumber&&(t.mobile=n.phoneNumber,a.setData({memeberInfo:t}))})):(wx.showModal({title:"提示",content:"当前微信版本过低，无法使用该功能，请升级到最新微信版本后重试。"}),console.log(e.detail.code))},saveMemmber:function(){var e=this.data.memeberInfo;if(null!=e&&null!=e.name&&""!=e.name)if(e.name.length>255)wx.showModal({title:"提示",content:"姓名应少于255个字符",showCancel:!1,success:function(e){if(e.confirm)console.log("用户点击确定");else if(e.cancel)return}});else if(null!=e&&null!=e.idNumber&&""!=e.idNumber)if(null!=e&&null!=e.sex&&""!=e.sex)if(null!=e&&null!=e.province&&""!=e.province)if(null!=e&&null!=e.college&&""!=e.college)if(e.college.length>255)wx.showModal({title:"提示",content:"院系应少于255个字符",showCancel:!1,success:function(e){if(e.confirm)console.log("用户点击确定");else if(e.cancel)return}});else if(null!=e&&null!=e.mobile&&""!=e.mobile)if(null!=e&&null!=e.registerDate&&""!=e.registerDate)if(null!=e&&null!=e.tennisLevel&&""!=e.tennisLevel)if(null!=e&&null!=e.education&&""!=e.education)if(null!=this.data.bannerUrl&&""!=this.data.bannerUrl){e.photoUrl=this.data.bannerUrl;var a=wx.getStorageSync("openId"),o=wx.getStorageSync("unionid");e.wxOpenid=a,e.wxUnionid=o,e.vendorId=this.data.vendorId,e.cuataStatus=1,console.info(e);n.post(t.globalData.url+"tp-base/api/customermemberinfo/saveMyCuataMember",this.data.memeberInfo,(function(e){200==e.data.code?(wx.showToast({title:"申请成功",icon:"none"}),wx.navigateBack({delta:0})):wx.showToast({title:"申请失败",icon:"none"})})),1==this.data.joinClub&&n.posts(t.globalData.url+"xqwl-club/api/memberinfo/applyToJoin",{clubId:e.vendorId,openId:e.wxOpenid,joinType:"APPLY"})}else wx.showModal({title:"提示",content:"请选您上传相关证明照片",showCancel:!1,success:function(e){if(e.confirm)console.log("用户点击确定");else if(e.cancel)return}});else wx.showModal({title:"提示",content:"请选您的学历",showCancel:!1,success:function(e){if(e.confirm)console.log("用户点击确定");else if(e.cancel)return}});else wx.showModal({title:"提示",content:"请选择网球水平",showCancel:!1,success:function(e){if(e.confirm)console.log("用户点击确定");else if(e.cancel)return}});else wx.showModal({title:"提示",content:"请您输入入学日期",showCancel:!1,success:function(e){if(e.confirm)console.log("用户点击确定");else if(e.cancel)return}});else wx.showModal({title:"提示",content:"请您输入电话",showCancel:!1,success:function(e){if(e.confirm)console.log("用户点击确定");else if(e.cancel)return}});else wx.showModal({title:"提示",content:"请您输入所在院系",showCancel:!1,success:function(e){if(e.confirm)console.log("用户点击确定");else if(e.cancel)return}});else wx.showModal({title:"提示",content:"请您选择所在地区",showCancel:!1,success:function(e){if(e.confirm)console.log("用户点击确定");else if(e.cancel)return}});else wx.showModal({title:"提示",content:"请您选择性别",showCancel:!1,success:function(e){if(e.confirm)console.log("用户点击确定");else if(e.cancel)return}});else wx.showModal({title:"提示",content:"请您输入身份证号",showCancel:!1,success:function(e){if(e.confirm)console.log("用户点击确定");else if(e.cancel)return}});else wx.showModal({title:"提示",content:"请您输入姓名",showCancel:!1,success:function(e){if(e.confirm)console.log("用户点击确定");else if(e.cancel)return}})},bindCancelDateRegisterDate:function(e){var t=this.data.memeberInfo;console.log("picker发送选择改变，携带值为",e.detail.value),t.registerDate="",this.setData({memeberInfo:t})},bindDateChangeRegisterDate:function(e){var t=this.data.memeberInfo;console.log("picker发送选择改变，携带值为",e.detail.value),t.registerDate=e.detail.value,this.setData({memeberInfo:t})},bindcancelRegion:function(e){var t=this.data.memeberInfo;t.province="",t.city="",t.district="",this.setData({region:null,memeberInfo:t})},bindRegionChange:function(e){console.log("picker发送选择改变，携带值为",e.detail.value);var t=this.data.memeberInfo;t.province=e.detail.value[0],t.city=e.detail.value[1],t.district=e.detail.value[2],this.setData({region:e.detail.value,memeberInfo:t})},bindDateChangeIdType:function(e){console.log("picker发送选择改变，携带值为",e.detail.value);var t=this.data.userInfo;t.idType=this.data.arryIdType[e.detail.value],this.setData({userInfo:t})},radioChange:function(e){var t=e.detail.value,n=this.data.memeberInfo;e.currentTarget.id;n.sex=t,this.setData({memeberInfo:n})},bindcancel2:function(e){var t=this.data.memeberInfo;t.tennisLevel="",t.tennisLevelStr="",this.setData({memeberInfo:t}),console.info(this.data.memeberInfo)},bindchange2:function(e){var t=e.detail.value,n=this.data.memeberInfo;e.currentTarget.id;n.tennisLevel=t,n.tennisLevelStr=this.data.option2[t],this.setData({memeberInfo:n,index2:t})},bindcancel3:function(e){var t=this.data.memeberInfo;e.currentTarget.id;t.playerLevel="",t.tennisLevelStr="",this.setData({memeberInfo:t,index2:null})},bindchange3:function(e){var t=e.detail.value,n=this.data.memeberInfo;e.currentTarget.id;n.playerLevel=t,n.playerLevelStr=this.data.option3[t],this.setData({memeberInfo:n,index3:t})},bindcancel4:function(e){var t=this.data.memeberInfo;e.currentTarget.id;t.education="",t.educationStr="",this.setData({memeberInfo:t,index3:null})},bindchange4:function(e){var t=e.detail.value,n=this.data.memeberInfo;e.currentTarget.id;n.education=t,n.educationStr=this.data.option4[t],this.setData({memeberInfo:n,index4:t})},bindchange5:function(e){var t=e.detail.value,n=this.data.memeberInfo;e.currentTarget.id;n.speciality=t,this.setData({memeberInfo:n})},bindchange6:function(e){var t=e.detail.value,n=this.data.memeberInfo;e.currentTarget.id;n.graduationCertificateNumber=t,this.setData({memeberInfo:n})},bindchange7:function(e){var t=e.detail.value,n=this.data.memeberInfo;e.currentTarget.id;n.idNumber=t,this.setData({memeberInfo:n})},editProfile:function(e){console.info(this.data.memeberInfo);var t=e.detail.value,n=this.data.memeberInfo;"memberRealName"==e.currentTarget.id?n.name=t:n.college=t,this.setData({memeberInfo:n})},onShow:function(){},moreOperation:function(){var t=this;wx.showActionSheet({itemList:["居民身份证","户口簿","港澳台居民往来内地通行证"],success:function(n){var a="opt_menu{"+n.tapIndex+"]";t.setData(e({},a,!0)),1==n.tapIndex&&wx.showToast({title:"收藏成功",icon:"none"})}})},clickme:function(){this.showModal()},showModal:function(){var e=wx.createAnimation({duration:200,timingFunction:"linear",delay:0});this.animation=e,e.translateY(300).step(),this.setData({animationData:e.export(),showModalStatus:!0}),setTimeout(function(){e.translateY(0).step(),this.setData({animationData:e.export()})}.bind(this),200)},hideModal:function(){var e=wx.createAnimation({duration:200,timingFunction:"linear",delay:0});this.animation=e,e.translateY(300).step(),this.setData({animationData:e.export()}),setTimeout(function(){e.translateY(0).step(),this.setData({animationData:e.export(),showModalStatus:!1})}.bind(this),200)},bindchange0:function(e){this.setData({mobile:e.detail.value})},bindchange1:function(e){this.setData({index1:e.detail.value})},upLoadPic:function(n){var a=this;wx.chooseImage({count:1,sizeType:["original","compressed"],sourceType:["album","camera"],success:function(n){wx.showToast({title:"正在上传...",icon:"loading",mask:!0,duration:500}),wx.uploadFile({url:t.globalData.url+"blade-resource/oss/endpoint/check-put-file?basepath=system&width=500&height=400",filePath:n.tempFiles[0].path,name:"file",header:e({"Content-Type":"multipart/form-data"},"Content-Type","application/json"),success:function(e){var t=JSON.parse(e.data);400===t.code?wx.showToast({title:e.msg,icon:"none",duration:2e3}):a.setData({bannerUrl:t.data.link})}})}})}});
+},{isPage:true,isComponent:true,currentFile:'partner/pages/Applyuniversity/Applyuniversity.js'});require("partner/pages/Applyuniversity/Applyuniversity.js");

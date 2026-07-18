@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"new-common-modal":"../../components/NewCommonModal/index","skeleton":"../../components/Skeleton/index","error-retry-view":"../../components/ErrorRetryView/index","water-list":"./waterList/waterList","user-list":"./userList/userList"}}

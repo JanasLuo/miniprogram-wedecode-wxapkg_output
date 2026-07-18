@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"cdb-button":"../CdbButton/CdbButton","custom-modal":"../customModal/customModal","navigation-bar":"../navigationBar/navigationBar","choice-battery-dialog":"./choiceBatteryDialog","confirm-modal-new":"../customModal/confirmModalNew"}}

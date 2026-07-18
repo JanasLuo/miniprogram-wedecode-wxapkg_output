@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 18.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="图层_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 710 375" enable-background="new 0 0 710 375" xml:space="preserve">
+<g>
+	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="377.8457" y1="14.2616" x2="344.2039" y2="253.6355">
+		<stop  offset="0" style="stop-color:#00254E"/>
+		<stop  offset="0.1368" style="stop-color:#004188"/>
+		<stop  offset="0.2219" style="stop-color:#114D90;stop-opacity:0.9014"/>
+		<stop  offset="0.3898" style="stop-color:#3C6EA4;stop-opacity:0.7069"/>
+		<stop  offset="0.6245" style="stop-color:#82A2C5;stop-opacity:0.4351"/>
+		<stop  offset="0.914" style="stop-color:#E1E9F1;stop-opacity:9.966183e-02"/>
+		<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+	</linearGradient>
+	<rect x="0" fill="url(#SVGID_1_)" width="710" height="353.1"/>
+</g>
+<radialGradient id="SVGID_2_" cx="839.5963" cy="-1581.3624" r="161.3369" gradientTransform="matrix(-2.0393 -1.818422e-03 -1.511443e-03 1.6918 1862.5338 2781.7964)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<path opacity="0.7" fill="url(#SVGID_2_)" d="M-199.3,104.6C-199.4,267.8-42,400.2,152.4,400.4s352.1-132,352.3-295.2
+	S347.4-190.4,153-190.6S-199.1-58.6-199.3,104.6z"/>
+<radialGradient id="SVGID_3_" cx="788.077" cy="-1596.8514" r="168.0889" gradientTransform="matrix(-3.1493 -5.958277e-03 -3.399478e-03 1.797 3195.5049 2958.7776)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#00254E"/>
+	<stop  offset="0.4195" style="stop-color:#004188"/>
+	<stop  offset="0.4767" style="stop-color:#114D90;stop-opacity:0.9014"/>
+	<stop  offset="0.5896" style="stop-color:#3C6EA4;stop-opacity:0.7069"/>
+	<stop  offset="0.7474" style="stop-color:#82A2C5;stop-opacity:0.4351"/>
+	<stop  offset="0.9421" style="stop-color:#E1E9F1;stop-opacity:9.966183e-02"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<path opacity="0.4" fill="url(#SVGID_3_)" d="M175.4,83.4c-0.3,177.7,242.8,322.3,543,322.8s543.8-143.1,544.2-320.8
+	c0.3-177.7-242.8-322.3-543-322.8C419.4-237.9,175.8-94.3,175.4,83.4z"/>
+</svg>

@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"app-navbar":"/tool-package/components/app-navbar/index","channel-notice":"../channel-notice/index","channel-replay":"../channel-replay/index","channel-living":"../channel-living/index","interactive-forward":"/component/interactive/forward/index"}}

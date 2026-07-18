@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"popup":"../../../../../components/popup/popup","controlled-textarea":"../../../../async-packages/common-comps/components/controlled-textarea/controlled-textarea","svg":"/components/svg/svg","toast":"/components/toast/toast"},"componentPlaceholder":{"controlled-textarea":"view"}}

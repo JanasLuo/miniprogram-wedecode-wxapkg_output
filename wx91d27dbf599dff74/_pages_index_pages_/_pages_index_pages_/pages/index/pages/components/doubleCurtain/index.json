@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"login-bind-layer":"/pages/common-components/bind-layer/bind-layer","modal-feedback":"/pages/common-components/modalFeedBack/index","modal-box":"/pages/common-components/modal/index"},"componentPlaceholder":{"login-bind-layer":"view","modal-feedback":"view","modal-box":"view"},"__warning__":"invalid page.json [\"componentPlaceholder\"]"}

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 18.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="图层_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 710 375" enable-background="new 0 0 710 375" xml:space="preserve">
+<g>
+	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="377.8111" y1="14.2623" x2="344.1693" y2="253.6362">
+		<stop  offset="0" style="stop-color:#00254E"/>
+		<stop  offset="0.1368" style="stop-color:#004188"/>
+		<stop  offset="0.2219" style="stop-color:#114D90;stop-opacity:0.9014"/>
+		<stop  offset="0.3898" style="stop-color:#3C6EA4;stop-opacity:0.7069"/>
+		<stop  offset="0.6245" style="stop-color:#82A2C5;stop-opacity:0.4351"/>
+		<stop  offset="0.914" style="stop-color:#E1E9F1;stop-opacity:9.966183e-02"/>
+		<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+	</linearGradient>
+	<rect x="0" y="0" fill="url(#SVGID_1_)" width="710" height="353.1"/>
+</g>
+<radialGradient id="SVGID_2_" cx="839.6133" cy="-1581.3622" r="161.3369" gradientTransform="matrix(-2.0393 -1.818422e-03 -1.511443e-03 1.6918 1862.5338 2781.7966)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<path opacity="0.7" fill="url(#SVGID_2_)" d="M-199.3,104.6C-199.5,267.8-42,400.2,152.4,400.4s352.1-132,352.3-295.2
+	C504.8-58,347.3-190.4,152.9-190.6S-199.2-58.6-199.3,104.6z"/>
+<radialGradient id="SVGID_3_" cx="788.088" cy="-1596.8512" r="168.0889" gradientTransform="matrix(-3.1493 -5.958277e-03 -3.399478e-03 1.797 3195.5049 2958.7778)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#00254E"/>
+	<stop  offset="0.4195" style="stop-color:#004188"/>
+	<stop  offset="0.4767" style="stop-color:#114D90;stop-opacity:0.9014"/>
+	<stop  offset="0.5896" style="stop-color:#3C6EA4;stop-opacity:0.7069"/>
+	<stop  offset="0.7474" style="stop-color:#82A2C5;stop-opacity:0.4351"/>
+	<stop  offset="0.9421" style="stop-color:#E1E9F1;stop-opacity:9.966183e-02"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<path opacity="0.4" fill="url(#SVGID_3_)" d="M175.4,83.4c-0.3,177.7,242.8,322.3,543,322.8s543.8-143.1,544.2-320.8
+	s-242.8-322.3-543-322.8C419.4-237.9,175.7-94.3,175.4,83.4z"/>
+<radialGradient id="SVGID_4_" cx="74.0912" cy="5637.5186" r="90.9767" gradientTransform="matrix(0.8706 0 0 0.1389 11.1986 -764.0346)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<ellipse opacity="0.4" fill="url(#SVGID_4_)" cx="75.7" cy="19.1" rx="84.7" ry="13"/>
+<radialGradient id="SVGID_5_" cx="-32.8186" cy="2116.8118" r="90.9767" gradientTransform="matrix(0.8037 0 0 0.2918 33.6009 -582.214)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<ellipse opacity="0.3" fill="url(#SVGID_5_)" cx="7.2" cy="35.4" rx="78.2" ry="27.3"/>
+<radialGradient id="SVGID_6_" cx="-110.5179" cy="2938.3457" r="77.1188" gradientTransform="matrix(-0.6625 0 0 0.175 321.7597 -495.2213)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<ellipse opacity="0.2" fill="url(#SVGID_6_)" cx="395" cy="19.1" rx="54.7" ry="13.9"/>
+<radialGradient id="SVGID_7_" cx="5.6676" cy="3223.2957" r="70.9867" gradientTransform="matrix(-0.6577 0 0 0.2197 662.7523 -623.7803)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<ellipse opacity="0.2" fill="url(#SVGID_7_)" cx="659" cy="84.5" rx="49.9" ry="16.1"/>
+<radialGradient id="SVGID_8_" cx="-177.6243" cy="2983.1726" r="77.1188" gradientTransform="matrix(-0.6625 0 0 0.175 321.7597 -490.0466)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<ellipse opacity="0.2" fill="url(#SVGID_8_)" cx="439.4" cy="32.2" rx="54.7" ry="13.9"/>
+<radialGradient id="SVGID_9_" cx="-444.795" cy="2977.7803" r="77.1188" gradientTransform="matrix(-0.8859 0 0 0.175 162.0799 -490.669)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<ellipse opacity="0.2" fill="url(#SVGID_9_)" cx="556.1" cy="30.6" rx="73.1" ry="13.9"/>
+<radialGradient id="SVGID_10_" cx="-284.3746" cy="1847.8175" r="70.9867" gradientTransform="matrix(-1.0422 0 0 0.3146 333.9293 -545.9404)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<ellipse opacity="0.3" fill="url(#SVGID_10_)" cx="630.3" cy="35.4" rx="79.1" ry="23"/>
+<radialGradient id="SVGID_11_" cx="-357.6695" cy="4827.8682" r="77.1188" gradientTransform="matrix(-0.5293 0 0 0.1329 519.9079 -560.6788)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<ellipse opacity="0.2" fill="url(#SVGID_11_)" cx="709.2" cy="81.1" rx="43.7" ry="10.6"/>
+<radialGradient id="SVGID_12_" cx="-351.4733" cy="4770.1875" r="77.1188" gradientTransform="matrix(-0.5958 0 0 0.1329 430.42 -565.7355)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0"/>
+</radialGradient>
+<ellipse opacity="0.2" fill="url(#SVGID_12_)" cx="639.8" cy="68.4" rx="49.2" ry="10.6"/>
+</svg>

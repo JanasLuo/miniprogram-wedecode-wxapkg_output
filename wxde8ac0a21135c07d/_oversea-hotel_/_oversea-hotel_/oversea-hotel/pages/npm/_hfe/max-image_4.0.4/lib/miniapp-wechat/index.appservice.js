@@ -1,0 +1,57 @@
+$gwx52_XC_62=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx52_XC_62 || [];
+function gz$gwx52_XC_62_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx52_XC_62_1)return __WXML_GLOBAL__.ops_cached.$gwx52_XC_62_1
+__WXML_GLOBAL__.ops_cached.$gwx52_XC_62_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([3,'onError'])
+Z([3,'onLoad'])
+Z([3,'onTap'])
+Z([[7],[3,'className']])
+Z([[2,'||'],[[7],[3,'lazyLoad']],[[2,'==='],[[7],[3,'loading']],[1,'lazy']]])
+Z([[7],[3,'imageMode']])
+Z([[7],[3,'imageUrl']])
+Z([[7],[3,'style']])
+})(__WXML_GLOBAL__.ops_cached.$gwx52_XC_62_1);return __WXML_GLOBAL__.ops_cached.$gwx52_XC_62_1
+}
+__WXML_GLOBAL__.ops_set.$gwx52_XC_62=z;
+__WXML_GLOBAL__.ops_init.$gwx52_XC_62=true;
+var x=['./oversea-hotel/pages/npm/_hfe/max-image_4.0.4/lib/miniapp-wechat/index.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx52_XC_62_1()
+var fMN=_mz(z,'image',['binderror',0,'bindload',1,'bindtap',1,'class',2,'lazyLoad',3,'mode',4,'src',5,'style',6],[],e,s,gg)
+_(r,fMN)
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx52_XC_62";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx52_XC_62();	if (__vd_version_info__.delayedGwx) __wxAppCode__['oversea-hotel/pages/npm/_hfe/max-image_4.0.4/lib/miniapp-wechat/index.wxml'] = [$gwx52_XC_62, './oversea-hotel/pages/npm/_hfe/max-image_4.0.4/lib/miniapp-wechat/index.wxml'];else __wxAppCode__['oversea-hotel/pages/npm/_hfe/max-image_4.0.4/lib/miniapp-wechat/index.wxml'] = $gwx52_XC_62( './oversea-hotel/pages/npm/_hfe/max-image_4.0.4/lib/miniapp-wechat/index.wxml' );
+	;__wxRoute = "oversea-hotel/pages/npm/_hfe/max-image_4.0.4/lib/miniapp-wechat/index";__wxRouteBegin = true;__wxAppCurrentFile__="oversea-hotel/pages/npm/_hfe/max-image_4.0.4/lib/miniapp-wechat/index.js";define("oversea-hotel/pages/npm/_hfe/max-image_4.0.4/lib/miniapp-wechat/index.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";var e=require("../../../../_babel/runtime_7.18.3/helpers/interopRequireDefault.js")(require("./fmtEvent")),t=require("../../../../_hfe/max-universal-component-adapter_0.0.9/lib/index.js");Component({data:{style:"",imageUrl:"",imageMode:"aspectFill",imageLoadStatus:!1},properties:{className:{type:String,value:""},styleSheet:{type:String,value:""},resizeMode:{type:String,value:"stretch"},source:{type:Object,value:{uri:""}},lazyLoad:{type:Boolean,value:!1},loading:{type:String,value:"eager"},fallbackSource:{type:Object,value:{uri:""}}},lifetimes:{attached:function(){this.initImage(),this.initImageMode()}},observers:{"styleSheet, source":function(){this.initImage()},resizeMode:function(){this.initImageMode()}},options:{styleIsolation:"apply-shared"},methods:{onError:function(i){var r=(0,e.default)(this.properties,i),a=(0,t.unifyEvent)(r,"onError");this.triggerEvent("onError",a.detail),this&&this.properties&&this.properties.fallbackSource&&this.properties.fallbackSource.uri&&this.setData({imageUrl:this.properties.fallbackSource.uri})},onLoad:function(i){var r=(0,e.default)(this.properties,i),a=(0,t.unifyEvent)(r,"onLoad");this.triggerEvent("onLoad",a.detail),this.setData({imageLoadStatus:!0})},onTap:function(t){var i=(0,e.default)(this.properties,t);this.triggerEvent("onClick",i.detail)},initImageMode:function(){var e;switch(this.properties.resizeMode){case"cover":e="aspectFill";break;case"contain":e="aspectFit";break;case"stretch":e="scaleToFill"}this.setData({imageMode:e})},initImage:function(){var e=this.properties.source||{},t=e.uri,i=e.width,r=void 0===i?null:i,a=e.height,s=void 0===a?null:a,o=this.properties.styleSheet||"";r&&(o+="width:"+r+"px;"),s&&(o+="height:"+s+"px;"),this.setData({style:o,imageUrl:t})}}});
+},{isPage:false,isComponent:true,currentFile:'oversea-hotel/pages/npm/_hfe/max-image_4.0.4/lib/miniapp-wechat/index.js'});require("oversea-hotel/pages/npm/_hfe/max-image_4.0.4/lib/miniapp-wechat/index.js");

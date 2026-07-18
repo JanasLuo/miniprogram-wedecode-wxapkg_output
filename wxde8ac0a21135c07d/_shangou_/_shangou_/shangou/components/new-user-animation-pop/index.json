@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"time-count":"../time-count/index","modal":"../modal/modal","toast":"../toast/toast","error":"../error/error","loading":"../loading/loading","action-sheet":"../action_sheet/action_sheet"},"componentPlaceholder":{"modal":"view","toast":"view","error":"view","loading":"view","action-sheet":"view"}}

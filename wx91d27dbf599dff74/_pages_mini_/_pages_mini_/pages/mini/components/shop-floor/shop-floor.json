@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"price":"../price/price","coupon":"../coupon/coupon","shop-header":"../shop-header/shop-header","product-card":"../product-card/product-card"}}

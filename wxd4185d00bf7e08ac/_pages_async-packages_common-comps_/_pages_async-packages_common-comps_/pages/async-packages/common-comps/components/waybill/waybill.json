@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"self-send-qrcode-dialog":"../self-send-qrcode-dialog/self-send-qrcode-dialog","highlight":"../highlight/highlight","svg":"/components/svg/svg","toast":"/components/toast/toast"},"componentPlaceholder":{"highlight":"view"},"externalClasses":["last-waybill"],"__warning__":"invalid page.json [\"externalClasses\"]"}

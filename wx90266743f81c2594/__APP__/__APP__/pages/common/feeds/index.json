@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"participants-summary":"../participants-summary/participants-summary","status-label":"../../index/components/status-label/index","simple-video":"./simple-video/index","floating-bubbles-anim":"../../../packages/puzzle/components/floating-bubbles-anim/floating-bubbles-anim"},"componentPlaceholder":{"floating-bubbles-anim":"view"}}

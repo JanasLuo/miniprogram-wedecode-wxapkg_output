@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"bind-main":"./components/bind-main/bind-main","bind-alert":"./components/bind-alert/bind-alert","bind-modal":"./components/bind-modal/bind-modal","bind-header":"./components/bind-header/bind-header","bind-loading":"./components/bind-loading/bind-loading","switch-account":"./components/switch-account/switch-account"}}

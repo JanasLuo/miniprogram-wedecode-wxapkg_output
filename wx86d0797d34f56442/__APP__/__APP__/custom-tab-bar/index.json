@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"van-tabbar":"../miniprogram_npm/@vant/weapp/tabbar/index","van-tabbar-item":"../miniprogram_npm/@vant/weapp/tabbar-item/index","topBar":"../components/topBar/index","serviceCard":"/components/serviceCard/index","loading":"/components/loading/index"}}

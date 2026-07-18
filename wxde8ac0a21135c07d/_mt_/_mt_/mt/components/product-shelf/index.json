@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"productShelf":"../../../dz-async/components/gnc/entry/index","placeholder":"../../../index/components/component-placeholder/index","group-list":"../grouping-list/index","wedding-product-shelf":"../../../dz-async/wedding-product-shelf/index"},"componentPlaceholder":{"wedding-product-shelf":"placeholder","productShelf":"placeholder"}}

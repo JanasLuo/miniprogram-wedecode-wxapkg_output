@@ -1,0 +1,125 @@
+$gwx2_XC_0=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx2_XC_0 || [];
+function gz$gwx2_XC_0_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx2_XC_0_1)return __WXML_GLOBAL__.ops_cached.$gwx2_XC_0_1
+__WXML_GLOBAL__.ops_cached.$gwx2_XC_0_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([3,'container data-v-7c6d777a'])
+Z([[7],[3,'originalConsume']])
+Z([3,'__e'])
+Z([3,'activity-user-view data-v-7c6d777a'])
+Z([[4],[[5],[[4],[[5],[[5],[1,'tap']],[[4],[[5],[[4],[[5],[1,'gotoUsers']]]]]]]]])
+Z([[6],[[7],[3,'$root']],[3,'g0']])
+Z([[6],[[7],[3,'activityDetail']],[3,'activityOrganizationMembers']])
+Z(z[2])
+Z([3,'activity-info-view data-v-7c6d777a'])
+Z(z[4])
+Z([3,'margin-top:20rpx;'])
+Z([3,'__l'])
+Z([3,'data-v-7c6d777a'])
+Z([3,'margin-left:20rpx;margin-right:20rpx;'])
+Z([3,'1141f8cc-1'])
+Z([[7],[3,'templateContentAttention']])
+Z(z[11])
+Z(z[12])
+Z(z[13])
+Z([3,'1141f8cc-2'])
+Z([[7],[3,'templateContentDeclare']])
+Z(z[11])
+Z(z[12])
+Z(z[13])
+Z([3,'1141f8cc-3'])
+Z([[7],[3,'templateContentTips']])
+Z(z[11])
+Z(z[12])
+Z(z[13])
+Z([3,'1141f8cc-4'])
+})(__WXML_GLOBAL__.ops_cached.$gwx2_XC_0_1);return __WXML_GLOBAL__.ops_cached.$gwx2_XC_0_1
+}
+__WXML_GLOBAL__.ops_set.$gwx2_XC_0=z;
+__WXML_GLOBAL__.ops_init.$gwx2_XC_0=true;
+var x=['./pages/activity/activity_detail.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx2_XC_0_1()
+var oB=_n('view')
+_rz(z,oB,'class',0,e,s,gg)
+var xC=_v()
+_(oB,xC)
+if(_oz(z,1,e,s,gg)){xC.wxVkey=1
+}
+var hG=_mz(z,'view',['bindtap',2,'class',1,'data-event-opts',2],[],e,s,gg)
+var oH=_v()
+_(hG,oH)
+if(_oz(z,5,e,s,gg)){oH.wxVkey=1
+}
+var cI=_v()
+_(hG,cI)
+if(_oz(z,6,e,s,gg)){cI.wxVkey=1
+}
+oH.wxXCkey=1
+cI.wxXCkey=1
+_(oB,hG)
+var oJ=_mz(z,'view',['bindtap',7,'class',1,'data-event-opts',2,'style',3],[],e,s,gg)
+var lK=_mz(z,'view-line',['bind:__l',11,'class',1,'style',2,'vueId',3],[],e,s,gg)
+_(oJ,lK)
+_(oB,oJ)
+var oD=_v()
+_(oB,oD)
+if(_oz(z,15,e,s,gg)){oD.wxVkey=1
+var aL=_mz(z,'view-line',['bind:__l',16,'class',1,'style',2,'vueId',3],[],e,s,gg)
+_(oD,aL)
+}
+var fE=_v()
+_(oB,fE)
+if(_oz(z,20,e,s,gg)){fE.wxVkey=1
+var tM=_mz(z,'view-line',['bind:__l',21,'class',1,'style',2,'vueId',3],[],e,s,gg)
+_(fE,tM)
+}
+var cF=_v()
+_(oB,cF)
+if(_oz(z,25,e,s,gg)){cF.wxVkey=1
+var eN=_mz(z,'view-line',['bind:__l',26,'class',1,'style',2,'vueId',3],[],e,s,gg)
+_(cF,eN)
+}
+xC.wxXCkey=1
+oD.wxXCkey=1
+oD.wxXCkey=3
+fE.wxXCkey=1
+fE.wxXCkey=3
+cF.wxXCkey=1
+cF.wxXCkey=3
+_(r,oB)
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx2_XC_0";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx2_XC_0();	if (__vd_version_info__.delayedGwx) __wxAppCode__['pages/activity/activity_detail.wxml'] = [$gwx2_XC_0, './pages/activity/activity_detail.wxml'];else __wxAppCode__['pages/activity/activity_detail.wxml'] = $gwx2_XC_0( './pages/activity/activity_detail.wxml' );
+	;__wxRoute = "pages/activity/activity_detail";__wxRouteBegin = true;__wxAppCurrentFile__="pages/activity/activity_detail.js";define("pages/activity/activity_detail.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";(global.webpackJsonp=global.webpackJsonp||[]).push([["pages/activity/activity_detail"],{11:function(t,i,a){a.r(i);var e=a(12);for(var n in e)["default"].indexOf(n)<0&&function(t){a.d(i,t,(function(){return e[t]}))}(n);a(34);var o=a(36),c=Object(o.default)(e.default,void 0,void 0,!1,null,null,null,!1,void 0,void 0);c.options.__file="App.vue",i.default=c.exports},12:function(t,i,a){a.r(i);var e=a(13),n=a.n(e);for(var o in e)["default"].indexOf(o)<0&&function(t){a.d(i,t,(function(){return e[t]}))}(o);i.default=n.a},13:function(t,i,a){(function(t,e){Object.defineProperty(i,"__esModule",{value:!0}),i.default=void 0,o(a(14));var n=o(a(16));function o(t){return t&&t.__esModule?t:{default:t}}var c={data:function(){},onLaunch:function(){if(t.canIUse("getUpdateManager")){var i=t.getUpdateManager();i.onCheckForUpdate((function(a){a.hasUpdate&&(i.onUpdateReady((function(){t.showModal({title:"更新提示",content:"新版本已经准备好，是否重启应用？",success:function(t){t.confirm&&i.applyUpdate()}})})),i.onUpdateFailed((function(){t.showModal({title:"已经有新版本",content:"新版本已经上线，请您删除当前小程序，重新搜索打开"})})))}))}else t.showModal({title:"提示",content:"当前微信版本过低，无法使用该功能，请升级到最新微信版本后重试"});e.addInterceptor("navigateTo",{invoke:function(i){console.log("----------invoke------------"),console.log(i);var a=getApp().globalData.userInfo;if(a){var e=a.member;if(e&&"1"==e.delFlag)return t.showModal({title:"账号提示",content:"检测你的账号异常，无法正常使用",success:function(t){t.confirm&&n.default.redirectTo("/pages/login")}}),!1}return!0},success:function(t){},fail:function(t){console.log("interceptor-fail",t)},complete:function(t){console.log("interceptor-complete",t)}});try{e.getLocale("zh-Hans")}catch(t){}},onShow:function(){e.getStorageSync("phone")&&(this.globalData.loginPhone=e.getStorageSync("phone")),e.getStorageSync("UserInfo")&&(this.globalData.userInfo=e.getStorageSync("UserInfo")),e.getStorageSync("token")&&(this.globalData.token=e.getStorageSync("token")),e.getStorageSync("getConed")&&e.setStorageSync("getConed","0"),e.getStorageSync("sonGetConed")&&e.setStorageSync("sonGetConed","0"),console.log("App Show:"+JSON.stringify(this.globalData)),e.setStorageSync("remind_close",!1),e.removeStorageSync("message_dot")},onHide:function(){console.log("App Hide")},globalData:{loginPhone:"",userInfo:"",token:"",showLicense:!1,locationInfo:{latitude:0,longitude:0,time:0},photoInfo:"",needRequestSubscribeOrder:!1,template:""}};i.default=c}).call(this,a(1).default,a(2).default)},339:function(t,i,a){(function(t,i){a(6),a(7),n(a(5));var e=n(a(340));function n(t){return t&&t.__esModule?t:{default:t}}t.__webpack_require_UNI_MP_PLUGIN__=a,i(e.default)}).call(this,a(1).default,a(2).createPage)},34:function(t,i,a){a.r(i);var e=a(35),n=a.n(e);for(var o in e)["default"].indexOf(o)<0&&function(t){a.d(i,t,(function(){return e[t]}))}(o);i.default=n.a},340:function(t,i,a){a.r(i);var e=a(341),n=a(343);for(var o in n)["default"].indexOf(o)<0&&function(t){a.d(i,t,(function(){return n[t]}))}(o);a(345);var c=a(36),r=Object(c.default)(n.default,e.render,e.staticRenderFns,!1,null,"7c6d777a",null,!1,e.components,void 0);r.options.__file="pages/activity/activity_detail.vue",i.default=r.exports},341:function(t,i,a){a.r(i);var e=a(342);a.d(i,"render",(function(){return e.render})),a.d(i,"staticRenderFns",(function(){return e.staticRenderFns})),a.d(i,"recyclableRender",(function(){return e.recyclableRender})),a.d(i,"components",(function(){return e.components}))},342:function(t,i,a){var e;a.r(i),a.d(i,"render",(function(){return n})),a.d(i,"staticRenderFns",(function(){return c})),a.d(i,"recyclableRender",(function(){return o})),a.d(i,"components",(function(){return e}));try{e={viewLine:function(){return a.e("components/view-line/view-line").then(a.bind(null,445))}}}catch(t){if(-1===t.message.indexOf("Cannot find module")||-1===t.message.indexOf(".vue"))throw t;console.error(t.message),console.error("1. 排查组件名称拼写是否正确"),console.error("2. 排查组件是否符合 easycom 规范，文档：https://uniapp.dcloud.net.cn/collocation/pages?id=easycom"),console.error("3. 若组件不符合 easycom 规范，需手动引入，并在 components 中注册该组件")}var n=function(){var t=this,i=(t.$createElement,t._self._c,t.images1&&t.images1.length>0);t._isMounted||(t.e0=function(i){return t.$u.throttle(t.hanlerPlay,1e3)}),t.$mp.data=Object.assign({},{$root:{g0:i}})},o=!1,c=[];n._withStripped=!0},343:function(t,i,a){a.r(i);var e=a(344),n=a.n(e);for(var o in e)["default"].indexOf(o)<0&&function(t){a.d(i,t,(function(){return e[t]}))}(o);i.default=n.a},344:function(t,i,a){(function(t){Object.defineProperty(i,"__esModule",{value:!0}),i.default=void 0;var e,n,o=r(a(16)),c=r(a(14));function r(t){return t&&t.__esModule?t:{default:t}}function s(t,i,a){return i in t?Object.defineProperty(t,i,{value:a,enumerable:!0,configurable:!0,writable:!0}):t[i]=a,t}var l=!1,u={data:function(){return{activityDetail:"",clubInfo:"",activityId:"",orderInfoId:"",wxOrderNo:"",buttonBack:!1,isClub:!1,status:"",subscribe:!1,templateContentAttention:"",templateContentDeclare:"",templateContentTips:""}},onShareAppMessage:function(t){return"button"===t.from&&console.log(t.target),this.activityDetail&&this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.activityName?{title:this.activityDetail.activityOrganization.activityName,path:"/pages/activity/activity_detail?share=true&activityId="+this.activityDetail.activityOrganization.id,imageUrl:this.shareImage()}:""},onShareTimeline:function(){return this.activityDetail&&this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.activityName?{title:this.activityDetail.activityOrganization.activityName,path:"/pages/activity/activity_detail?share=true&activityId="+this.activityDetail.activityOrganization.id,imageUrl:this.shareImage()}:""},onReady:function(){},computed:(e={images1:function(){var t=[];try{this.activityDetail.activityOrganizationMembers&&this.activityDetail.activityOrganizationMembers.length>0&&((t=t.concat(this.activityDetail.activityOrganizationMembers)).length>6&&(t=t.slice(0,6)))}catch(t){}return t||[]},votesNumber:function(){var t=0;if(this.activityDetail){if(!this.activityDetail.activityOrganizationMembers||0==this.activityDetail.activityOrganizationMembers.length)return 0;try{this.activityDetail.activityOrganizationMembers.forEach((function(i){i.userJoinNum&&"string"==typeof i.userJoinNum&&(i.userJoinNum=Number(i.userJoinNum)),t+=i.userJoinNum||1}))}catch(t){}return t}return""},distance:function(){var t=getApp().globalData.locationInfo;if(console.log(t),null!=t&&0!=t.latitude&&0!=t.longitude&&this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.activityLoc){var i=this.activityDetail.activityOrganization.activityLoc.split(",");if(2==i.length){var a=i[0],e=i[1],n=o.default.getDistance(t.latitude,t.longitude,e,a);return console.log("----------------------"+n),n}}return"--"},statusBorderColor:function(){if(this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.activityStatus){if(1==this.activityDetail.activityOrganization.activityStatus)return"1rpx solid #00CC66";if(3==this.activityDetail.activityOrganization.activityStatus)return"1rpx solid #F96400"}return"1rpx solid #0A0348"},statusColor:function(){if(this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.activityStatus){if(1==this.activityDetail.activityOrganization.activityStatus)return"#24fe05";if(3==this.activityDetail.activityOrganization.activityStatus)return"#F96400"}return"#0A0348"},activityStatusText:function(){return this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.activityStatus?1==this.activityDetail.activityOrganization.activityStatus?"报名中":2==this.activityDetail.activityOrganization.activityStatus?"已截止":3==this.activityDetail.activityOrganization.activityStatus?"进行中":4==this.activityDetail.activityOrganization.activityStatus?"已结束":5==this.activityDetail.activityOrganization.activityStatus?"已取消":"未更新":"未更新"},allConsume:function(){return(this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.personConsume||0).toFixed(2).toString()},originalConsume:function(){return this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.originalConsume&&this.activityDetail.activityOrganization.originalConsume!=this.activityDetail.activityOrganization.personConsume?this.activityDetail.activityOrganization.originalConsume.toFixed(2).toString():""},consumeStart:function(){var t=(this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.personConsume||0).toFixed(2).toString();return"".concat(t.split(".")[0])},consumeEnd:function(){var t=(this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.personConsume||0).toFixed(2).toString();return".".concat(t.split(".")[1])},userImages:function(){var t=[];return this.activityDetail&&this.activityDetail.activityOrganizationMembers&&this.activityDetail.activityOrganizationMembers.length>0&&(t=this.activityDetail.activityOrganizationMembers.length>6?this.activityDetail.activityOrganizationMembers.slice(0,6):this.activityDetail.activityOrganizationMembers),console.log(JSON.stringify(t)),t||[]},coverImage:function(){return this.activityDetail&&this.activityDetail.activityOrganizationAlbums&&this.activityDetail.activityOrganizationAlbums.length>0?this.activityDetail.activityOrganizationAlbums[0].activityImg||"./static/default_activity.jpg":""},contentImages:function(){var t=[];return this.activityDetail&&this.activityDetail.activityOrganizationAlbums&&this.activityDetail.activityOrganizationAlbums.length>1&&(t=this.activityDetail.activityOrganizationAlbums.slice(1)),console.log(JSON.stringify(t)),t||[]},canUpHand:function(){if(this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.activityStatus&&1==this.activityDetail.activityOrganization.activityStatus){if(!this.status)return"1";if(1==this.status)return"1"}return""},canNotic:function(){return this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.activityStatus&&(1==this.activityDetail.activityOrganization.activityStatus||2==this.activityDetail.activityOrganization.activityStatus)?"1":""},orderStatusText:function(){return 2==this.status?"已支付":3==this.status?"已取消":4==this.status?"退款中":5==this.status?"已退款":""}},s(e,"activityStatusText",(function(){return this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.activityStatus?1==this.activityDetail.activityOrganization.activityStatus?"报名中":2==this.activityDetail.activityOrganization.activityStatus?"报名已截止":3==this.activityDetail.activityOrganization.activityStatus?"活动进行中":4==this.activityDetail.activityOrganization.activityStatus?"活动结束":5==this.activityDetail.activityOrganization.activityStatus?"活动取消":"状态未更新":"状态未更新"})),s(e,"changeTime",(function(){if(this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.activityTime){if(19==this.activityDetail.activityOrganization.activityTime.length||16==this.activityDetail.activityOrganization.activityTime.length){var t=new Date(this.activityDetail.activityOrganization.activityTime.replace(/-/g,"/")),i=this.activityDetail.activityOrganization.activityTime.substr(11,5),a=t.getTime()+6e4*(this.activityDetail.activityOrganization.activityDuring||0),e=o.default.dateformat("H:i",a),n=["周日","周一","周二","周三","周四","周五","周六"][t.getDay()],c=o.default.dateformat("m月d日",t.getTime());return"".concat(c," ").concat(n," ").concat(i," - ").concat(e)}return this.activityDetail.activityOrganization.activityTime}return"-"})),e),onLoad:function(t){n=this,this.activityId=t.activityId,this.buttonBack=t.buttonBack||!1,this.status=t.status,this.orderInfoId=t.orderId,this.wxOrderNo=t.wxOrderNo,this.subscribe=t.subscribe||!1,this.subscribe&&(getApp().globalData.needRequestSubscribeOrder=!0),console.log("--------"+getApp().globalData.needRequestSubscribeOrder)},onUnload:function(){this.subscribe&&(getApp().globalData.needRequestSubscribeOrder=!1)},onHide:function(){l=!1,console.log("--------1 "+getApp().globalData.needRequestSubscribeOrder)},onShow:function(){n=this,l=!0,o.default.userHasLogin()&&(this.getActivityDetail(),t.getStorageSync("IsClubUser")?this.isClub=!0:this.isClub=!1,this.getActivityTemplate())},onPullDownRefresh:function(){console.log("refresh"),setTimeout((function(){n.getActivityDetail(),t.stopPullDownRefresh()}),1e3)},methods:{getActivityTemplate:function(){var t=this;c.default.getActivityTemplate().then((function(i){200==i.data.code&&i.data.data&&(t.templateContentAttention=i.data.data.templateContentAttention,t.templateContentDeclare=i.data.data.templateContentDeclare,t.templateContentTips=i.data.data.templateContentTips)}))},requestSubscribeMessage:function(){getApp().globalData.needRequestSubscribeOrder=!1,t.requestSubscribeMessage({tmplIds:["osuew4ISNY3kHX6z9CZFpjF7__kRgiFnoepiP3DK3kw","nfZucYXOjHMBUF0mc2WbBws0x4_F0MYu8ZkyBermhts"],success:function(t){},fail:function(t,i){console.log(t)},complete:function(){}})},getUserInfo:function(){var i=this;c.default.getUserInfo().then((function(a){var e=a.data;console.log("获取用户信息："+JSON.stringify(e)),200==e.code&&(t.setStorageSync("UserInfo",e.data),getApp().globalData.userInfo=e.data,getApp().globalData.userInfo.member&&t.setStorageSync("wxInfo",{nickName:getApp().globalData.userInfo.member.wxNickname,avatarUrl:getApp().globalData.userInfo.member.wxAvatar}),i.getClubInfo(),i.orderInfoId||i.getOrderInfo())}))},showClub:function(){this.clubInfo.club&&this.clubInfo.club.userId&&o.default.navigateTo("/pages/club/club_detail?accountId="+this.clubInfo.club.userId+"&clubBg="+this.clubInfo.club.clubBg)},shareImage:function(){return this.activityDetail&&this.activityDetail.activityOrganizationAlbums&&this.activityDetail.activityOrganizationAlbums.length>0&&this.activityDetail.activityOrganizationAlbums[0].activityImg||"../../static/sport-share.jpg"},showWx:function(){var i=this;this.clubInfo.club&&this.clubInfo.club.clubWechat&&t.showModal({title:"俱乐部微信号",content:this.clubInfo.club.clubWechat,cancelText:"取消",cancelColor:"#333333",confirmText:"复制",confirmColor:"#FF5838",success:function(a){a.confirm&&t.setClipboardData({data:i.clubInfo.club.clubWechat,success:function(){console.log("success")}})}})},showPhone:function(){this.clubInfo.club&&this.clubInfo.club.clubPhone&&t.makePhoneCall({phoneNumber:this.clubInfo.club.clubPhone,success:function(t){console.log("拨打电话成功",t)},fail:function(t){console.log("拨打电话失败","err")}})},gotoUsers:function(){this.activityDetail&&this.activityDetail.activityOrganizationMembers&&this.activityDetail.activityOrganizationMembers.length>0&&o.default.navigateTo("/pages/activity/activity_users?items="+encodeURIComponent(JSON.stringify(this.activityDetail.activityOrganizationMembers))+"&accountId="+this.activityDetail.activityOrganization.accountId)},getActivityDetail:function(){var i=this;c.default.getOrganizationInfo(this.activityId).then((function(a){if(console.log("getClubInfo:"+JSON.stringify(a.data)),200==a.data.code){var e=a.data.data;if(e.activityOrganization&&!e.activityOrganization.clubFollow&&2==e.activityOrganization.activityVisibleArea)return void t.showModal({title:"活动提示",showCancel:!1,content:"当前活动只针对粉丝开放",confirmText:"返回首页",confirmColor:"#FF5838",success:function(i){i.confirm&&setTimeout((function(){t.reLaunch({url:"/pages/index/home"})}),500)}});i.activityDetail=e,getApp().globalData.userInfo?(i.getClubInfo(),i.orderInfoId||i.getOrderInfo()):i.getUserInfo(),n.canNotic&&getApp().globalData.needRequestSubscribeOrder&&l&&t.showModal({title:"微信授权通知提示",content:"弹起微信通知授权选择框，活动信息变更、活动开始前的微信提醒",showCancel:!1,confirmText:"确定",confirmColor:"#FF5838",success:function(t){t.confirm&&n.requestSubscribeMessage()}})}}))},openLocation:function(){if(this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.activityLoc){console.log("-------------gps-------"+this.activityDetail.activityOrganization.activityLoc);var i=this.activityDetail.activityOrganization.activityLoc.split(",");if(2==i.length){var a=i[0],e=i[1];console.log(i),t.openLocation({latitude:Number(e),longitude:Number(a),name:this.activityDetail.activityOrganization.assemblingPlace,success:function(){console.log("success")},fail:function(t){console.log(t)}})}}},getOrderInfo:function(){var i=this,a={activityId:this.activityDetail.activityOrganization.id,userId:t.getStorageSync("UserInfo").member.userId};c.default.getOrderInfo(a).then((function(t){if(console.log("getOrderInfo:"+JSON.stringify(t.data)),200==t.data.code){var a=t.data.data;a&&a.order&&(i.orderInfoId=a.order.id,i.wxOrderNo=a.order.wxOrderNo,i.status=a.status)}}))},getClubInfo:function(){var t=this;c.default.getClubInfo(this.activityDetail.activityOrganization.accountId).then((function(i){console.log("getClubInfo:"+JSON.stringify(i.data)),200==i.data.code&&(t.clubInfo=i.data.data)}))},hanlerPlay:function(){if(this.buttonBack)o.default.navigateBack();else if(this.isClub)o.default.showWxToast("当前俱乐部登录无法报名");else if(this.canUpHand){if(getApp().globalData.userInfo&&getApp().globalData.userInfo.member){var t=getApp().globalData.userInfo.member;if(!(t.sex&&"3"!=t.sex&&t.level&&t.wxNickname&&t.wxAvatar&&-1==t.wxAvatar.indexOf("thirdwx.qlogo.cn")))return void o.default.navigateTo("/pages/user/user-person-pay?user="+encodeURIComponent(JSON.stringify(getApp().globalData.userInfo.member)),{changeDate:function(t){console.log("-----补录信息返回1-----"),n.$nextTick((function(){console.log("-----补录信息返回2-----"),n.activityId&&(console.log("-----补录信息返回3-----"),o.default.navigateTo("/pages/order/order-pay?activityid=".concat(n.activityId,"&orderid=").concat(n.orderInfoId,"&wxOrderNo=").concat(n.wxOrderNo),{hashOrder:function(t){t&&t.orderid&&(n.orderInfoId=t.orderid,n.wxOrderNo=t.wxOrderNo,n.orderInfoId||n.getOrderInfo())}}))}))}})}try{if(this.activityDetail&&this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.activityDeadline){var i=new Date(this.activityDetail.activityOrganization.activityDeadline.replace(/-/g,"/")).getTime();if((new Date).getTime()>i)return void o.default.showNoneToast("活动报名时间已经结束")}}catch(t){}this.activityId&&o.default.navigateTo("/pages/order/order-pay?activityid=".concat(this.activityId,"&orderid=").concat(this.orderInfoId,"&wxOrderNo=").concat(this.wxOrderNo),{hashOrder:function(t){t&&t.orderid&&(this.orderInfoId=t.orderid,this.wxOrderNo=t.wxOrderNo,this.orderInfoId||this.getOrderInfo())}})}},makeUnpayOrder:function(){var i={};i.activityId=this.activityDetail.activityOrganization.id,i.userId=t.getStorageSync("UserInfo").member.userId,i.clubId=this.activityDetail.activityOrganization.accountId,i.userNickname=t.getStorageSync("wxInfo").nickName,i.userAvatar=t.getStorageSync("wxInfo").avatarUrl,c.default.addActivityOrder(i).then((function(t){console.log("makeUnpayOrder:"+JSON.stringify(t.data))}))},showWx1:function(){t.showModal({title:"俱乐部微信号",content:this.clubInfo.clubWechat,cancelText:"取消",cancelColor:"#333333",confirmText:"确定",confirmColor:"#FF5838",success:function(t){t.confirm}})},showPhone2:function(){t.makePhoneCall({phoneNumber:this.clubInfo.clubPhone,success:function(t){console.log("拨打电话成功",t)},fail:function(t){console.log("拨打电话失败","err")}})},showClub1:function(){this.clubInfo&&this.clubInfo.club&&o.default.navigateTo("/pages/club/club_detail?accountId="+this.activityDetail.activityOrganization.accountId+"&clubBg="+this.clubInfo.club.clubBg)},goActivityAlbum:function(){this.activityDetail&&this.activityDetail.activityOrganization&&this.activityDetail.activityOrganization.id&&o.default.navigateTo("/pages/album/album_detail?activityId="+this.activityDetail.activityOrganization.id)}}};i.default=u}).call(this,a(2).default)},345:function(t,i,a){a.r(i);var e=a(346),n=a.n(e);for(var o in e)["default"].indexOf(o)<0&&function(t){a.d(i,t,(function(){return e[t]}))}(o);i.default=n.a},346:function(t,i,a){},35:function(t,i,a){}},[[339,"common/runtime","common/vendor"]]]);
+},{isPage:true,isComponent:true,currentFile:'pages/activity/activity_detail.js'});require("pages/activity/activity_detail.js");

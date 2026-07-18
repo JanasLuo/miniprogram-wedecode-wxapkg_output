@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"u-button":"../../../miniprogram_npm/@baidu/union-design-wechat/button/index","ModalDialog":"/Components/ModalDialog/ModalDialog","TopTipSimple":"/Components/TopTipSimple/TopTip","GuideMember":"/Components/GuideMember/index","PrivacyDialog":"/Components/PrivacyDialog/index"}}

@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"m-t-l-popup":"../../components/mtl-popup","m-t-l-popup-header":"../headers/mtl-popup-header","m-t-l-calendar":"../../components/mtl-calendar","ticket-count-number":"../items/ticket-count-number","session-card":"./components/session-card","date-card":"./components/date-card","select-session-buttons":"./components/select-session-buttons"}}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 60.1 (88133) - https://sketch.com -->
+    <title>参赛证</title>
+    <desc>Created with Sketch.</desc>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="个人资料" transform="translate(-43.000000, -392.000000)">
+            <g id="编组-3备份-2" transform="translate(30.000000, 377.000000)">
+                <g id="编组-5" transform="translate(13.000000, 15.000000)">
+                    <rect id="矩形" stroke="#202122" x="3.5" y="1.5" width="14" height="17" rx="2"></rect>
+                    <polygon id="星形" stroke="#4FB7E6" stroke-linejoin="round" points="10.5 11.25 8.44275162 12.3315595 8.8356511 10.0407797 7.17130219 8.41844052 9.47137581 8.08422026 10.5 6 11.5286242 8.08422026 13.8286978 8.41844052 12.1643489 10.0407797 12.5572484 12.3315595"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

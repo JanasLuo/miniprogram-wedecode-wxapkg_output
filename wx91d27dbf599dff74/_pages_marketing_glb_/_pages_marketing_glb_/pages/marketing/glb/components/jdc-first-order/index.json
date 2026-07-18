@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"custom-wrapper":"../../taro3/custom-wrapper","newuserPopup":"../../../../common-components/newuser-popup/newuser-popup","comp":"../../taro3/comp"},"componentPlaceholder":{"newuserPopup":"view"},"__warning__":"invalid page.json [\"componentPlaceholder\"]"}

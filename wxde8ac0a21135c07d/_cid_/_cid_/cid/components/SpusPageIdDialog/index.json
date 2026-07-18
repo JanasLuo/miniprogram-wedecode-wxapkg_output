@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"cart-base-dialog":"../CartBaseDialog/index","header":"./components/Header/index","image-preview":"../ImagePreview/index","spu-count":"./components/SpuCount/index"},"renderer":"skyline"}

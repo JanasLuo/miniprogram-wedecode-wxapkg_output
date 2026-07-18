@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"status-bar":"../../statusBar/index","player":"../../common/player/video-player","share":"../live/share/share","pop-card":"../../common/popcard/index"}}

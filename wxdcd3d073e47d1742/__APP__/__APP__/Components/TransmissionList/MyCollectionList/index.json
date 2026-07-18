@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"ListItem":"../MyCollectionListItem/index","BlueButton":"/UI/Components/Base/Buttons/Button/Button","CreateTrans":"/Components/CreateTrans/index","TransHelp":"/Components/TransHelp/index","TransListTip":"/Components/TransListTip/index","XList":"/Components/List/BaseList/BaseList"}}

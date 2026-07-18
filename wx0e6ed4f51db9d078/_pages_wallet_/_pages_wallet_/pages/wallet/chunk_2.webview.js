@@ -1,0 +1,496 @@
+$gwx48_XC_2=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx48_XC_2 || [];
+function gz$gwx48_XC_2_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx48_XC_2_1)return __WXML_GLOBAL__.ops_cached.$gwx48_XC_2_1
+__WXML_GLOBAL__.ops_cached.$gwx48_XC_2_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([3,'onBack'])
+Z([[7],[3,'navbarData']])
+Z([[2,'!'],[[7],[3,'realSuccess']]])
+Z([3,'wrapbox'])
+Z([3,'box-header'])
+Z([3,'boxheader-h1'])
+Z([3,'\n        请填写与您身份证一致的信息\n        '])
+Z([3,'boxheader-h2'])
+Z([3,'\n        携程智能加密技术，实时保障您的信息安全\n        '])
+Z([3,'box-form'])
+Z([3,'inputitem'])
+Z([3,'idNameInput'])
+Z([3,'blurAction'])
+Z([3,'focusAction'])
+Z([3,'bindKeyInput'])
+Z([a,[3,'police-input '],[[2,'?:'],[[2,'==='],[[2,'&'],[[7],[3,'focusKey']],[1,1]],[1,1]],[1,'input-focused'],[1,'']]])
+Z([3,'30'])
+Z([3,'1'])
+Z([[2,'?:'],[[7],[3,'weakAuthData']],[1,true],[1,false]])
+Z(z[11])
+Z([3,'20'])
+Z([3,'text'])
+Z([[6],[[7],[3,'inputKeys']],[1,1]])
+Z([3,'inputname-box'])
+Z([3,'真实姓名'])
+Z([3,'labelitem'])
+Z([3,'inputname-title'])
+Z([3,'证件类型'])
+Z([3,'inputname-value id_wrapper'])
+Z([3,'身份证'])
+Z([[2,'&&'],[[7],[3,'showModifyRemind']],[[2,'==='],[[7],[3,'referFrom']],[1,0]]])
+Z([3,'idQaHandler'])
+Z([3,'id_qa'])
+Z([3,''])
+Z([3,'https://pic.c-ctrip.com/picaresonline/fncmobilewallet/walletstatic/images/ctrip/pay_icon.101d8731.png'])
+Z([a,[3,'inputitem '],[[2,'?:'],[[2,'=='],[[2,'&'],[[7],[3,'focusKey']],[1,2]],[1,2]],[1,'input-focused'],[1,'']]])
+Z(z[12])
+Z(z[13])
+Z(z[14])
+Z([3,'police-input'])
+Z(z[16])
+Z([3,'2'])
+Z(z[18])
+Z(z[20])
+Z([3,'idcard'])
+Z([[6],[[7],[3,'inputKeys']],[1,2]])
+Z(z[23])
+Z([3,'证件号'])
+Z([[7],[3,'complianceText']])
+Z([3,'agreement-wrap'])
+Z([3,'tapAgreementRadio'])
+Z([[7],[3,'agreementChecked']])
+Z([3,'agreement-radio'])
+Z([3,'#0086F6'])
+Z([3,'agreement'])
+Z([3,'\n                请仔细阅读并充分理解 \n                '])
+Z([[7],[3,'agreementList']])
+Z([3,'tapAgreement'])
+Z(z[54])
+Z([[6],[[7],[3,'item']],[3,'protocolTitle']])
+Z([[6],[[7],[3,'item']],[3,'protocolUrl']])
+Z([a,[[6],[[7],[3,'item']],[3,'protocolTitle']]])
+Z([3,'margin-left: 50rpx;'])
+Z([a,[[7],[3,'complianceText']]])
+Z([3,'boxform-btnbox'])
+Z([[7],[3,'submiting']])
+Z([[7],[3,'modelSubmit']])
+Z([3,'submitRealname'])
+Z([3,'boxform-btn boxform-enbtn'])
+Z([3,'同意协议并提交'])
+Z([[7],[3,'realNamed']])
+Z([3,'againSubmit'])
+Z(z[68])
+Z(z[69])
+Z([3,'doSignGet'])
+Z(z[68])
+Z(z[69])
+Z([3,'boxform-btn'])
+Z(z[69])
+Z([[2,'&&'],[[7],[3,'formApp']],[[7],[3,'hasBackBtn']]])
+Z([3,'box-returnbtns'])
+Z([[7],[3,'appReturnData']])
+Z([3,'launchAppError'])
+Z([3,'launchAppSuccess'])
+Z([3,'toAppSence'])
+Z([3,'box-returnbtn'])
+Z([3,'realnaming'])
+Z([3,'launchApp'])
+Z([3,'返回携程旅行应用'])
+Z([[7],[3,'formApp']])
+Z([[7],[3,'conflicted']])
+Z([3,'realname-imgbox'])
+Z([3,'realname-imgbox_img'])
+Z([3,'aspectFit'])
+Z([3,'http://pic.c-ctrip.com/picaresonline/h5paymentsdk/smallprogram/img/realname-conflicted.d7156e1f.png'])
+Z([3,'realname-imgbox_txt'])
+Z([3,'实名认证失败'])
+Z([3,'realname-desc'])
+Z([a,[3,'\n            '],[[7],[3,'conflictedTxt']],[3,'\n            ']])
+Z([[7],[3,'hasBackBtn']])
+Z([3,'realname-button'])
+Z(z[81])
+Z(z[82])
+Z(z[83])
+Z(z[84])
+Z([3,'fail-backbutton'])
+Z([3,'realnamedFail'])
+Z(z[87])
+Z([3,'去抹除实名'])
+Z([3,'wc_icon1'])
+Z([3,'wc_txt1'])
+Z([3,'实名认证成功'])
+Z([3,'re_infobox'])
+Z([3,'您的帐号已实名：'])
+Z([a,[[6],[[7],[3,'weakAuthData']],[3,'userNameMask']],[3,'\n                ']])
+Z([3,'身份证：'])
+Z([a,[[6],[[7],[3,'weakAuthData']],[3,'idNo']],z[114][2]])
+Z(z[99])
+Z(z[81])
+Z(z[82])
+Z(z[83])
+Z(z[84])
+Z([3,'wc_btn1'])
+Z([3,'realnamed'])
+Z(z[87])
+Z(z[88])
+Z([3,'re_tit1'])
+Z([3,'re_img1'])
+Z([3,'账户已实名认证'])
+Z([3,'re_list1'])
+Z([3,'姓名'])
+Z([a,z[114][1],[3,'\n        ']])
+Z(z[29])
+Z([a,z[116][1],z[131][2]])
+Z([3,'re_list2'])
+Z([3,'re_icon1'])
+Z([3,'资金、账户安全再升级'])
+Z([3,'可防止个人信息冒用，有效保障资金及账户安全'])
+Z([3,'re_icon2'])
+Z([3,'可尊享特权服务'])
+Z([3,'re_txt01'])
+Z([3,'拿去花、闪住、信用抢票'])
+Z([3,'等特权服务，仅实名用户可享'])
+Z(z[30])
+Z([3,'modify_realname_tips'])
+Z([3,'modifyRealNameTipsHandler'])
+Z([3,'如何修改实名'])
+})(__WXML_GLOBAL__.ops_cached.$gwx48_XC_2_1);return __WXML_GLOBAL__.ops_cached.$gwx48_XC_2_1
+}
+__WXML_GLOBAL__.ops_set.$gwx48_XC_2=z;
+__WXML_GLOBAL__.ops_init.$gwx48_XC_2=true;
+var x=['./pages/wallet/setrealname/index.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx48_XC_2_1()
+var o2B=_mz(z,'nav-bar',['bindback',0,'navbarData',1],[],e,s,gg)
+_(r,o2B)
+var h1B=_v()
+_(r,h1B)
+if(_oz(z,2,e,s,gg)){h1B.wxVkey=1
+var c3B=_n('view')
+_rz(z,c3B,'class',3,e,s,gg)
+var l5B=_n('view')
+_rz(z,l5B,'class',4,e,s,gg)
+var a6B=_n('text')
+_rz(z,a6B,'class',5,e,s,gg)
+var t7B=_oz(z,6,e,s,gg)
+_(a6B,t7B)
+_(l5B,a6B)
+var e8B=_n('text')
+_rz(z,e8B,'class',7,e,s,gg)
+var b9B=_oz(z,8,e,s,gg)
+_(e8B,b9B)
+_(l5B,e8B)
+_(c3B,l5B)
+var o0B=_n('view')
+_rz(z,o0B,'class',9,e,s,gg)
+var oBC=_mz(z,'label',['class',10,'for',1],[],e,s,gg)
+var fCC=_mz(z,'input',['bindblur',12,'bindfocus',1,'bindinput',2,'class',3,'cursorSpacing',4,'data-key',5,'disabled',6,'id',7,'maxlength',8,'type',9,'value',10],[],e,s,gg)
+_(oBC,fCC)
+var cDC=_n('view')
+_rz(z,cDC,'class',23,e,s,gg)
+var hEC=_oz(z,24,e,s,gg)
+_(cDC,hEC)
+_(oBC,cDC)
+_(o0B,oBC)
+var oFC=_n('view')
+_rz(z,oFC,'class',25,e,s,gg)
+var cGC=_n('view')
+_rz(z,cGC,'class',26,e,s,gg)
+var oHC=_oz(z,27,e,s,gg)
+_(cGC,oHC)
+_(oFC,cGC)
+var lIC=_n('view')
+_rz(z,lIC,'class',28,e,s,gg)
+var tKC=_n('text')
+var eLC=_oz(z,29,e,s,gg)
+_(tKC,eLC)
+_(lIC,tKC)
+var aJC=_v()
+_(lIC,aJC)
+if(_oz(z,30,e,s,gg)){aJC.wxVkey=1
+var bMC=_mz(z,'image',['bindtap',31,'class',1,'mode',2,'src',3],[],e,s,gg)
+_(aJC,bMC)
+}
+aJC.wxXCkey=1
+_(oFC,lIC)
+_(o0B,oFC)
+var oNC=_n('label')
+_rz(z,oNC,'class',35,e,s,gg)
+var xOC=_mz(z,'input',['bindblur',36,'bindfocus',1,'bindinput',2,'class',3,'cursorSpacing',4,'data-key',5,'disabled',6,'maxlength',7,'type',8,'value',9],[],e,s,gg)
+_(oNC,xOC)
+var oPC=_n('view')
+_rz(z,oPC,'class',46,e,s,gg)
+var fQC=_oz(z,47,e,s,gg)
+_(oPC,fQC)
+_(oNC,oPC)
+_(o0B,oNC)
+var xAC=_v()
+_(o0B,xAC)
+if(_oz(z,48,e,s,gg)){xAC.wxVkey=1
+var cRC=_n('view')
+_rz(z,cRC,'class',49,e,s,gg)
+var hSC=_n('view')
+var oTC=_mz(z,'radio',['bindtap',50,'checked',1,'class',2,'color',3,'value',4],[],e,s,gg)
+_(hSC,oTC)
+var cUC=_oz(z,55,e,s,gg)
+_(hSC,cUC)
+var oVC=_v()
+_(hSC,oVC)
+var lWC=function(tYC,aXC,eZC,gg){
+var o2C=_mz(z,'text',['bindtap',57,'class',1,'data-ptitle',2,'data-purl',3],[],tYC,aXC,gg)
+var x3C=_oz(z,61,tYC,aXC,gg)
+_(o2C,x3C)
+_(eZC,o2C)
+return eZC
+}
+oVC.wxXCkey=2
+_2z(z,56,lWC,e,s,gg,oVC,'item','index','')
+_(cRC,hSC)
+var o4C=_n('view')
+_rz(z,o4C,'style',62,e,s,gg)
+var f5C=_oz(z,63,e,s,gg)
+_(o4C,f5C)
+_(cRC,o4C)
+_(xAC,cRC)
+}
+var c6C=_n('view')
+_rz(z,c6C,'class',64,e,s,gg)
+var h7C=_v()
+_(c6C,h7C)
+if(_oz(z,65,e,s,gg)){h7C.wxVkey=1
+var o8C=_v()
+_(h7C,o8C)
+if(_oz(z,66,e,s,gg)){o8C.wxVkey=1
+var c9C=_mz(z,'button',['bindtap',67,'class',1],[],e,s,gg)
+var o0C=_oz(z,69,e,s,gg)
+_(c9C,o0C)
+_(o8C,c9C)
+}
+else if(_oz(z,70,e,s,gg)){o8C.wxVkey=2
+var lAD=_mz(z,'button',['bindtap',71,'class',1],[],e,s,gg)
+var aBD=_oz(z,73,e,s,gg)
+_(lAD,aBD)
+_(o8C,lAD)
+}
+else{o8C.wxVkey=3
+var tCD=_mz(z,'button',['bindtap',74,'class',1],[],e,s,gg)
+var eDD=_oz(z,76,e,s,gg)
+_(tCD,eDD)
+_(o8C,tCD)
+}
+o8C.wxXCkey=1
+}
+else{h7C.wxVkey=2
+var bED=_n('button')
+_rz(z,bED,'class',77,e,s,gg)
+var oFD=_oz(z,78,e,s,gg)
+_(bED,oFD)
+_(h7C,bED)
+}
+h7C.wxXCkey=1
+_(o0B,c6C)
+xAC.wxXCkey=1
+_(c3B,o0B)
+var o4B=_v()
+_(c3B,o4B)
+if(_oz(z,79,e,s,gg)){o4B.wxVkey=1
+var xGD=_n('view')
+_rz(z,xGD,'class',80,e,s,gg)
+var oHD=_mz(z,'button',['appParameter',81,'binderror',1,'bindlaunchapp',2,'bindtap',3,'class',4,'data-senceId',5,'openType',6],[],e,s,gg)
+var fID=_oz(z,88,e,s,gg)
+_(oHD,fID)
+_(xGD,oHD)
+_(o4B,xGD)
+}
+o4B.wxXCkey=1
+_(h1B,c3B)
+}
+else{h1B.wxVkey=2
+var cJD=_v()
+_(h1B,cJD)
+if(_oz(z,89,e,s,gg)){cJD.wxVkey=1
+var hKD=_v()
+_(cJD,hKD)
+if(_oz(z,90,e,s,gg)){hKD.wxVkey=1
+var cMD=_n('view')
+_rz(z,cMD,'class',91,e,s,gg)
+var oND=_mz(z,'image',['class',92,'mode',1,'src',2],[],e,s,gg)
+_(cMD,oND)
+var lOD=_n('view')
+_rz(z,lOD,'class',95,e,s,gg)
+var aPD=_oz(z,96,e,s,gg)
+_(lOD,aPD)
+_(cMD,lOD)
+_(hKD,cMD)
+var tQD=_n('view')
+_rz(z,tQD,'class',97,e,s,gg)
+var eRD=_oz(z,98,e,s,gg)
+_(tQD,eRD)
+_(hKD,tQD)
+var oLD=_v()
+_(hKD,oLD)
+if(_oz(z,99,e,s,gg)){oLD.wxVkey=1
+var bSD=_n('view')
+_rz(z,bSD,'class',100,e,s,gg)
+var oTD=_mz(z,'button',['appParameter',101,'binderror',1,'bindlaunchapp',2,'bindtap',3,'class',4,'data-senceId',5,'openType',6],[],e,s,gg)
+var xUD=_oz(z,108,e,s,gg)
+_(oTD,xUD)
+_(bSD,oTD)
+_(oLD,bSD)
+}
+oLD.wxXCkey=1
+}
+else{hKD.wxVkey=2
+var fWD=_n('icon')
+_rz(z,fWD,'class',109,e,s,gg)
+_(hKD,fWD)
+var cXD=_n('text')
+_rz(z,cXD,'class',110,e,s,gg)
+var hYD=_oz(z,111,e,s,gg)
+_(cXD,hYD)
+_(hKD,cXD)
+var oZD=_n('view')
+_rz(z,oZD,'class',112,e,s,gg)
+var c1D=_n('view')
+var o2D=_n('text')
+var l3D=_oz(z,113,e,s,gg)
+_(o2D,l3D)
+_(c1D,o2D)
+var a4D=_oz(z,114,e,s,gg)
+_(c1D,a4D)
+_(oZD,c1D)
+var t5D=_n('view')
+var e6D=_n('text')
+var b7D=_oz(z,115,e,s,gg)
+_(e6D,b7D)
+_(t5D,e6D)
+var o8D=_oz(z,116,e,s,gg)
+_(t5D,o8D)
+_(oZD,t5D)
+_(hKD,oZD)
+var oVD=_v()
+_(hKD,oVD)
+if(_oz(z,117,e,s,gg)){oVD.wxVkey=1
+var x9D=_mz(z,'button',['appParameter',118,'binderror',1,'bindlaunchapp',2,'bindtap',3,'class',4,'data-senceId',5,'openType',6],[],e,s,gg)
+var o0D=_oz(z,125,e,s,gg)
+_(x9D,o0D)
+_(oVD,x9D)
+}
+oVD.wxXCkey=1
+}
+hKD.wxXCkey=1
+}
+else{cJD.wxVkey=2
+var cBE=_n('view')
+_rz(z,cBE,'class',126,e,s,gg)
+var hCE=_n('i')
+_rz(z,hCE,'class',127,e,s,gg)
+_(cBE,hCE)
+var oDE=_n('text')
+var cEE=_oz(z,128,e,s,gg)
+_(oDE,cEE)
+_(cBE,oDE)
+_(cJD,cBE)
+var oFE=_n('view')
+_rz(z,oFE,'class',129,e,s,gg)
+var lGE=_n('view')
+var aHE=_n('text')
+var tIE=_oz(z,130,e,s,gg)
+_(aHE,tIE)
+_(lGE,aHE)
+var eJE=_oz(z,131,e,s,gg)
+_(lGE,eJE)
+_(oFE,lGE)
+var bKE=_n('view')
+var oLE=_n('text')
+var xME=_oz(z,132,e,s,gg)
+_(oLE,xME)
+_(bKE,oLE)
+var oNE=_oz(z,133,e,s,gg)
+_(bKE,oNE)
+_(oFE,bKE)
+_(cJD,oFE)
+var fOE=_n('view')
+_rz(z,fOE,'class',134,e,s,gg)
+var cPE=_n('view')
+var hQE=_n('icon')
+_rz(z,hQE,'class',135,e,s,gg)
+_(cPE,hQE)
+var oRE=_n('text')
+var cSE=_oz(z,136,e,s,gg)
+_(oRE,cSE)
+_(cPE,oRE)
+var oTE=_oz(z,137,e,s,gg)
+_(cPE,oTE)
+_(fOE,cPE)
+var lUE=_n('view')
+var aVE=_n('icon')
+_rz(z,aVE,'class',138,e,s,gg)
+_(lUE,aVE)
+var tWE=_n('text')
+var eXE=_oz(z,139,e,s,gg)
+_(tWE,eXE)
+_(lUE,tWE)
+var bYE=_n('text')
+_rz(z,bYE,'class',140,e,s,gg)
+var oZE=_oz(z,141,e,s,gg)
+_(bYE,oZE)
+_(lUE,bYE)
+var x1E=_oz(z,142,e,s,gg)
+_(lUE,x1E)
+_(fOE,lUE)
+_(cJD,fOE)
+var fAE=_v()
+_(cJD,fAE)
+if(_oz(z,143,e,s,gg)){fAE.wxVkey=1
+var o2E=_n('view')
+_rz(z,o2E,'class',144,e,s,gg)
+var f3E=_n('text')
+_rz(z,f3E,'bindtap',145,e,s,gg)
+var c4E=_oz(z,146,e,s,gg)
+_(f3E,c4E)
+_(o2E,f3E)
+_(fAE,o2E)
+}
+fAE.wxXCkey=1
+}
+cJD.wxXCkey=1
+}
+h1B.wxXCkey=1
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+outerGlobal.__wxml_comp_version__=0.02
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx48_XC_2";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+if(typeof(outerGlobal.__webview_engine_version__)!='undefined'&&outerGlobal.__webview_engine_version__+1e-6>=0.02+1e-6&&outerGlobal.__mergeData__)
+{
+env=outerGlobal.__mergeData__(env,dd);
+}
+try{
+main(env,{},root,global);
+_tsd(root)
+if(typeof(outerGlobal.__webview_engine_version__)=='undefined'|| outerGlobal.__webview_engine_version__+1e-6<0.01+1e-6){return _ev(root);}
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx48_XC_2();	if (__vd_version_info__.delayedGwx) __wxAppCode__['pages/wallet/setrealname/index.wxml'] = [$gwx48_XC_2, './pages/wallet/setrealname/index.wxml'];else __wxAppCode__['pages/wallet/setrealname/index.wxml'] = $gwx48_XC_2( './pages/wallet/setrealname/index.wxml' );
+	
+var noCss=typeof __vd_version_info__!=='undefined'&&__vd_version_info__.noCss===true;if(!noCss){__wxAppCode__['pages/wallet/setrealname/index.wxss'] = setCssToHead([[2,"./pages/wallet/setrealname/index.wxss"]],"Some selectors are not allowed in component wxss, including tag name selectors, ID selectors, and attribute selectors.(./pages/wallet/setrealname/index.wxss:1:4931)",{path:"./pages/wallet/setrealname/index.wxss"});
+}

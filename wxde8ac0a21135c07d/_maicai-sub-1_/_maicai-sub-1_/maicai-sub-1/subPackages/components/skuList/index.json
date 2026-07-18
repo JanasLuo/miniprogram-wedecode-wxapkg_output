@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"sku-card":"../../../../maicai/components/skuCard/index","cart-icon":"../cartIcon/index","image":"../../../../maicai/agent/image/index"},"componentPlaceholder":{"sku-card":"view","image":"view"}}

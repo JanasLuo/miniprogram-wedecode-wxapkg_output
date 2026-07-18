@@ -1,0 +1,78 @@
+$gwx7_XC_5=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx7_XC_5 || [];
+function gz$gwx7_XC_5_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx7_XC_5_1)return __WXML_GLOBAL__.ops_cached.$gwx7_XC_5_1
+__WXML_GLOBAL__.ops_cached.$gwx7_XC_5_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([[8],'root',[[7],[3,'root']]])
+Z([3,'REMAX_TPL'])
+Z([[8],'root',[[7],[3,'modalRoot']]])
+Z(z[1])
+})(__WXML_GLOBAL__.ops_cached.$gwx7_XC_5_1);return __WXML_GLOBAL__.ops_cached.$gwx7_XC_5_1
+}
+__WXML_GLOBAL__.ops_set.$gwx7_XC_5=z;
+__WXML_GLOBAL__.ops_init.$gwx7_XC_5=true;
+var x=['./packages/miniapp-wechat-scenario/scan-to-transfer/scan-to-transfer.wxml','/base.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx7_XC_5_1()
+var oPB=e_[x[0]].i
+_ai(oPB,x[1],e_,x[0],1,1)
+var lQB=_v()
+_(r,lQB)
+var aRB=_oz(z,1,e,s,gg)
+var tSB=_gd(x[0],aRB,e_,d_)
+if(tSB){
+var eTB=_1z(z,0,e,s,gg) || {}
+var cur_globalf=gg.f
+lQB.wxXCkey=3
+tSB(eTB,eTB,lQB,gg)
+gg.f=cur_globalf
+}
+else _w(aRB,x[0],1,40)
+var bUB=_v()
+_(r,bUB)
+var oVB=_oz(z,3,e,s,gg)
+var xWB=_gd(x[0],oVB,e_,d_)
+if(xWB){
+var oXB=_1z(z,2,e,s,gg) || {}
+var cur_globalf=gg.f
+bUB.wxXCkey=3
+xWB(oXB,oXB,bUB,gg)
+gg.f=cur_globalf
+}
+else _w(oVB,x[0],1,90)
+oPB.pop()
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[x[1]],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx7_XC_5";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx7_XC_5();	if (__vd_version_info__.delayedGwx) __wxAppCode__['packages/miniapp-wechat-scenario/scan-to-transfer/scan-to-transfer.wxml'] = [$gwx7_XC_5, './packages/miniapp-wechat-scenario/scan-to-transfer/scan-to-transfer.wxml'];else __wxAppCode__['packages/miniapp-wechat-scenario/scan-to-transfer/scan-to-transfer.wxml'] = $gwx7_XC_5( './packages/miniapp-wechat-scenario/scan-to-transfer/scan-to-transfer.wxml' );
+	;__wxRoute = "packages/miniapp-wechat-scenario/scan-to-transfer/scan-to-transfer";__wxRouteBegin = true;__wxAppCurrentFile__="packages/miniapp-wechat-scenario/scan-to-transfer/scan-to-transfer.js";define("packages/miniapp-wechat-scenario/scan-to-transfer/scan-to-transfer.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+require("./../../../runtime.js"),require("../deps/e34b78fb.js"),require("../deps/e96d2099.js"),require("../deps/7a2715ed.js"),require("../deps/fb62db93.js"),require("../deps/3ea1a063.js"),require("../deps/39258886.js"),require("../deps/d58ab7f3.js"),require("../deps/8487b8a2.js"),require("../deps/e005b395.js"),require("../deps/28b710a6.js"),require("../deps/ddf4c616.js"),require("../deps/2d928649.js"),require("../deps/55a969f2.js"),require("../deps/9bdee05e.js"),require("../deps/8715179d.js"),require("../deps/6a114300.js"),require("../deps/1630fe61.js"),require("../deps/7aecd996.js"),require("../deps/8c138e57.js"),require("../deps/4a7b2e0d.js"),require("../deps/cef07293.js"),require("../deps/4ea13429.js"),require("../deps/7a411095.js"),require("../deps/8288b2a7.js"),require("../deps/d4d11521.js"),require("../deps/8d8c68f1.js"),require("../deps/7c8823e0.js"),require("../deps/dbedf60f.js"),require("../deps/0f959c28.js"),require("../deps/299596ab.js"),require("../deps/9dfff6f0.js"),require("../deps/9c9f2414.js"),require("../deps/5852ea56.js"),require("../deps/5cea99a7.js"),require("../deps/f1e0526f.js"),require("../deps/a5c1b276.js"),require("../deps/4c0732f0.js"),require("../deps/73d27561.js"),require("../deps/c4b029fb.js"),require("../deps/74999efa.js"),require("../deps/2929f38f.js"),require("../deps/79047945.js"),require("../deps/a3d0f519.js"),require("../deps/98a9fdf7.js"),require("../deps/168842c0.js"),require("../deps/99a5c1fb.js"),require("../deps/10f0d8a4.js"),require("../deps/698910a4.js"),require("./../../../remax-vendors.js"),require("./../../../remax-styles.js"),(wx.webpackJsonp=wx.webpackJsonp||[]).push([[155],{700:function(e,r,t){e.exports=t(883)},701:function(e,r,t){},883:function(e,r,t){"use strict";t.r(r);var n=t(9),a=t(3),c=t.n(a),s=t(1),i=t(28),o=t(0),u=t.n(o),d=t(41),l=t(2),b=function(e){var r=e.visible,t=e.title,n=e.content,a=e.onConfirm,c=e.onCancel,s=e.onClose,i=e.goToPay;return u.a.createElement(d.a,{visible:r,title:t,content:n,footerType:"vertical",actions:[{text:Object(l.b)("docs.buyVipNow"),buttonStyle:{color:"#DB8F1C"},onClick:function(){i()}},{text:Object(l.b)("docs.continueReceive"),onClick:function(){a("continue"),s()}},{text:Object(l.b)("common.defaultUICancel"),onClick:function(){c(),s()}}]},u.a.createElement("button",null,"$t('docs.buyVipNow')"))},f=t(6),p=t(58),j=t(15),m=t(52),v=t(4),O=t(5),q=t(37),E=t(149),h=t(95),w=t(18),T=t(122),y=t(16),R=t(45),S=t(10),g=t(12),x=t(31);t(701);function N(e,r,t,n,a,c,s){try{var i=e[c](s),o=i.value}catch(e){return void t(e)}i.done?r(o):Promise.resolve(o).then(n,a)}function k(e){return function(){var r=this,t=arguments;return new Promise((function(n,a){var c=e.apply(r,t);function s(e){N(c,n,a,s,i,"next",e)}function i(e){N(c,n,a,s,i,"throw",e)}s(void 0)}))}}function _(e,r){return function(e){if(Array.isArray(e))return e}(e)||function(e,r){var t=null==e?null:"undefined"!=typeof Symbol&&e[Symbol.iterator]||e["@@iterator"];if(null==t)return;var n,a,c=[],s=!0,i=!1;try{for(t=t.call(e);!(s=(n=t.next()).done)&&(c.push(n.value),!r||c.length!==r);s=!0);}catch(e){i=!0,a=e}finally{try{s||null==t.return||t.return()}finally{if(i)throw a}}return c}(e,r)||function(e,r){if(!e)return;if("string"==typeof e)return A(e,r);var t=Object.prototype.toString.call(e).slice(8,-1);"Object"===t&&e.constructor&&(t=e.constructor.name);if("Map"===t||"Set"===t)return Array.from(e);if("Arguments"===t||/^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t))return A(e,r)}(e,r)||function(){throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")}()}function A(e,r){(null==r||r>e.length)&&(r=e.length);for(var t=0,n=new Array(r);t<r;t++)n[t]=e[t];return n}var C=function(e){var r=Object(f.decodePageOptions)(e),t=r.scene,a=r.docUrl,d=r.seq,N=r.senderUid,A=r.uid,C=_(Object(S.f)(),1)[0],D=_(Object(w.a)("getUserInfo",C&&[C]),1)[0];Object(O.l)("doc_access","transfer_ownership","send_wechat_upv"),Object(g.n)(t||a);var F=!!d&&(void 0!==N&&N!==(null==D?void 0:D.tinyid)||void 0!==A&&A===(null==D?void 0:D.tinyid)),P=[1008,1044].includes(v.d.scene),V=_(Object(x.k)(t),1)[0].shareKeyParam,I=null!=a?a:null==V?void 0:V.docUrl,U=_(Object(w.a)("getDocInfo",C&&I&&[C,I]),2),L=U[0],B=U[1],M=Object(x.i)(C,I,F?void 0:L,{withTitle:!0}),J=_(Object(o.useState)(""),2),Y=J[0],$=J[1],z=_(Object(w.a)("getTransferSeq",!F&&C&&D&&L&&[C,L,D.tinyid]),3),G=z[0],K=z[1],W=z[2],H=_(Object(w.a)("getVipInfo",C&&[C]),1)[0],Q=_(Object(w.a)("getOwnerVipLevel",C&&L&&[C,L.doc_meta.doc_id.pad_id]),1)[0];Object(m.a)(G&&function(){Object(O.k)("doc_access","transfer_ownership","send_wechat_clk"),$(G),W();var e=Object(f.encodePagePath)("/pages/transferPermit/transferPermit",{seq:G,docUrl:I,senderUid:D.tinyid}),r="https://m.q.qq.com/a/p/1108338344?s=".concat(encodeURIComponent(e));return{title:Object(l.b)("docs.transferShareTitle",{name:D.nick}),generalWebpageUrl:r,path:e,imageUrl:M}},{hideShareMenu:!0,withShareTicket:!0});var X=d||Y||G,Z=_(Object(w.a)("getTransferState",C&&D&&L&&X&&[C,L,D.tinyid,X]),3),ee=Z[0],re=Z[1],te=Z[2];Object(n.usePageEvent)("onShow",te),Object(g.l)(B);var ne=Object(o.useCallback)((function(){v.c.navigateTo({url:Object(f.encodePagePath)("/pages/detail/detail",{url:I})})}),[I]),ae=_(Object(o.useState)(0),2),ce=ae[0],se=ae[1],ie=function(e,r){return e&&!(null!=e&&e.isVIP||null!=e&&e.isSVIP)&&r&&(null==r?void 0:r.vipLevel)>1},oe=Object(o.useCallback)(function(){var e=k(c.a.mark((function e(r){var t,n,a;return c.a.wrap((function(e){for(;;)switch(e.prev=e.next){case 0:if(C&&D&&L&&ee){e.next=2;break}return e.abrupt("return");case 2:if(v.c.showLoading(),e.prev=3,!r){e.next=10;break}return e.next=7,Object(T.acceptTransfer)(C,L,ee.from.uid,d,D.tinyid);case 7:ne(),e.next=14;break;case 10:return e.next=12,Object(T.rejectTransfer)(C,L,ee.from.uid,d,D.tinyid);case 12:t=getCurrentPages().slice(-1),n=_(t,1),a=n[0],v.c.reLaunch({url:Object(j.b)(a)});case 14:e.next=19;break;case 16:e.prev=16,e.t0=e.catch(3),r&&e.t0 instanceof q.b&&Object(h.b)(e.t0.code)?se(e.t0.code):setTimeout((function(){v.c.showToast({title:Object(l.b)("docs.transferFailPleaseRetry"),icon:"none"})}),300);case 19:return e.prev=19,v.c.hideLoading(),e.finish(19);case 22:case"end":return e.stop()}}),e,null,[[3,16,19,22]])})));return function(r){return e.apply(this,arguments)}}(),[d,L,C,ne,ee,D]),ue=Object(o.useCallback)(function(){var e=k(c.a.mark((function e(r){return c.a.wrap((function(e){for(;;)switch(e.prev=e.next){case 0:if(C&&D&&L&&ee){e.next=2;break}return e.abrupt("return");case 2:if(v.c.showLoading(),!r){e.next=12;break}if(!ie(H,Q)){e.next=8;break}return v.c.hideLoading(),Object(p.c)(b,{title:Object(l.b)("docs.builtinErrorDialogTitle"),content:Object(l.b)("docs.tipsForDocOfVipOwnerTransfer"),onCancel:function(){},onConfirm:function(){var e=k(c.a.mark((function e(r){return c.a.wrap((function(e){for(;;)switch(e.prev=e.next){case 0:return e.next=2,oe(!0);case 2:case"end":return e.stop()}}),e)})));return function(r){return e.apply(this,arguments)}}(),goToPay:function(){Object(y.h)("chat_vipdoc_accepttransfer")}}),e.abrupt("return");case 8:return e.next=10,oe(!0);case 10:e.next=14;break;case 12:return e.next=14,oe(!1);case 14:case"end":return e.stop()}}),e)})));return function(r){return e.apply(this,arguments)}}(),[C,D,L,ee,H,Q,oe]),de=_(Object(o.useMemo)((function(){return F&&P?[Object(l.b)("docs.transferFailCannotReceiveFromGroup"),""]:(null==ee?void 0:ee.state)===T.TRANSFER_STATE.Done?F?[Object(l.b)("docs.transferDoneReceiver"),""]:[Object(l.b)("docs.transferDoneSender"),""]:(null==re?void 0:re.code)===T.TRANSFER_ERROR_TYPE.FileDeleted?F?[Object(l.b)("docs.transferFailExpired"),Object(l.b)("docs.transferFailDocumentDeletedSender")]:[Object(l.b)("docs.transferFailExpired"),Object(l.b)("docs.transferFailDocumentDeletedReceiver")]:(null==K?void 0:K.code)===T.TRANSFER_ERROR_TYPE.NotOwner?[Object(l.b)("docs.transferFailNotOwner"),Object(l.b)("docs.transferFailNotOwnerDescription")]:(null==ee?void 0:ee.state)===T.TRANSFER_STATE.Reject?F?[Object(l.b)("docs.transferRejectedReceiver"),""]:[Object(l.b)("docs.transferRejectedSender"),""]:(null==ee?void 0:ee.state)===T.TRANSFER_STATE.Expire?F?[Object(l.b)("docs.transferExpiredReceiver"),Object(l.b)("docs.transferExpiredReceiverDescription",{owner:ee.from.nick})]:[Object(l.b)("docs.transferExpiredSender"),Object(l.b)("docs.transferExpiredSenderDescription")]:(null==ee?void 0:ee.state)===T.TRANSFER_STATE.OtherDone?F?[Object(l.b)("docs.transferredToOthers"),Object(l.b)("docs.transferredToOthersReceiverDescription")]:[Object(l.b)("docs.transferredToOthers"),Object(l.b)("docs.transferredToOthersSenderDescription")]:F?["",""]:[Object(l.b)("docs.transferDefaultSender"),Object(l.b)("docs.transferDefaultSenderDescription")]}),[P,F,re,K,ee]),2),le=de[0],be=de[1],fe=Object(o.useMemo)((function(){return K||re||![T.TRANSFER_STATE.Idle,T.TRANSFER_STATE.Expire].includes(null==ee?void 0:ee.state)}),[K,null==ee?void 0:ee.state,re]);if(!L)return null;var pe=L.doc_meta.title,je=Object(R.e)(L);return u.a.createElement(s.View,{className:"trans-permit-container"},u.a.createElement(s.View,{className:"trans-permit-wrapper"},u.a.createElement(s.View,{className:"trans-permit-avatars"},u.a.createElement(E.a,{className:"trans-permit-avatar",src:F?null==ee?void 0:ee.from.avatar:null==D?void 0:D.avatar}),u.a.createElement(s.Image,{className:"trans-permit-arrow",src:Object(i.z)()}),u.a.createElement(E.a,{className:"trans-permit-avatar",src:F?null==D?void 0:D.avatar:null==ee?void 0:ee.to.avatar})),F&&u.a.createElement(s.View,{className:"trans-permit-title"},u.a.createElement(s.Text,{className:"trans-permit-ownername"},null==ee?void 0:ee.from.nick," "),Object(l.b)("docs.transferReceiverTitle")),!F&&u.a.createElement(s.View,{className:"trans-permit-title"},Object(l.b)("docs.transferSenderTitle")),u.a.createElement(s.View,{className:"trans-permit-subtitle"},u.a.createElement(s.View,{className:"trans-permit-doc-icon-container"},u.a.createElement(s.Image,{className:"trans-permit-doc-icon",src:je})),u.a.createElement(s.View,{className:"trans-permit-doctitle",onClick:ne},pe)),be&&u.a.createElement(s.View,{className:"trans-permit-tips"},be),u.a.createElement(s.View,{className:"trans-permit-lines"}),!F&&u.a.createElement(s.View,{className:"trans-permit-action"},fe?u.a.createElement(s.Button,{className:"share-btn action-btn done-btn"},le):u.a.createElement(s.Button,{className:"share-btn action-btn primary-btn",openType:"share"},le)),F&&u.a.createElement(s.View,{className:"trans-permit-action"},u.a.createElement(s.View,{className:"trans-permit-sub-desc"},le),(null==ee?void 0:ee.state)===T.TRANSFER_STATE.Idle&&!P&&u.a.createElement(s.View,null,u.a.createElement(s.Button,{className:"action-btn primary-btn",onClick:function(){return ue(!0)}},Object(l.b)("docs.transferReceiverAccept")),u.a.createElement(s.Button,{className:"action-btn reject-btn",onClick:function(){return ue(!1)}},Object(l.b)("docs.transferReceiverReject")))),!!ce&&u.a.createElement(h.a,{errCode:ce,visible:!0,onClose:function(){return se(0)},aidSuffix:"chat_space_accepttransfer",extra:{ver7:"accepttransfer"}})))};Page(Object(n.createPageConfig)(C,"packages/miniapp-wechat-scenario/scan-to-transfer/scan-to-transfer"))}},[[700,0,2,3,1,12,8,7,10,9,11,6,15,13,14,21,19,17,16,18,20,25,41,27,33,35,42,36,34,43,22,24,38,37,28,29,44,39,26,30,40,31,23,32,47,46,45,48,50,51,5,4]]]);
+},{isPage:true,isComponent:true,currentFile:'packages/miniapp-wechat-scenario/scan-to-transfer/scan-to-transfer.js'});require("packages/miniapp-wechat-scenario/scan-to-transfer/scan-to-transfer.js");

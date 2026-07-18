@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"nearby_card_head":"./components/nearby_card_header/index","nearby_card":"./components/nearby_card/default/index","long_time_nearby_card":"./components/nearby_card/long_time/index","more_info_btn":"./components/more-info-btn/index"}}

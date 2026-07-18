@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"popup":"../../bitc/popup/index","coupon-item-in-cart":"../../pages/cart/components/couponItemInCart/index","coupon-item":"../couponItem/index","mv-component":"../mvComp/mvComponent/index","image":"../../agent/image/index"}}

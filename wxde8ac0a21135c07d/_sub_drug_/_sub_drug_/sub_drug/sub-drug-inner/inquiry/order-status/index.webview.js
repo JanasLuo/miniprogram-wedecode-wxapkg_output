@@ -1,0 +1,432 @@
+$gwx59_XC_48=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx59_XC_48 || [];
+function gz$gwx59_XC_48_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx59_XC_48_1)return __WXML_GLOBAL__.ops_cached.$gwx59_XC_48_1
+__WXML_GLOBAL__.ops_cached.$gwx59_XC_48_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([3,'background: #F5F5F6; margin-left: 8rpx;'])
+Z([[7],[3,'loading_page']])
+Z([3,'toRefresh'])
+Z([[6],[[7],[3,'imError']],[3,'img']])
+Z([[6],[[7],[3,'imError']],[3,'isInner']])
+Z([[6],[[7],[3,'imError']],[3,'message']])
+Z([[6],[[7],[3,'imError']],[3,'show']])
+Z([[6],[[7],[3,'imError']],[3,'textOK']])
+Z([[6],[[7],[3,'imError']],[3,'zindex']])
+Z([3,'order-status-container'])
+Z([3,'status'])
+Z([a,[[6],[[7],[3,'detailData']],[3,'aggre_status_desc']]])
+Z([[7],[3,'hasCountTime']])
+Z([3,'count-time'])
+Z([a,[[2,'+'],[1,'  '],[[7],[3,'countTime']]]])
+Z([3,'status-text'])
+Z([a,[[2,'||'],[[6],[[7],[3,'detailData']],[3,'hint_info']],[1,'']]])
+Z([[7],[3,'doctorCardShow']])
+Z([[6],[[7],[3,'detailData']],[3,'doctor_info']])
+Z([[6],[[7],[3,'detailData']],[3,'inquiry_info']])
+Z([3,'info-card'])
+Z([3,'header'])
+Z([3,'问诊信息'])
+Z([3,'body'])
+Z([3,'form-item'])
+Z([3,'key'])
+Z([3,'患者信息'])
+Z([3,'value'])
+Z([a,[[2,'||'],[[6],[[6],[[7],[3,'detailData']],[3,'inquiry_info']],[3,'medical_user_info']],[1,'']]])
+Z(z[24])
+Z(z[25])
+Z([3,'病情描述'])
+Z(z[27])
+Z([a,[[2,'||'],[[6],[[6],[[7],[3,'detailData']],[3,'inquiry_info']],[3,'symptom_desc']],[1,'']]])
+Z([3,'bottom'])
+Z([[6],[[7],[3,'detailData']],[3,'inquiry_record_button']])
+Z([3,'onClickAskRecord'])
+Z([a,[3,'btn '],[[2,'&&'],[[2,'&&'],[[2,'!'],[[6],[[7],[3,'detailData']],[3,'inquiry_summary_button']]],[[2,'!'],[[6],[[7],[3,'detailData']],[3,'prescription_button']]]],[1,'single']]])
+Z([3,'icon'])
+Z([3,'https://p1.meituan.net/waimaiwxapp/ec2cdc69619499259dffe4f7d33b959c768.png'])
+Z([a,[[2,'||'],[[6],[[6],[[7],[3,'detailData']],[3,'inquiry_record_button']],[3,'text']],[1,'']]])
+Z([[6],[[7],[3,'detailData']],[3,'inquiry_summary_button']])
+Z([3,'before'])
+Z(z[41])
+Z([3,'onClickAskSummary'])
+Z([3,'btn'])
+Z(z[38])
+Z([3,'https://p1.meituan.net/waimaiwxapp/a12b935a8cde626afe81d67618c477c6819.png'])
+Z([a,[[2,'||'],[[6],[[6],[[7],[3,'detailData']],[3,'inquiry_summary_button']],[3,'text']],[1,'']]])
+Z([[6],[[7],[3,'detailData']],[3,'prescription_button']])
+Z(z[42])
+Z(z[49])
+Z([3,'onClickDetailsShow'])
+Z(z[45])
+Z(z[38])
+Z([3,'https://p0.meituan.net/waimaiwxapp/b71e94e42ccce0afbb0c63e825a26561507.png'])
+Z([a,[[2,'||'],[[6],[[6],[[7],[3,'detailData']],[3,'prescription_button']],[3,'text']],[1,'']]])
+Z([[6],[[7],[3,'detailData']],[3,'inquiry_order']])
+Z(z[20])
+Z(z[21])
+Z([3,'订单信息'])
+Z(z[23])
+Z(z[24])
+Z(z[25])
+Z([3,'订单号码'])
+Z(z[27])
+Z([a,[[2,'||'],[[7],[3,'orderViewId']],[1,'']]])
+Z([3,'copyText'])
+Z([3,'copy'])
+Z([3,'复制'])
+Z(z[24])
+Z(z[25])
+Z([3,'订单类型'])
+Z(z[27])
+Z([a,[[2,'||'],[[6],[[6],[[7],[3,'detailData']],[3,'inquiry_order']],[3,'service_type']],[1,'']]])
+Z(z[24])
+Z(z[25])
+Z([3,'下单时间'])
+Z(z[27])
+Z([a,[[2,'||'],[[6],[[6],[[7],[3,'detailData']],[3,'inquiry_order']],[3,'order_pay_time']],[1,'']]])
+Z(z[24])
+Z(z[25])
+Z([3,'订单金额'])
+Z(z[27])
+Z([a,[[2,'||'],[[6],[[6],[[7],[3,'detailData']],[3,'inquiry_order']],[3,'order_pay_total']],[1,'']]])
+Z([[6],[[6],[[7],[3,'detailData']],[3,'inquiry_order']],[3,'inquiry_coupon']])
+Z([3,'form-item coupon-view'])
+Z([3,'coupon'])
+Z([3,'coupon-img'])
+Z([3,'https://p0.meituan.net/waimaiwxapp/e1b61e41c64c454834d6010fed2502c81006.png'])
+Z(z[25])
+Z([3,'问诊红包'])
+Z(z[27])
+Z([3,'color:#FE4C29'])
+Z([a,[[6],[[6],[[7],[3,'detailData']],[3,'inquiry_order']],[3,'inquiry_coupon']]])
+Z([3,'actual-pay'])
+Z([3,'实付款'])
+Z([a,[[6],[[6],[[7],[3,'detailData']],[3,'inquiry_order']],[3,'order_pay_real']]])
+Z([3,'reach-bottom'])
+Z([3,'到底了~'])
+Z([[6],[[7],[3,'detailData']],[3,'bottom_button']])
+Z([3,'onClickBottomBtn'])
+Z([3,'continue-inquiry'])
+Z([a,z[37][1],[[6],[[7],[3,'btnTypes']],[[2,'-'],[[6],[[6],[[7],[3,'detailData']],[3,'bottom_button']],[3,'style']],[1,1]]]])
+Z([a,[[2,'||'],[[6],[[6],[[7],[3,'detailData']],[3,'bottom_button']],[3,'text']],[1,'']]])
+Z([3,'height: env(safe-area-inset-bottom);'])
+Z([[7],[3,'askSummaryShow']])
+Z([3,'closeAskSummary'])
+Z(z[41])
+Z([3,'closeDetailsShow'])
+Z([3,'onSavePicture'])
+Z([[7],[3,'detailsShow']])
+Z(z[49])
+Z([[6],[[7],[3,'toast']],[3,'duration']])
+Z([[6],[[7],[3,'toast']],[3,'message']])
+Z([[6],[[7],[3,'toast']],[3,'show']])
+})(__WXML_GLOBAL__.ops_cached.$gwx59_XC_48_1);return __WXML_GLOBAL__.ops_cached.$gwx59_XC_48_1
+}
+__WXML_GLOBAL__.ops_set.$gwx59_XC_48=z;
+__WXML_GLOBAL__.ops_init.$gwx59_XC_48=true;
+var x=['./sub_drug/sub-drug-inner/inquiry/order-status/index.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx59_XC_48_1()
+var hO9=_mz(z,'nav-bar',['showBack',-1,'navStyle',0],[],e,s,gg)
+_(r,hO9)
+var oP9=_n('loading-page')
+_rz(z,oP9,'show',1,e,s,gg)
+_(r,oP9)
+var cQ9=_mz(z,'error',['bind:tabErrorBase',2,'img',1,'isInner',2,'message',3,'show',4,'textConfirm',5,'zindex',6],[],e,s,gg)
+_(r,cQ9)
+var oR9=_n('view')
+_rz(z,oR9,'class',9,e,s,gg)
+var eV9=_n('view')
+_rz(z,eV9,'class',10,e,s,gg)
+var oX9=_n('text')
+var xY9=_oz(z,11,e,s,gg)
+_(oX9,xY9)
+_(eV9,oX9)
+var bW9=_v()
+_(eV9,bW9)
+if(_oz(z,12,e,s,gg)){bW9.wxVkey=1
+var oZ9=_n('text')
+_rz(z,oZ9,'class',13,e,s,gg)
+var f19=_oz(z,14,e,s,gg)
+_(oZ9,f19)
+_(bW9,oZ9)
+}
+bW9.wxXCkey=1
+_(oR9,eV9)
+var c29=_n('view')
+_rz(z,c29,'class',15,e,s,gg)
+var h39=_oz(z,16,e,s,gg)
+_(c29,h39)
+_(oR9,c29)
+var o49=_mz(z,'doctor-card',['doctorCardShow',17,'doctor_info',1],[],e,s,gg)
+_(oR9,o49)
+var lS9=_v()
+_(oR9,lS9)
+if(_oz(z,19,e,s,gg)){lS9.wxVkey=1
+var c59=_n('view')
+_rz(z,c59,'class',20,e,s,gg)
+var o69=_n('view')
+_rz(z,o69,'class',21,e,s,gg)
+var l79=_oz(z,22,e,s,gg)
+_(o69,l79)
+_(c59,o69)
+var a89=_n('view')
+_rz(z,a89,'class',23,e,s,gg)
+var t99=_n('view')
+_rz(z,t99,'class',24,e,s,gg)
+var e09=_n('view')
+_rz(z,e09,'class',25,e,s,gg)
+var bA0=_oz(z,26,e,s,gg)
+_(e09,bA0)
+_(t99,e09)
+var oB0=_n('view')
+_rz(z,oB0,'class',27,e,s,gg)
+var xC0=_oz(z,28,e,s,gg)
+_(oB0,xC0)
+_(t99,oB0)
+_(a89,t99)
+var oD0=_n('view')
+_rz(z,oD0,'class',29,e,s,gg)
+var fE0=_n('view')
+_rz(z,fE0,'class',30,e,s,gg)
+var cF0=_oz(z,31,e,s,gg)
+_(fE0,cF0)
+_(oD0,fE0)
+var hG0=_n('view')
+_rz(z,hG0,'class',32,e,s,gg)
+var oH0=_oz(z,33,e,s,gg)
+_(hG0,oH0)
+_(oD0,hG0)
+_(a89,oD0)
+var cI0=_n('view')
+_rz(z,cI0,'class',34,e,s,gg)
+var oJ0=_v()
+_(cI0,oJ0)
+if(_oz(z,35,e,s,gg)){oJ0.wxVkey=1
+var bO0=_mz(z,'view',['bindtap',36,'class',1],[],e,s,gg)
+var oP0=_mz(z,'image',['class',38,'src',1],[],e,s,gg)
+_(bO0,oP0)
+var xQ0=_oz(z,40,e,s,gg)
+_(bO0,xQ0)
+_(oJ0,bO0)
+}
+var lK0=_v()
+_(cI0,lK0)
+if(_oz(z,41,e,s,gg)){lK0.wxVkey=1
+var oR0=_n('view')
+_rz(z,oR0,'class',42,e,s,gg)
+_(lK0,oR0)
+}
+var aL0=_v()
+_(cI0,aL0)
+if(_oz(z,43,e,s,gg)){aL0.wxVkey=1
+var fS0=_mz(z,'view',['bindtap',44,'class',1],[],e,s,gg)
+var cT0=_mz(z,'image',['class',46,'src',1],[],e,s,gg)
+_(fS0,cT0)
+var hU0=_oz(z,48,e,s,gg)
+_(fS0,hU0)
+_(aL0,fS0)
+}
+var tM0=_v()
+_(cI0,tM0)
+if(_oz(z,49,e,s,gg)){tM0.wxVkey=1
+var oV0=_n('view')
+_rz(z,oV0,'class',50,e,s,gg)
+_(tM0,oV0)
+}
+var eN0=_v()
+_(cI0,eN0)
+if(_oz(z,51,e,s,gg)){eN0.wxVkey=1
+var cW0=_mz(z,'view',['bindtap',52,'class',1],[],e,s,gg)
+var oX0=_mz(z,'image',['class',54,'src',1],[],e,s,gg)
+_(cW0,oX0)
+var lY0=_oz(z,56,e,s,gg)
+_(cW0,lY0)
+_(eN0,cW0)
+}
+oJ0.wxXCkey=1
+oJ0.wxXCkey=3
+lK0.wxXCkey=1
+aL0.wxXCkey=1
+aL0.wxXCkey=3
+tM0.wxXCkey=1
+eN0.wxXCkey=1
+eN0.wxXCkey=3
+_(a89,cI0)
+_(c59,a89)
+_(lS9,c59)
+}
+var aT9=_v()
+_(oR9,aT9)
+if(_oz(z,57,e,s,gg)){aT9.wxVkey=1
+var aZ0=_n('view')
+_rz(z,aZ0,'class',58,e,s,gg)
+var t10=_n('view')
+_rz(z,t10,'class',59,e,s,gg)
+var e20=_oz(z,60,e,s,gg)
+_(t10,e20)
+_(aZ0,t10)
+var b30=_n('view')
+_rz(z,b30,'class',61,e,s,gg)
+var x50=_n('view')
+_rz(z,x50,'class',62,e,s,gg)
+var o60=_n('view')
+_rz(z,o60,'class',63,e,s,gg)
+var f70=_oz(z,64,e,s,gg)
+_(o60,f70)
+_(x50,o60)
+var c80=_n('view')
+_rz(z,c80,'class',65,e,s,gg)
+var h90=_oz(z,66,e,s,gg)
+_(c80,h90)
+var o00=_mz(z,'view',['bindtap',67,'class',1],[],e,s,gg)
+var cAAB=_oz(z,69,e,s,gg)
+_(o00,cAAB)
+_(c80,o00)
+_(x50,c80)
+_(b30,x50)
+var oBAB=_n('view')
+_rz(z,oBAB,'class',70,e,s,gg)
+var lCAB=_n('view')
+_rz(z,lCAB,'class',71,e,s,gg)
+var aDAB=_oz(z,72,e,s,gg)
+_(lCAB,aDAB)
+_(oBAB,lCAB)
+var tEAB=_n('view')
+_rz(z,tEAB,'class',73,e,s,gg)
+var eFAB=_oz(z,74,e,s,gg)
+_(tEAB,eFAB)
+_(oBAB,tEAB)
+_(b30,oBAB)
+var bGAB=_n('view')
+_rz(z,bGAB,'class',75,e,s,gg)
+var oHAB=_n('view')
+_rz(z,oHAB,'class',76,e,s,gg)
+var xIAB=_oz(z,77,e,s,gg)
+_(oHAB,xIAB)
+_(bGAB,oHAB)
+var oJAB=_n('view')
+_rz(z,oJAB,'class',78,e,s,gg)
+var fKAB=_oz(z,79,e,s,gg)
+_(oJAB,fKAB)
+_(bGAB,oJAB)
+_(b30,bGAB)
+var cLAB=_n('view')
+_rz(z,cLAB,'class',80,e,s,gg)
+var hMAB=_n('view')
+_rz(z,hMAB,'class',81,e,s,gg)
+var oNAB=_oz(z,82,e,s,gg)
+_(hMAB,oNAB)
+_(cLAB,hMAB)
+var cOAB=_n('view')
+_rz(z,cOAB,'class',83,e,s,gg)
+var oPAB=_oz(z,84,e,s,gg)
+_(cOAB,oPAB)
+_(cLAB,cOAB)
+_(b30,cLAB)
+var o40=_v()
+_(b30,o40)
+if(_oz(z,85,e,s,gg)){o40.wxVkey=1
+var lQAB=_n('view')
+_rz(z,lQAB,'class',86,e,s,gg)
+var aRAB=_n('view')
+_rz(z,aRAB,'class',87,e,s,gg)
+var tSAB=_mz(z,'image',['class',88,'src',1],[],e,s,gg)
+_(aRAB,tSAB)
+var eTAB=_n('view')
+_rz(z,eTAB,'class',90,e,s,gg)
+var bUAB=_oz(z,91,e,s,gg)
+_(eTAB,bUAB)
+_(aRAB,eTAB)
+_(lQAB,aRAB)
+var oVAB=_mz(z,'view',['class',92,'style',1],[],e,s,gg)
+var xWAB=_oz(z,94,e,s,gg)
+_(oVAB,xWAB)
+_(lQAB,oVAB)
+_(o40,lQAB)
+var oXAB=_n('view')
+_rz(z,oXAB,'class',95,e,s,gg)
+var fYAB=_oz(z,96,e,s,gg)
+_(oXAB,fYAB)
+var cZAB=_n('text')
+var h1AB=_oz(z,97,e,s,gg)
+_(cZAB,h1AB)
+_(oXAB,cZAB)
+_(o40,oXAB)
+}
+o40.wxXCkey=1
+o40.wxXCkey=3
+_(aZ0,b30)
+_(aT9,aZ0)
+}
+var o2AB=_n('view')
+_rz(z,o2AB,'class',98,e,s,gg)
+var c3AB=_oz(z,99,e,s,gg)
+_(o2AB,c3AB)
+_(oR9,o2AB)
+var tU9=_v()
+_(oR9,tU9)
+if(_oz(z,100,e,s,gg)){tU9.wxVkey=1
+var o4AB=_mz(z,'view',['bindtap',101,'class',1],[],e,s,gg)
+var l5AB=_n('view')
+_rz(z,l5AB,'class',103,e,s,gg)
+var a6AB=_oz(z,104,e,s,gg)
+_(l5AB,a6AB)
+_(o4AB,l5AB)
+_(tU9,o4AB)
+}
+var t7AB=_n('view')
+_rz(z,t7AB,'style',105,e,s,gg)
+_(oR9,t7AB)
+lS9.wxXCkey=1
+lS9.wxXCkey=3
+aT9.wxXCkey=1
+aT9.wxXCkey=3
+tU9.wxXCkey=1
+_(r,oR9)
+var e8AB=_mz(z,'summary',['askSummaryShow',106,'bind:closeAskSummary',1,'inquiry_summary_button',2],[],e,s,gg)
+_(r,e8AB)
+var b9AB=_mz(z,'prescription',['bind:closeDetailsShow',109,'bind:onSavePicture',1,'detailsShow',2,'prescription_button',3],[],e,s,gg)
+_(r,b9AB)
+var o0AB=_mz(z,'toast',['duration',113,'message',1,'show',2],[],e,s,gg)
+_(r,o0AB)
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+outerGlobal.__wxml_comp_version__=0.02
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx59_XC_48";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+if(typeof(outerGlobal.__webview_engine_version__)!='undefined'&&outerGlobal.__webview_engine_version__+1e-6>=0.02+1e-6&&outerGlobal.__mergeData__)
+{
+env=outerGlobal.__mergeData__(env,dd);
+}
+try{
+main(env,{},root,global);
+_tsd(root)
+if(typeof(outerGlobal.__webview_engine_version__)=='undefined'|| outerGlobal.__webview_engine_version__+1e-6<0.01+1e-6){return _ev(root);}
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx59_XC_48();	if (__vd_version_info__.delayedGwx) __wxAppCode__['sub_drug/sub-drug-inner/inquiry/order-status/index.wxml'] = [$gwx59_XC_48, './sub_drug/sub-drug-inner/inquiry/order-status/index.wxml'];else __wxAppCode__['sub_drug/sub-drug-inner/inquiry/order-status/index.wxml'] = $gwx59_XC_48( './sub_drug/sub-drug-inner/inquiry/order-status/index.wxml' );
+	
+var noCss=typeof __vd_version_info__!=='undefined'&&__vd_version_info__.noCss===true;if(!noCss){__wxAppCode__['sub_drug/sub-drug-inner/inquiry/order-status/index.wxss'] = setCssToHead([[2,"./sub_drug/app.wxss"],".",[1],"order-status-container{background:#f5f5f6;box-sizing:border-box;padding:0 ",[0,24]," calc(",[0,128]," + env(safe-area-inset-bottom));width:100%}\n.",[1],"status{color:#222426;font-size:",[0,48],";font-weight:500;height:",[0,58],";line-height:",[0,58],";margin-left:",[0,8],"}\n.",[1],"status-text{color:#575858;font-size:",[0,28],";height:",[0,34],";line-height:",[0,34],";margin:",[0,8]," 0 ",[0,24]," ",[0,8],"}\n.",[1],"info-card{background:#fff;border-radius:",[0,24],";box-sizing:border-box;margin-top:",[0,16],";overflow:hidden;padding:",[0,32]," ",[0,24]," 0;width:100%}\n.",[1],"info-card .",[1],"header{color:#222426;font-size:",[0,32],";font-weight:500;height:",[0,40],";line-height:",[0,40],";width:100%}\n.",[1],"info-card .",[1],"body{border-top:.5px solid #f5f5f6;margin-top:",[0,32],";padding-top:",[0,32],";width:100%}\n.",[1],"info-card .",[1],"form-item{display:flex;font-size:",[0,28],";justify-content:space-between;margin-bottom:",[0,32],"}\n.",[1],"info-card .",[1],"form-item .",[1],"key{align-items:center;color:#858687;display:flex;flex-shrink:0;width:",[0,194],"}\n.",[1],"info-card .",[1],"form-item .",[1],"value{align-items:center;color:#222426;display:flex}\n.",[1],"value .",[1],"copy{background:#fff;border-radius:",[0,32],";box-shadow:inset 0 0 0 .5px #c4c4c4;font-size:",[0,24],";margin-left:",[0,20],";padding:",[0,8]," ",[0,16],"}\n.",[1],"info-card .",[1],"bottom{align-items:center;background:#fafafa;border-top:.5px solid #f1f1f2;display:flex;position:relative;right:",[0,24],";width:",[0,702],"}\n.",[1],"info-card .",[1],"bottom .",[1],"btn{align-items:center;color:#222426;display:flex;flex:1;font-size:",[0,24],";justify-content:center;padding:",[0,24]," 0}\n.",[1],"bottom .",[1],"btn.",[1],"single{font-size:",[0,28],"}\n.",[1],"bottom .",[1],"before{background:#f1f1f2;height:",[0,32],";width:",[0,2],"}\n.",[1],"info-card .",[1],"bottom .",[1],"icon{height:",[0,48],";margin-right:",[0,8],";width:",[0,48],"}\n.",[1],"reach-bottom{color:#bcbcbd;font-size:",[0,24],";height:",[0,30],";line-height:",[0,30],";padding:",[0,24],";text-align:center}\n.",[1],"continue-inquiry{background:#fff;bottom:0;box-sizing:border-box;left:0;padding:",[0,24]," ",[0,24]," calc(",[0,32]," + env(safe-area-inset-bottom));position:fixed;width:100%}\n.",[1],"continue-inquiry .",[1],"btn{border-radius:",[0,40],";font-size:",[0,32],";font-weight:500;line-height:",[0,44],";padding:",[0,18],";text-align:center}\n.",[1],"continue-inquiry .",[1],"black{box-shadow:inset 0 0 0 1px #d3d3d3;color:#575858}\n.",[1],"continue-inquiry .",[1],"yellow-black{background-image:linear-gradient(135deg,#ffe14d,#ffc34d);color:#222426}\n.",[1],"continue-inquiry .",[1],"yellow{box-shadow:inset 0 0 0 1px #ff8000;color:#ff8000}\n.",[1],"count-time{color:#ff8000}\n.",[1],"form-item .",[1],"coupon{align-items:center;display:flex}\n.",[1],"form-item .",[1],"coupon-img{height:",[0,32],";margin-right:",[0,12],";width:",[0,32],"}\n.",[1],"info-card .",[1],"coupon-view{border-top:",[0,1]," solid #f5f5f6;padding-top:",[0,32],"}\n.",[1],"actual-pay{align-items:center;color:#222426;display:flex;font-size:",[0,28],";justify-content:flex-end;margin-bottom:",[0,24],"}\n.",[1],"actual-pay wx-text{align-self:flex-end;color:#222426;font-size:",[0,36],";font-weight:500;margin-left:",[0,13],"}\n",],"Some selectors are not allowed in component wxss, including tag name selectors, ID selectors, and attribute selectors.(./sub_drug/sub-drug-inner/inquiry/order-status/index.wxss:1:2815)",{path:"./sub_drug/sub-drug-inner/inquiry/order-status/index.wxss"});
+}

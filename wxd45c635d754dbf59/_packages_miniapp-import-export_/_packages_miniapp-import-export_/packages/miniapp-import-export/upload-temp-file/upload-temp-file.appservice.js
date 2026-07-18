@@ -1,0 +1,78 @@
+$gwx3_XC_13=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx3_XC_13 || [];
+function gz$gwx3_XC_13_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx3_XC_13_1)return __WXML_GLOBAL__.ops_cached.$gwx3_XC_13_1
+__WXML_GLOBAL__.ops_cached.$gwx3_XC_13_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([[8],'root',[[7],[3,'root']]])
+Z([3,'REMAX_TPL'])
+Z([[8],'root',[[7],[3,'modalRoot']]])
+Z(z[1])
+})(__WXML_GLOBAL__.ops_cached.$gwx3_XC_13_1);return __WXML_GLOBAL__.ops_cached.$gwx3_XC_13_1
+}
+__WXML_GLOBAL__.ops_set.$gwx3_XC_13=z;
+__WXML_GLOBAL__.ops_init.$gwx3_XC_13=true;
+var x=['./packages/miniapp-import-export/upload-temp-file/upload-temp-file.wxml','/base.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx3_XC_13_1()
+var cXD=e_[x[0]].i
+_ai(cXD,x[1],e_,x[0],1,1)
+var hYD=_v()
+_(r,hYD)
+var oZD=_oz(z,1,e,s,gg)
+var c1D=_gd(x[0],oZD,e_,d_)
+if(c1D){
+var o2D=_1z(z,0,e,s,gg) || {}
+var cur_globalf=gg.f
+hYD.wxXCkey=3
+c1D(o2D,o2D,hYD,gg)
+gg.f=cur_globalf
+}
+else _w(oZD,x[0],1,40)
+var l3D=_v()
+_(r,l3D)
+var a4D=_oz(z,3,e,s,gg)
+var t5D=_gd(x[0],a4D,e_,d_)
+if(t5D){
+var e6D=_1z(z,2,e,s,gg) || {}
+var cur_globalf=gg.f
+l3D.wxXCkey=3
+t5D(e6D,e6D,l3D,gg)
+gg.f=cur_globalf
+}
+else _w(a4D,x[0],1,90)
+cXD.pop()
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[x[1]],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx3_XC_13";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx3_XC_13();	if (__vd_version_info__.delayedGwx) __wxAppCode__['packages/miniapp-import-export/upload-temp-file/upload-temp-file.wxml'] = [$gwx3_XC_13, './packages/miniapp-import-export/upload-temp-file/upload-temp-file.wxml'];else __wxAppCode__['packages/miniapp-import-export/upload-temp-file/upload-temp-file.wxml'] = $gwx3_XC_13( './packages/miniapp-import-export/upload-temp-file/upload-temp-file.wxml' );
+	;__wxRoute = "packages/miniapp-import-export/upload-temp-file/upload-temp-file";__wxRouteBegin = true;__wxAppCurrentFile__="packages/miniapp-import-export/upload-temp-file/upload-temp-file.js";define("packages/miniapp-import-export/upload-temp-file/upload-temp-file.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+require("./../../../runtime.js"),require("../deps/e34b78fb.js"),require("../deps/e96d2099.js"),require("../deps/7a2715ed.js"),require("../deps/fb62db93.js"),require("../deps/3ea1a063.js"),require("../deps/39258886.js"),require("../deps/d58ab7f3.js"),require("../deps/8487b8a2.js"),require("../deps/e005b395.js"),require("../deps/28b710a6.js"),require("../deps/ddf4c616.js"),require("../deps/2d928649.js"),require("../deps/55a969f2.js"),require("../deps/9bdee05e.js"),require("../deps/8715179d.js"),require("../deps/6a114300.js"),require("../deps/1630fe61.js"),require("../deps/7aecd996.js"),require("../deps/8c138e57.js"),require("../deps/4a7b2e0d.js"),require("../deps/cef07293.js"),require("../deps/4ea13429.js"),require("../deps/7a411095.js"),require("../deps/8288b2a7.js"),require("../deps/d4d11521.js"),require("../deps/8d8c68f1.js"),require("../deps/7c8823e0.js"),require("../deps/dbedf60f.js"),require("../deps/0f959c28.js"),require("../deps/299596ab.js"),require("../deps/9dfff6f0.js"),require("../deps/9c9f2414.js"),require("../deps/5852ea56.js"),require("../deps/5cea99a7.js"),require("../deps/f1e0526f.js"),require("../deps/a5c1b276.js"),require("../deps/4c0732f0.js"),require("../deps/73d27561.js"),require("../deps/c4b029fb.js"),require("../deps/74999efa.js"),require("../deps/2929f38f.js"),require("../deps/79047945.js"),require("../deps/a3d0f519.js"),require("../deps/98a9fdf7.js"),require("../deps/168842c0.js"),require("../deps/99a5c1fb.js"),require("../deps/6f8a15f8.js"),require("./../packages-vendors.js"),require("./../../../remax-vendors.js"),require("./../../../remax-styles.js"),(wx.webpackJsonp=wx.webpackJsonp||[]).push([[110],{328:function(e,r,t){},660:function(e,r,t){e.exports=t(876)},876:function(e,r,t){"use strict";t.r(r);var n=t(9),o=t(0),i=t.n(o),u=t(6),c=t(5),a=t(10),s=t(12),l=t(3),f=t.n(l),p=t(42),d=t(27),b=t(15),j=t(7),y=t(4),v=t(124),m=t(2),O=t(51),h=t(16),q=t(45),w=t(35),g=t(63),x=t(133),_=t(140),P=t(197);function T(e){return T="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},T(e)}function E(e,r){for(var t=0;t<r.length;t++){var n=r[t];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(e,n.key,n)}}function S(e,r,t){return r&&E(e.prototype,r),t&&E(e,t),Object.defineProperty(e,"prototype",{writable:!1}),e}function M(e,r){if(!(e instanceof r))throw new TypeError("Cannot call a class as a function")}function k(e,r){if("function"!=typeof r&&null!==r)throw new TypeError("Super expression must either be null or a function");e.prototype=Object.create(r&&r.prototype,{constructor:{value:e,writable:!0,configurable:!0}}),Object.defineProperty(e,"prototype",{writable:!1}),r&&C(e,r)}function A(e){var r=F();return function(){var t,n=R(e);if(r){var o=R(this).constructor;t=Reflect.construct(n,arguments,o)}else t=n.apply(this,arguments);return function(e,r){if(r&&("object"===T(r)||"function"==typeof r))return r;if(void 0!==r)throw new TypeError("Derived constructors may only return object or undefined");return function(e){if(void 0===e)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return e}(e)}(this,t)}}function I(e){var r="function"==typeof Map?new Map:void 0;return I=function(e){if(null===e||(t=e,-1===Function.toString.call(t).indexOf("[native code]")))return e;var t;if("function"!=typeof e)throw new TypeError("Super expression must either be null or a function");if(void 0!==r){if(r.has(e))return r.get(e);r.set(e,n)}function n(){return D(e,arguments,R(this).constructor)}return n.prototype=Object.create(e.prototype,{constructor:{value:n,enumerable:!1,writable:!0,configurable:!0}}),C(n,e)},I(e)}function D(e,r,t){return D=F()?Reflect.construct:function(e,r,t){var n=[null];n.push.apply(n,r);var o=new(Function.bind.apply(e,n));return t&&C(o,t.prototype),o},D.apply(null,arguments)}function F(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],(function(){}))),!0}catch(e){return!1}}function C(e,r){return C=Object.setPrototypeOf||function(e,r){return e.__proto__=r,e},C(e,r)}function R(e){return R=Object.setPrototypeOf?Object.getPrototypeOf:function(e){return e.__proto__||Object.getPrototypeOf(e)},R(e)}var U=function(e){k(t,e);var r=A(t);function t(){return M(this,t),r.apply(this,arguments)}return S(t)}(I(Error)),z=function(e){k(t,e);var r=A(t);function t(e){var n;return M(this,t),(n=r.call(this,Object(m.b)("docs.importErrorUnsupportedDocFormat",{formats:null==e?void 0:e.join("/")}))).validExtension=e,n}return S(t)}(I(Error)),L=function(e){k(t,e);var r=A(t);function t(){return M(this,t),r.call(this,Object(m.b)("docs.uploadTempFileExceed"))}return S(t)}(I(Error)),B=function(e){k(t,e);var r=A(t);function t(e){var n;return M(this,t),(n=r.call(this,e)).errMsg=e,n}return S(t)}(I(Error)),J=function(e,r){if(e instanceof U)return e;if(e instanceof z)return e;if(e instanceof L)return e;if(n=e.errno,[5].includes(n)){var t=e.errMsg;return r.includes(P.a.MEDIA_TO_TEXT)&&(t=Object(m.b)("docs.contentTimeout")),new B(t)}var n;return e};t(328);function N(e,r){var t=Object.keys(e);if(Object.getOwnPropertySymbols){var n=Object.getOwnPropertySymbols(e);r&&(n=n.filter((function(r){return Object.getOwnPropertyDescriptor(e,r).enumerable}))),t.push.apply(t,n)}return t}function Q(e,r,t){return r in e?Object.defineProperty(e,r,{value:t,enumerable:!0,configurable:!0,writable:!0}):e[r]=t,e}function V(e,r,t,n,o,i,u){try{var c=e[i](u),a=c.value}catch(e){return void t(e)}c.done?r(a):Promise.resolve(a).then(n,o)}function W(e){return function(){var r=this,t=arguments;return new Promise((function(n,o){var i=e.apply(r,t);function u(e){V(i,n,o,u,c,"next",e)}function c(e){V(i,n,o,u,c,"throw",e)}u(void 0)}))}}function $(e,r){return function(e){if(Array.isArray(e))return e}(e)||function(e,r){var t=null==e?null:"undefined"!=typeof Symbol&&e[Symbol.iterator]||e["@@iterator"];if(null==t)return;var n,o,i=[],u=!0,c=!1;try{for(t=t.call(e);!(u=(n=t.next()).done)&&(i.push(n.value),!r||i.length!==r);u=!0);}catch(e){c=!0,o=e}finally{try{u||null==t.return||t.return()}finally{if(c)throw o}}return i}(e,r)||function(e,r){if(!e)return;if("string"==typeof e)return H(e,r);var t=Object.prototype.toString.call(e).slice(8,-1);"Object"===t&&e.constructor&&(t=e.constructor.name);if("Map"===t||"Set"===t)return Array.from(e);if("Arguments"===t||/^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t))return H(e,r)}(e,r)||function(){throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")}()}function H(e,r){(null==r||r>e.length)&&(r=e.length);for(var t=0,n=new Array(r);t<r;t++)n[t]=e[t];return n}var X=function(e){var r,t=e.loginInfo,n=e.callbackUrl,c=e.extension,a=e.chooseMessageFileType,l=e.chooseMediaType,P=e.aid_position,T=void 0===P?"".concat(j.default.isWeChatOrWeCom?"wxmore":"qqmore","_chat"):P,E=$(Object(x.a)(1173!==y.d.scene?t:void 0,"/",!0,{fileLimit:1,extension:c,type:a,mediaType:l}),1)[0],S=Object(o.useMemo)((function(){var e,r;if(1173!==y.d.scene){var t;if(!(r=null==E||null===(t=E.tasks)||void 0===t?void 0:t[0].file))return;return null==E||E.cancelAll(),r}return(r=null===(e=y.d.forwardMaterials)||void 0===e?void 0:e[0])||Object(s.j)("shareNotValid"),r}),[E]),M=Object(o.useMemo)((function(){if(S)return/pdf/i.test(Object(d.d)(S.name))}),[S]),k=Object(o.useCallback)((function(){y.d.forwardMaterials=void 0}),[]),A=Object(o.useMemo)((function(){return S&&function(e){var r=Object(d.e)(e.name),t=v.a.createHash("md5").update(r).digest("hex");return Object.assign({},e,{name:"".concat(r,"_").concat(t,".").concat(Object(d.d)(e.name))})}(S)}),[S]),I=Object(o.useMemo)((function(){return S?Object(d.d)(S.name)||Object(d.d)(S.path):""}),[S]),D=$(Object(p.a)(t&&A&&W(f.a.mark((function e(){return f.a.wrap((function(e){for(;;)switch(e.prev=e.next){case 0:if(e.prev=0,!c||c.includes(I)){e.next=3;break}throw new z(c);case 3:if(!(S&&S.size>1073741824)){e.next=5;break}throw new L;case 5:return e.next=7,Object(O.uploadTempFile)(t,A);case 7:return e.abrupt("return",e.sent);case 10:throw e.prev=10,e.t0=e.catch(0),J(e.t0,n);case 13:return e.prev=13,k(),e.finish(13);case 16:case"end":return e.stop()}}),e,null,[[0,10,13,16]])}))),[t,A]),2),F=D[0],C=D[1],R=Object(o.useCallback)((function(e){if(!S)return"";var r=M?"upload":"import",t=Object(q.g)(Object(d.d)(S.name),"upload"===r?g.a.DriveOnly:g.a.DocPreferred),n=e===w.a.Overlimit?"".concat(r,"overlimit"):"space";return Object(h.b)(T,n,t)}),[T,S,M]);return Object(o.useEffect)((function(){if(null!=F&&F.url){var e=function(e){for(var r=1;r<arguments.length;r++){var t=null!=arguments[r]?arguments[r]:{};r%2?N(Object(t),!0).forEach((function(r){Q(e,r,t[r])})):Object.getOwnPropertyDescriptors?Object.defineProperties(e,Object.getOwnPropertyDescriptors(t)):N(Object(t)).forEach((function(r){Object.defineProperty(e,r,Object.getOwnPropertyDescriptor(t,r))}))}return e}({key:null==F?void 0:F.key,title:(null==S?void 0:S.name)||(null==A?void 0:A.name),size:null==S?void 0:S.size,file_extension:I,scene:y.d.scene},1173===y.d.scene&&{from_page:j.default.isQQOrTim?"qq_mini_pic_more_open":"wx_mini_pic_more_open"}),r=Object(b.h)(n,e);y.c.redirectTo({url:Object(u.encodePagePath)("/pages/webview/webview",{url:r})})}}),[n,F,S,I,A]),t?i.a.createElement(_.b,{overLimitAid:R(w.a.Overlimit),overSizeAid:R(w.a.Oversize),error:C,loadingText:Object(m.b)("docs.importSimpleLoading"),importErrorText:null!==(r=null==C?void 0:C.message)&&void 0!==r?r:Object(m.b)("docs.thirdImportFail"),returnType:_.a.reLaunchToList,extra:{ver7:"upload"}}):null};function G(e,r){return function(e){if(Array.isArray(e))return e}(e)||function(e,r){var t=null==e?null:"undefined"!=typeof Symbol&&e[Symbol.iterator]||e["@@iterator"];if(null==t)return;var n,o,i=[],u=!0,c=!1;try{for(t=t.call(e);!(u=(n=t.next()).done)&&(i.push(n.value),!r||i.length!==r);u=!0);}catch(e){c=!0,o=e}finally{try{u||null==t.return||t.return()}finally{if(c)throw o}}return i}(e,r)||function(e,r){if(!e)return;if("string"==typeof e)return K(e,r);var t=Object.prototype.toString.call(e).slice(8,-1);"Object"===t&&e.constructor&&(t=e.constructor.name);if("Map"===t||"Set"===t)return Array.from(e);if("Arguments"===t||/^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t))return K(e,r)}(e,r)||function(){throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")}()}function K(e,r){(null==r||r>e.length)&&(r=e.length);for(var t=0,n=new Array(r);t<r;t++)n[t]=e[t];return n}var Y=function(e){var r=Object(u.decodePageOptions)(e),t=r.callbackUrl,n=r.extension,l=r.chooseMessageFileType,f=r.chooseMediaType,p=r.aid_position,d=G(Object(a.f)(),1)[0];Object(c.l)("upload_temp_file","miniapp","clk_temp");var b=Object(o.useMemo)((function(){return null==n?void 0:n.split(",").filter((function(e){return""!==e}))}),[n]);return d?(t||Object(s.j)("shareNotValid"),l||f?i.a.createElement(X,{loginInfo:d,callbackUrl:t,extension:b,chooseMediaType:f,chooseMessageFileType:l,aid_position:p}):i.a.createElement(X,{loginInfo:d,callbackUrl:t,extension:b})):null};Page(Object(n.createPageConfig)(Y,"packages/miniapp-import-export/upload-temp-file/upload-temp-file"))}},[[660,0,2,3,1,12,8,7,10,9,11,6,15,13,14,21,19,17,16,18,20,25,41,27,33,35,42,36,34,43,22,24,38,37,28,29,44,39,26,30,40,31,23,32,47,46,45,48,57,53,5,4]]]);
+},{isPage:true,isComponent:true,currentFile:'packages/miniapp-import-export/upload-temp-file/upload-temp-file.js'});require("packages/miniapp-import-export/upload-temp-file/upload-temp-file.js");

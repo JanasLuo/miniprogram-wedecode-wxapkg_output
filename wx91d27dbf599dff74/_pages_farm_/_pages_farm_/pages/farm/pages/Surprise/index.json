@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"surprise-effect-modal":"./SurpriseEffectModal/index","surprise-invite-modal":"./SurpriseInviteModal/index","surprise-select-modal":"./SurpriseSelectModal/index","surprise-shop-coupon-modal":"./SurpriseShopCouponModal/index"}}

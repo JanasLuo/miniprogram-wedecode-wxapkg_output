@@ -1,0 +1,55 @@
+$gwx47_XC_100=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx47_XC_100 || [];
+function gz$gwx47_XC_100_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx47_XC_100_1)return __WXML_GLOBAL__.ops_cached.$gwx47_XC_100_1
+__WXML_GLOBAL__.ops_cached.$gwx47_XC_100_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([3,'click'])
+Z([3,'mv'])
+Z([[7],[3,'experiment']])
+Z([[7],[3,'itemData']])
+Z([[7],[3,'productPreload']])
+Z([3,'search'])
+})(__WXML_GLOBAL__.ops_cached.$gwx47_XC_100_1);return __WXML_GLOBAL__.ops_cached.$gwx47_XC_100_1
+}
+__WXML_GLOBAL__.ops_set.$gwx47_XC_100=z;
+__WXML_GLOBAL__.ops_init.$gwx47_XC_100=true;
+var x=['./waimai-bargain-sub2/packages/bargain/search/components/customItem/productItem/index.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx47_XC_100_1()
+var lKNB=_mz(z,'product_item',['bind:click',0,'bind:mv',1,'experiment',1,'item',2,'preload',3,'productType',4],[],e,s,gg)
+_(r,lKNB)
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx47_XC_100";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx47_XC_100();	if (__vd_version_info__.delayedGwx) __wxAppCode__['waimai-bargain-sub2/packages/bargain/search/components/customItem/productItem/index.wxml'] = [$gwx47_XC_100, './waimai-bargain-sub2/packages/bargain/search/components/customItem/productItem/index.wxml'];else __wxAppCode__['waimai-bargain-sub2/packages/bargain/search/components/customItem/productItem/index.wxml'] = $gwx47_XC_100( './waimai-bargain-sub2/packages/bargain/search/components/customItem/productItem/index.wxml' );
+	;__wxRoute = "waimai-bargain-sub2/packages/bargain/search/components/customItem/productItem/index";__wxRouteBegin = true;__wxAppCurrentFile__="waimai-bargain-sub2/packages/bargain/search/components/customItem/productItem/index.js";define("waimai-bargain-sub2/packages/bargain/search/components/customItem/productItem/index.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";var e=require("../../../../../../../@babel/runtime/helpers/interopRequireDefault").default,i=require("../../../../../../../@babel/runtime/helpers/objectSpread2"),t=require("../../../../../../../waimai-bargain-sub1/pages/index/components/customItem/wm_special_price_home_product_item/utils/handleItem.js"),a=e(require("../../../../../../../waimai-bargain-sub1/adapter/base/baseComponent/index.js")),_=require("../../../../../../../waimai-bargain-sub1/utils/dinner-car-sale-report.js"),o=require("../../../../../../_migration_/waimai-bargain-sub1/utils/longtime-group-orders/handleGroupOrderType.js"),r=require("../../../../../../../waimai-bargain-sub1/components/productItem/utils.js"),p=e(require("../../../../../../../waimai-bargain-sub1/adapter/apiHooks/index.js"));function s(e,t){var a=t.extraData||{},o=a.input,p=a.searchglobal_id,s=t.recommendListType,l=t.innerIndex,n=e.poi_info,d=n.poi_id,u=n.poi_id_str,c=n.poi_score,m=n.delivery_time_tip,v=e.spu_info,b=v.id,y=v.price,g=v.status,h=v.is_new_user,w=v.sale_count_tip,f=v.exist_group_now,x=v.support_explosive_product,T=v.support_zero_eat,j=v.daojishi_pindan_type,k=v.scene,I=v.trackEvent,L=v.selfPickupStyle,P=v.productLabels,q=e.buriedPoint;return{input:o,searchglobal_id:p,recommendListType:s,innerIndex:l,poi_id:d,poi_id_str:u,poi_score:c,delivery_time_tip:m,id:b,price:y,status:g,is_new_user:h,sale_count_tip:w,exist_group_now:f,support_explosive_product:x,support_zero_eat:T,daojishi_pindan_type:j,scene:k,trackEvent:I,searchLogId:(void 0===q?{}:q).searchLogId,dinnerCarSaleReport:i({},(0,_.dinnerCarSaleReport)(e.spu_info)),activity_tag_type:(0,r.GetExplosiveProductIconType)(e.spu_info),selfPickupStyle:L,productLabels:P}}(0,a.default)({properties:{item:{value:null,type:Object,observer:function(e){(0,t.handleSingleBuyPrice)(e.json_data),this.setData({itemData:e.json_data})}},extraData:{value:null,type:Object},innerIndex:{type:Number,value:-1},pageType:{type:Number,value:0},recommendListType:{type:Number,value:100},productPreload:{type:Boolean,value:!1},experiment:{type:Object,value:{}}},data:{itemData:null},methods:{mv:function(e){var t,a=s((null===(t=e.detail)||void 0===t?void 0:t.item_data)||{},this.properties),_=(0,r.getTagReportInfo)(e.detail.allProductLabels),o=a.searchLogId,p=a.searchglobal_id,l=a.innerIndex,n=a.id,d=a.price,u=a.poi_id_str,c=a.poi_id,m=a.poi_score,v=a.delivery_time_tip,b=a.status,y=a.dinnerCarSaleReport,g=a.input,h=a.sale_count_tip,w=a.exist_group_now,f=a.is_new_user,x=a.support_explosive_product,T=a.support_zero_eat,j=a.daojishi_pindan_type,k=a.scene,I=a.trackEvent,L=a.activity_tag_type,P=a.selfPickupStyle,q=a.productLabels,z=q?q.filter((function(e){return"self_pickup_reduce_label"===e.label})):[],S=i(i({tag:p,search_log_id:o,index:l,spu_id:n,price:d,poi_id:u||c,score:m,delivery_time:v,status:b},y),{},{label_type_name:_,input:g,type:a.recommendListType,daojishi_pindan_type:j,scene_type:k,activity_tag_type:L});if(0===a.recommendListType)this.$base.lxmv("b_waimai_akdocbdk_mv","c_waimai_r61q19u0",S);else if(1===a.recommendListType){var $,D,E,O,R,G;S.belt_id=(null===($=e.detail)||void 0===$||null===(D=$.item_data)||void 0===D||null===(E=D.spu_info.abovePictureTag)||void 0===E?void 0:E.label)||"",2===this.data.pageType?(S.is_show_ziqu=2===(null===(O=e.detail)||void 0===O||null===(R=O.item_data)||void 0===R||null===(G=R.spu_info)||void 0===G?void 0:G.selfPickupStyle)||z.length>0?1:0,this.$base.lxmv("b_waimai_04vgglip_mv","c_waimai_n24xrpnm",S)):this.$base.lxmv("b_waimai_4l52jypk_mv","c_waimai_b13ydzcb",S)}else{var C,K,N,B=i(i({custom:{},input:g,count:l,poi_id:u||c,spu_id:n,price:d,searchglobal_id:p,search_log_id:o,sale:h,score:m,spu_status:b,near_tag:w?1:0,new_tag:f?1:0,subsity_tag:x?1:0,zero_tag:T?1:0,delivery_time:v,daojishi_pindan_type:j,scene_type:k,label_type:(null==I?void 0:I.label_type)||0},y),{},{label_type_name:_,is_show_ziqu:2===P||z.length>0?1:0,belt_id:(null===(C=e.detail)||void 0===C||null===(K=C.item_data.spu_info.abovePictureTag)||void 0===K?void 0:K.label)||"",activity_tag_type:(0,r.GetExplosiveProductIconType)(null===(N=e.detail)||void 0===N?void 0:N.item_data.spu_info)});this.$base.lxmv("b_waimai_sysh4e48_mv","c_waimai_n24xrpnm",B)}},mc:function(e){var t,a=s((null===(t=e.detail)||void 0===t?void 0:t.item_data)||{},this.properties),_=(0,r.getTagReportInfo)(e.detail.allProductLabels),p=a.searchLogId,l=a.searchglobal_id,n=a.innerIndex,d=a.id,u=a.price,c=a.poi_id_str,m=a.poi_id,v=a.poi_score,b=a.delivery_time_tip,y=a.status,g=a.dinnerCarSaleReport,h=a.input,w=a.sale_count_tip,f=a.exist_group_now,x=a.is_new_user,T=a.support_explosive_product,j=a.support_zero_eat,k=a.daojishi_pindan_type,I=a.scene,L=a.trackEvent,P=a.activity_tag_type,q=a.selfPickupStyle,z=a.productLabels,S=z?z.filter((function(e){return"self_pickup_reduce_label"===e.label})):[];if(0===a.recommendListType){var $=i(i({tag:l,search_log_id:p,index:n,spu_id:d,price:u,poi_id:c||m,score:v,delivery_time:b,status:y,input:h},g),{},{label_type_name:_});this.$base.lxmc("b_waimai_akdocbdk_mc","c_waimai_r61q19u0",$),this.$base.logan({content:"无搜索结果发现更多商品卡片点击事件",extraData:a},"K")}else if(1===a.recommendListType){var D,E,O,R,G=i(i({tag:l,search_log_id:p,index:n,spu_id:d,price:u,poi_id:c||m,score:v,delivery_time:b,status:y,type:1,input:h,daojishi_pindan_type:(0,o.handleGroupOrderType)(k),scene_type:I},g),{},{label_type_name:_,belt_id:(null===(D=e.detail)||void 0===D||null===(E=D.item_data)||void 0===E||null===(O=E.spu_info)||void 0===O||null===(R=O.abovePictureTag)||void 0===R?void 0:R.label)||"",activity_tag_type:P,is_show_ziqu:2===q||S.length>0?1:0}),C="b_waimai_4l52jypk_mc",K="c_waimai_b13ydzcb";2===this.properties.pageType&&(C="b_waimai_04vgglip_mc",K="c_waimai_n24xrpnm"),this.$base.lxmc(C,K,G),this.$base.logan({content:"搜索结果发现更多商品卡片点击事件",extraData:G},"K")}else{var N,B,H,V=i(i({custom:{},input:h,count:n,poi_id:c||m,spu_id:d,price:u,searchglobal_id:l,search_log_id:p,sale:w,score:v,spu_status:y,near_tag:f?1:0,new_tag:x?1:0,subsity_tag:T?1:0,zero_tag:j?1:0,delivery_time:b,daojishi_pindan_type:(0,o.handleGroupOrderType)(k),scene_type:I,label_type:(null==L?void 0:L.label_type)||0},g),{},{label_type_name:_,belt_id:(null===(N=e.detail)||void 0===N||null===(B=N.item_data.spu_info.abovePictureTag)||void 0===B?void 0:B.label)||"",activity_tag_type:(0,r.GetExplosiveProductIconType)(null===(H=e.detail)||void 0===H?void 0:H.item_data.spu_info),is_show_ziqu:2===q||S.length>0?1:0});this.$base.lxmc("b_waimai_sysh4e48_mc","c_waimai_n24xrpnm",V),this.$base.logan({content:"wm_special_price_home_product_item",extraData:"有搜索结果，搜索结果卡片点击事件"},"K")}},click:function(e){var i=e.detail;if(i&&i.available){var t=i.item_data||{},a=t.poi_info,_=a.poi_id_str,o=a.poi_id,r=t.spu_info,s=r.id,l=r.groupOrderViewId,n="/packages/bargain/product-detail/index?wm_poi_id=".concat(o,"&poi_id_str=").concat(_,"&spu_id=").concat(s);l&&(n="".concat(n,"&group_order_view_id=").concat(l)),i.available&&p.default.navigateTo({url:n}),this.mc(e)}}}});
+},{isPage:false,isComponent:true,currentFile:'waimai-bargain-sub2/packages/bargain/search/components/customItem/productItem/index.js'});require("waimai-bargain-sub2/packages/bargain/search/components/customItem/productItem/index.js");

@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"search-box":"../.././components/search-box/index","suggest":"../.././components/suggest/index","location-box":"../.././components/location-box/index","history-box":"../.././components/history-box/index","hot-box":"../.././components/hot-box/index","city-item-wx-dynamic":"../.././components/city-item-wx-dynamic/index"}}

@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"card":"./card/Card","main-box":"../../../student_member/_student_member/MainBox/MainBox","countdownbox":"../../../student_member/_student_member/Countdownbox/index","coupon-limit-modal":"../../../student_member/_student_member/CouponLimitModal/CouponLimitModal","ht-modal":"../../../../../components/modal/modal"}}

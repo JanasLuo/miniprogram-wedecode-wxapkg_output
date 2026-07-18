@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"lottery-result-dialog":"./result-dialog/index","lottery-times-panel":"./times-panel/index","reward-detail":"./reward-detail/index","modal":"../modal/modal","helper-modal":"../helperModal/modal","assist-warning":"../assistWarnModal/modal","auto-dialog":"./auto-dialog/index"}}

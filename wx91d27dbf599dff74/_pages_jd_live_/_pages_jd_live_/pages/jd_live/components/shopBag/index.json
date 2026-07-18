@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"shop":"./shop/index","product":"./product/index","activity":"./activity/index","recycle-view":"../../self_npm/@jd/mp-recycle-view/recycle-view","recycle-item":"../../self_npm/@jd/mp-recycle-view/recycle-item"}}

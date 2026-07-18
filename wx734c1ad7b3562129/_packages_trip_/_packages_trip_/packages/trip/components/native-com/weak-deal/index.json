@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"deal-header":"./components/deal-header/index","deal-selection":"./components/deal-selection/index","deal-basic-info":"./components/deal-info/index","deal-footer":"./components/deal-footer/index","detail-decoration":"../detail-decoration/index","empty-content":"../empty-content/index"}}

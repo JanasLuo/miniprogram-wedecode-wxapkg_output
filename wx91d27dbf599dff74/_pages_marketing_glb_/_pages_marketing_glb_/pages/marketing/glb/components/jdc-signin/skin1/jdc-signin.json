@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"signinModal":"./components/signinModal/signinModal","subscribeModal":"./components/subscribeModal/subscribeModal","successModal":"./components/successModal/successModal","scanSuccessModal":"./components/scanSuccessModal/scanSuccessModal","ruleDialog":"./components/ruleDialog/index"}}

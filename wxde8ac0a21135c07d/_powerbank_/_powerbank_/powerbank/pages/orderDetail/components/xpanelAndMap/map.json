@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"cdb-map":"../../../../components/CdbMap/CdbMap","cdb-capsule":"../../../../components/CdbCapsule/CdbCapsule","poi-card":"../../../../components/poiCard/poiCard","yoda-slider":"../../../../../npm/@mtfe/yoda-static-weapp/yoda_modules/component/yoda/yoda"}}

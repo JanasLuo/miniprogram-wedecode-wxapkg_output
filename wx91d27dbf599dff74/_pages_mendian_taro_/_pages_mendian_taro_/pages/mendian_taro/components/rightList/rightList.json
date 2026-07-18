@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"goods-item":"../productItem/productItem","no-more":"../common/nomore/nomore","mloading":"../common/loading/loading","no-data":"../storeTip/storeTip","skeleton":"../skeleton/skeleton","sort":"../sort/sort"}}

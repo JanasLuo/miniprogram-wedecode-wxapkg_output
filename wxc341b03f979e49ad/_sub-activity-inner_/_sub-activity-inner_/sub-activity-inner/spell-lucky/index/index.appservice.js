@@ -1,0 +1,336 @@
+$gwx5_XC_48=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx5_XC_48 || [];
+function gz$gwx5_XC_48_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx5_XC_48_1)return __WXML_GLOBAL__.ops_cached.$gwx5_XC_48_1
+__WXML_GLOBAL__.ops_cached.$gwx5_XC_48_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([[10],[[7],[3,'pageLoading']]])
+Z([3,'page-loading'])
+Z([3,'onTapPage'])
+Z([3,'onTouchMovePage'])
+Z([3,'__fstBindCaptureTouchStart'])
+Z([3,'page-wraper fst-root'])
+Z([[6],[[7],[3,'pageLoading']],[3,'show']])
+Z([3,'packet-wraper'])
+Z([3,'landing-nav'])
+Z([3,'transition: all .2s ease-out;background:#FFF;'])
+Z([3,'true'])
+Z([3,'拼手气领现金红包'])
+Z([3,'middle'])
+Z([3,'font-weight: 400;font-family: PingFangSC-Regular;font-size: 32rpx;'])
+Z([[2,'&&'],[[2,'&&'],[[2,'&&'],[[2,'!'],[[7],[3,'activityInfoError']]],[[2,'!'],[[7],[3,'isActivityFinish']]]],[[2,'!'],[[7],[3,'userNoLogin']]]],[[2,'==='],[[6],[[7],[3,'activityInfo']],[3,'pageStyleExp']],[1,'exp3']]])
+Z([[7],[3,'activityInfo']])
+Z([[7],[3,'activityUuid']])
+Z([[7],[3,'baseInfo']])
+Z([3,'hideJingXiMoudle'])
+Z([3,'speedSet'])
+Z([[7],[3,'g_source']])
+Z([[7],[3,'isActivityFinish']])
+Z([[7],[3,'isShowHotProductPannel']])
+Z([[7],[3,'message_id']])
+Z([[7],[3,'showJingXiMoudle']])
+Z([[2,'&&'],[[2,'&&'],[[2,'!'],[[7],[3,'isActivityFinish']]],[[2,'==='],[[7],[3,'state']],[1,'start']]],[[6],[[7],[3,'activityInfo']],[3,'owner']]])
+Z([[7],[3,'supriseCouponTime']])
+Z(z[15])
+Z(z[16])
+Z(z[17])
+Z([3,'onTapButtonAction'])
+Z([3,'pageReload'])
+Z(z[23])
+Z(z[24])
+Z([[2,'||'],[[2,'||'],[[7],[3,'activityInfoError']],[[7],[3,'isActivityFinish']]],[[7],[3,'userNoLogin']]])
+Z([[2,'||'],[[7],[3,'userNoLogin']],[[2,'&&'],[[7],[3,'testErrorInfo']],[[6],[[7],[3,'testErrorInfo']],[3,'show']]]])
+Z([3,'empty-wrap test-wrap'])
+Z([3,'error-warp'])
+Z([[7],[3,'userNoLogin']])
+Z([3,'onLogin'])
+Z([3,'no-login'])
+Z(z[40])
+Z([1,true])
+Z([3,'登录即可查看附近可参与活动'])
+Z(z[42])
+Z([3,'立即登录'])
+Z([3,'goIndexPage'])
+Z([3,'testing'])
+Z([[6],[[7],[3,'testErrorInfo']],[3,'img']])
+Z(z[42])
+Z([[6],[[7],[3,'testErrorInfo']],[3,'messageList']])
+Z([[6],[[7],[3,'testErrorInfo']],[3,'show']])
+Z([3,'去超市首页逛逛'])
+Z([[2,'!'],[[7],[3,'userNoLogin']]])
+Z(z[15])
+Z(z[42])
+Z(z[16])
+Z(z[17])
+Z(z[23])
+Z(z[15])
+Z(z[42])
+Z(z[16])
+Z(z[17])
+Z(z[23])
+Z([3,'cash-empty'])
+Z([3,'活动太火爆了，请稍后再试～'])
+Z([[2,'&&'],[[2,'!'],[[7],[3,'isActivityFinish']]],[[2,'||'],[[2,'==='],[[6],[[7],[3,'activityInfo']],[3,'newUserStyle']],[1,'origin']],[[2,'!'],[[6],[[7],[3,'activityInfo']],[3,'newUserStyle']]]]])
+Z(z[15])
+Z(z[16])
+Z([[2,'&&'],[[6],[[7],[3,'activityInfo']],[3,'showJingXiPop']],[[2,'!'],[[6],[[7],[3,'luckyDynamicData']],[3,'showDynamic']]]])
+Z(z[23])
+Z([[2,'&&'],[[2,'&&'],[[2,'==='],[[6],[[7],[3,'activityInfo']],[3,'newOldUser']],[1,1]],[[7],[3,'isShowSupriseCouponDialog']]],[[2,'==='],[[6],[[7],[3,'activityInfo']],[3,'newUserStyle']],[1,'newSup']]])
+Z([3,'onClickCouponDialogClose'])
+Z([3,'onClickCouponDialogUse'])
+Z([[6],[[7],[3,'activityInfo']],[3,'couponVO']])
+Z(z[26])
+Z([[7],[3,'showFissionPop']])
+Z(z[15])
+Z([3,'closeFissionPop'])
+Z(z[76])
+Z([[7],[3,'fissionPopType']])
+Z([[7],[3,'showDynamicFissionPop']])
+Z([3,'closeFissionPopDynamic'])
+Z([[6],[[7],[3,'activityInfo']],[3,'fissionPop']])
+Z(z[81])
+Z([[7],[3,'showGuideSharePop']])
+Z(z[15])
+Z([3,'closeGuideSharePop'])
+Z(z[85])
+Z([[2,'!'],[[7],[3,'isActivityFinish']]])
+Z([[7],[3,'luckyDynamicData']])
+Z(z[16])
+Z([3,'onCloseCartoon'])
+Z([3,'onLoadPageInfo'])
+Z([[6],[[7],[3,'luckyDynamicData']],[3,'showDynamic']])
+Z(z[23])
+Z([[2,'&&'],[[2,'&&'],[[2,'&&'],[[2,'!'],[[7],[3,'hasShowSupriseCouponFloat']]],[[2,'==='],[[6],[[7],[3,'activityInfo']],[3,'newOldUser']],[1,1]]],[[2,'==='],[[6],[[7],[3,'activityInfo']],[3,'newUserStyle']],[1,'newSup']]],[[2,'!'],[[6],[[7],[3,'activityInfo']],[3,'clickNewuser']]]])
+Z([3,'onClickCouponDialog'])
+Z([[6],[[7],[3,'activityInfo']],[3,'newJingxiIcon']])
+Z([3,'coupon'])
+Z([[6],[[7],[3,'activityInfo']],[3,'resourceNiche']])
+Z(z[97])
+Z([[6],[[6],[[7],[3,'activityInfo']],[3,'resourceNiche']],[3,'icon']])
+Z([3,'resource'])
+Z([[7],[3,'showResourceNicheDialog']])
+Z([3,'onCloseResourceNicheDialog'])
+Z(z[100])
+Z([[2,'&&'],[[2,'&&'],[[2,'&&'],[[7],[3,'isShowFloat']],[[6],[[7],[3,'activityInfo']],[3,'fissionFloatIcon']]],[[6],[[7],[3,'activityInfo']],[3,'fissionButton']]],[[2,'==='],[[6],[[7],[3,'activityInfo']],[3,'fissionButtonStyle']],[1,'icon']]])
+Z(z[97])
+Z([[6],[[7],[3,'activityInfo']],[3,'fissionFloatIcon']])
+Z([3,'share'])
+Z([[2,'&&'],[[2,'&&'],[[2,'&&'],[[2,'&&'],[[2,'&&'],[[2,'&&'],[[7],[3,'isShowExplosivesDialog']],[[6],[[7],[3,'activityInfo']],[3,'showBigSalePop']]],[[2,'==='],[[6],[[7],[3,'activityInfo']],[3,'newOldUser']],[1,1]]],[[2,'==='],[[6],[[7],[3,'activityInfo']],[3,'newUserStyle']],[1,'bigSale_pop']]],[[6],[[7],[3,'activityInfo']],[3,'bigSaleInfo']]],[[6],[[6],[[7],[3,'activityInfo']],[3,'bigSaleInfo']],[3,'bigSaleList']]],[[2,'>='],[[6],[[6],[[6],[[7],[3,'activityInfo']],[3,'bigSaleInfo']],[3,'bigSaleList']],[3,'length']],[1,2]]])
+Z([[6],[[7],[3,'activityInfo']],[3,'bigSaleInfo']])
+Z([3,'onCloseExplosivesDialog'])
+Z([[6],[[7],[3,'activityInfo']],[3,'amount']])
+})(__WXML_GLOBAL__.ops_cached.$gwx5_XC_48_1);return __WXML_GLOBAL__.ops_cached.$gwx5_XC_48_1
+}
+__WXML_GLOBAL__.ops_set.$gwx5_XC_48=z;
+__WXML_GLOBAL__.ops_init.$gwx5_XC_48=true;
+var x=['./sub-activity-inner/spell-lucky/index/index.wxml','../../../components/page-loading/index.wxml','../../../pages/base-template.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx5_XC_48_1()
+var eXS=e_[x[0]].i
+var bYS=e_[x[0]].j
+_ai(eXS,x[1],e_,x[0],1,1)
+_ic(x[2],e_,x[0],e,s,r,gg);
+var oZS=_v()
+_(r,oZS)
+var x1S=_oz(z,1,e,s,gg)
+var o2S=_gd(x[0],x1S,e_,d_)
+if(o2S){
+var f3S=_1z(z,0,e,s,gg) || {}
+var cur_globalf=gg.f
+oZS.wxXCkey=3
+o2S(f3S,f3S,oZS,gg)
+gg.f=cur_globalf
+}
+else _w(x1S,x[0],1,122)
+var c4S=_mz(z,'view',['bindtap',2,'bindtouchmove',1,'capture-bind:touchstart',2,'class',3],[],e,s,gg)
+var h5S=_v()
+_(c4S,h5S)
+if(_oz(z,6,e,s,gg)){h5S.wxVkey=1
+}
+else{h5S.wxVkey=2
+var oFT=_n('view')
+_rz(z,oFT,'class',7,e,s,gg)
+var cHT=_mz(z,'nav-bar',['class',8,'navStyle',1,'showBack',2,'title',3,'titlePlace',4,'titleStyle',5],[],e,s,gg)
+_(oFT,cHT)
+var fGT=_v()
+_(oFT,fGT)
+if(_oz(z,14,e,s,gg)){fGT.wxVkey=1
+var hIT=_mz(z,'packet-header',['activityInfo',15,'activityUuid',1,'baseInfo',2,'bind:hideJingXiMoudle',3,'bind:speedSet',4,'gSource',5,'isActivityFinish',6,'isShowHotProductPannel',7,'messageid',8,'showJingXiMoudle',9,'showSetting',10,'supriseCouponTime',11],[],e,s,gg)
+_(fGT,hIT)
+var oJT=_mz(z,'packet-main',['activityInfo',27,'activityUuid',1,'baseInfo',2,'bind:onTapButtonAction',3,'bind:reload',4,'messageid',5,'showJingXiMoudle',6],[],e,s,gg)
+_(fGT,oJT)
+}
+else if(_oz(z,34,e,s,gg)){fGT.wxVkey=2
+var cKT=_v()
+_(fGT,cKT)
+if(_oz(z,35,e,s,gg)){cKT.wxVkey=1
+var oLT=_n('view')
+_rz(z,oLT,'class',36,e,s,gg)
+var aNT=_n('view')
+_rz(z,aNT,'class',37,e,s,gg)
+var tOT=_v()
+_(aNT,tOT)
+if(_oz(z,38,e,s,gg)){tOT.wxVkey=1
+var ePT=_mz(z,'error',['bind:tabErrorBase',39,'btnStyle',1,'img',2,'isInner',3,'message',4,'show',5,'textConfirm',6],[],e,s,gg)
+_(tOT,ePT)
+}
+else{tOT.wxVkey=2
+var bQT=_mz(z,'error',['bind:tabErrorBase',46,'btnStyle',1,'img',2,'isInner',3,'messageList',4,'show',5,'textConfirm',6],[],e,s,gg)
+_(tOT,bQT)
+}
+tOT.wxXCkey=1
+tOT.wxXCkey=3
+tOT.wxXCkey=3
+_(oLT,aNT)
+var lMT=_v()
+_(oLT,lMT)
+if(_oz(z,53,e,s,gg)){lMT.wxVkey=1
+var oRT=_mz(z,'packet-main',['activityInfo',54,'activityOnTest',1,'activityUuid',2,'baseInfo',3,'messageid',4],[],e,s,gg)
+_(lMT,oRT)
+var xST=_mz(z,'packet-header',['activityInfo',59,'activityOnTest',1,'activityUuid',2,'baseInfo',3,'messageid',4],[],e,s,gg)
+_(lMT,xST)
+}
+lMT.wxXCkey=1
+lMT.wxXCkey=3
+_(cKT,oLT)
+}
+else{cKT.wxVkey=2
+var oTT=_mz(z,'empty',['myClass',64,'tips',1],[],e,s,gg)
+_(cKT,oTT)
+}
+cKT.wxXCkey=1
+cKT.wxXCkey=3
+cKT.wxXCkey=3
+}
+fGT.wxXCkey=1
+fGT.wxXCkey=3
+fGT.wxXCkey=3
+_(h5S,oFT)
+var o6S=_v()
+_(h5S,o6S)
+if(_oz(z,66,e,s,gg)){o6S.wxVkey=1
+var fUT=_mz(z,'surprised-coupon',['activityInfo',67,'activityUuid',1,'isShow',2,'messageid',3],[],e,s,gg)
+var cVT=_v()
+_(fUT,cVT)
+if(_oz(z,71,e,s,gg)){cVT.wxVkey=1
+var hWT=_mz(z,'suprise-coupon-dialog',['bind:onClickCouponDialogClose',72,'bind:onClickCouponDialogUse',1,'coupon',2,'supriseCouponTime',3],[],e,s,gg)
+_(cVT,hWT)
+}
+cVT.wxXCkey=1
+cVT.wxXCkey=3
+_(o6S,fUT)
+}
+var c7S=_v()
+_(h5S,c7S)
+if(_oz(z,76,e,s,gg)){c7S.wxVkey=1
+var oXT=_mz(z,'fission-pop',['activityInfo',77,'bind:closeFissionPop',1,'isShow',2,'type',3],[],e,s,gg)
+_(c7S,oXT)
+}
+var o8S=_v()
+_(h5S,o8S)
+if(_oz(z,81,e,s,gg)){o8S.wxVkey=1
+var cYT=_mz(z,'fission-pop-dynamic',['bind:closeFissionPopDynamic',82,'fissionPop',1,'isShow',2],[],e,s,gg)
+_(o8S,cYT)
+}
+var l9S=_v()
+_(h5S,l9S)
+if(_oz(z,85,e,s,gg)){l9S.wxVkey=1
+var oZT=_mz(z,'guide-share-pop',['activityInfo',86,'bind:closeGuideSharePop',1,'isShow',2],[],e,s,gg)
+_(l9S,oZT)
+}
+var a0S=_v()
+_(h5S,a0S)
+if(_oz(z,89,e,s,gg)){a0S.wxVkey=1
+var l1T=_mz(z,'coupon-animation',['activityInfo',90,'activityUuid',1,'bind:onCloseCartoon',2,'bind:onLoadPageInfo',3,'isShow',4,'messageid',5],[],e,s,gg)
+_(a0S,l1T)
+}
+var tAT=_v()
+_(h5S,tAT)
+if(_oz(z,96,e,s,gg)){tAT.wxVkey=1
+var a2T=_mz(z,'red-packet-float',['bind:onClickCouponDialog',97,'imgUrl',1,'type',2],[],e,s,gg)
+_(tAT,a2T)
+}
+var eBT=_v()
+_(h5S,eBT)
+if(_oz(z,100,e,s,gg)){eBT.wxVkey=1
+var t3T=_mz(z,'red-packet-float',['bind:onClickCouponDialog',101,'imgUrl',1,'type',2],[],e,s,gg)
+_(eBT,t3T)
+}
+var bCT=_v()
+_(h5S,bCT)
+if(_oz(z,104,e,s,gg)){bCT.wxVkey=1
+var e4T=_mz(z,'resource-niche-dialog',['bind:onCloseResourceNicheDialog',105,'resourceNiche',1],[],e,s,gg)
+_(bCT,e4T)
+}
+var oDT=_v()
+_(h5S,oDT)
+if(_oz(z,107,e,s,gg)){oDT.wxVkey=1
+var b5T=_mz(z,'red-packet-float',['bind:onClickCouponDialog',108,'imgUrl',1,'type',2],[],e,s,gg)
+_(oDT,b5T)
+}
+var xET=_v()
+_(h5S,xET)
+if(_oz(z,111,e,s,gg)){xET.wxVkey=1
+var o6T=_mz(z,'explosives-products-dialog',['bigSaleInfo',112,'bind:onCloseExplosivesDialog',1,'getMoney',2],[],e,s,gg)
+_(xET,o6T)
+}
+o6S.wxXCkey=1
+o6S.wxXCkey=3
+c7S.wxXCkey=1
+c7S.wxXCkey=3
+o8S.wxXCkey=1
+o8S.wxXCkey=3
+l9S.wxXCkey=1
+l9S.wxXCkey=3
+a0S.wxXCkey=1
+a0S.wxXCkey=3
+tAT.wxXCkey=1
+tAT.wxXCkey=3
+eBT.wxXCkey=1
+eBT.wxXCkey=3
+bCT.wxXCkey=1
+bCT.wxXCkey=3
+oDT.wxXCkey=1
+oDT.wxXCkey=3
+xET.wxXCkey=1
+xET.wxXCkey=3
+}
+h5S.wxXCkey=1
+h5S.wxXCkey=3
+_(r,c4S)
+eXS.pop()
+bYS.pop()
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[x[1]],ic:[x[2]]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx5_XC_48";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx5_XC_48();	if (__vd_version_info__.delayedGwx) __wxAppCode__['sub-activity-inner/spell-lucky/index/index.wxml'] = [$gwx5_XC_48, './sub-activity-inner/spell-lucky/index/index.wxml'];else __wxAppCode__['sub-activity-inner/spell-lucky/index/index.wxml'] = $gwx5_XC_48( './sub-activity-inner/spell-lucky/index/index.wxml' );
+	;__wxRoute = "sub-activity-inner/spell-lucky/index/index";__wxRouteBegin = true;__wxAppCurrentFile__="sub-activity-inner/spell-lucky/index/index.js";define("sub-activity-inner/spell-lucky/index/index.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";var e=require("../../../@babel/runtime/helpers/interopRequireDefault").default,t=require("../../../@babel/runtime/helpers/regeneratorRuntime"),i=require("../../../@babel/runtime/helpers/asyncToGenerator"),a=require("../../../adapter/index.js"),o=require("../../../utils/param.js"),s=e(require("../../../utils/throttle.js")),n=e(require("../../../api/current-limiting-utils.js")),r=e(require("../../../utils/coupon-countdown.js")),c=e(require("../../../utils/business/errorInfoReport.js")),u=new r.default,d=require("../../../constants.js").URL_PREFIX,p=a.wxAPI.redirectTo,l=a.wxAPI.navigateTo,g=a.wxAPI.switchTab,h=require("./log.js"),f=a.eventBus,y=require("../../../utils/mix.js"),m=require("../../../api/index.js"),v=m.getLuckyBaseInfo,I=m.getLuckyCoupon,w=m.showLuckyDynamicPop,S=m.luckyFissionStart,x=m.recordNewSupClick,k=require("../../../pages/base.js")({data:{pageLoading:{show:!0},navVisible:!1,baseInfo:{stime:0,etime:0,shareImg:"https://p1.meituan.net/travelcube/53cb86ff2e9ea4932ecd320267058b21737382.png@750w_80q",shareText:"购物返红包",ruleText:"活动规则",activityUuid:""},activityInfoError:!1,activityInfo:{showJingXiPop:!1,pageStyleExp:"",showDynamicExp:"auto",showDynamic:!1,teamLogStatus:1,teamId:"teamidteamidteamidteamid",status:2,expireTime:16207,owner:!0,leaderId:33333,leaderNickName:"sdasd",leaderImg:"https://p0.meituan.net/travelcube/e2ca6956b88352d1574091361e57fc831000.png",couponCount:5,totalAmount:1,pageMainText:"头像+昵称+发出x个红包+“拼”icon",amount:1,couponStatusText:"xxxxxx",joinStatus:1,surprisedText:"惊喜模块文案",couponVO:null,newOldUser:1,request_code:2,riskResultCode:1,members:[{userName:"好友昵称",headImg:"http://p0.meituan.net/codeman/fe94a4f46827fe4b2549f165604333559995.png",amount:1,couponIcon:"http://....",optinum:!0,owner:!1}],fissionPop:{buttonName:"",desc:"",exp:"",gainLimit:0,giftDesc:0,icon:"",title:"",shareInfo:{content:"",icon:"",title:"",url:""}},guideSharePop:{buttonName:"",desc:"",icon:"",title:"",popIcon:null},ongoingTeam:{orderId:"",activityUuid:"",teamId:"",gainLimit:""},customerStartLimit:!1,customerStartDesc:"",shareButton:"origin_button",newJingxiIcon:"http://p0.meituan.net/scarlett/a20844d403856949a7d34a344f3d60cf272641.png",newUserStyle:null,resourceNiche:null},luckyDynamicData:{showDynamic:!1,leaderNickName:"",leaderImg:""},showGuideSharePop:!1,showDynamicFissionPop:!1,showFissionPop:!1,state:"fail",isActivityFinish:!1,userNoLogin:!1,fissionPopType:"",message_id:"",hasShowSupriseCouponFloat:!1,isShowSupriseCouponDialog:!1,isShowExplosivesDialog:!0,isShowHotProductPannel:!1,supriseCouponTime:"",showResourceNicheDialog:!1,isShowFloat:!0,testErrorInfo:null},isOnLoad:0,riskQuery:null,route_options:{},onLoad:function(e){var a=this;return i(t().mark((function i(){var o,s,n,r,u,d,p;return t().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return o=e.activityUuid,s=e.orderId,n=e.teamId,r=e.source,u=void 0===r?0:r,d=e.message_id,p=e.g_source,a.pageMetricsHandler=a.startMetricsPoint("page_load_speed"),c.default.raptorSetMetric("SGSpellLuckyOnLoad",1,{activityUuid:o,isOnLoad:a.isOnLoad}),a.route_options=e,t.next=6,a.verifyActivity();case 6:a.loading(!1),a.activityUuid=o,a.orderId=s,a.teamId=n,a.source=u,a.g_source=p,a.message_id=d,a.setData({message_id:d,activityUuid:o}),a.pageReload();case 15:case"end":return t.stop()}}),i)})))()},onShow:function(){701===this.riskResultCode&&this.pageRedirect()},pageRedirect:function(){p({url:"/sub-activity-inner/spell-lucky/index/index?".concat((0,o.setQueryString)(this.route_options||{}))})},onUnload:function(){f.off("user:login",this.pageRedirect)},onClickCouponDialog:function(e){switch((e||{}).detail){case"coupon":this.setData({isShowSupriseCouponDialog:!0,hasShowSupriseCouponFloat:!0}),this.recordSupriseCouponFloat();break;case"resource":this.setData({showResourceNicheDialog:!0});break;case"share":this.startNewActivity("share"),this.setData({isShowFloat:!1})}},onCloseResourceNicheDialog:function(){this.setData({showResourceNicheDialog:!1})},recordSupriseCouponFloat:function(){return i(t().mark((function e(){return t().wrap((function(e){for(;;)switch(e.prev=e.next){case 0:return e.prev=0,e.next=3,x();case 3:e.next=8;break;case 5:e.prev=5,e.t0=e.catch(0),console.log("惊喜劵浮窗点击-记录失败",e.t0);case 8:case"end":return e.stop()}}),e,null,[[0,5]])})))()},onPageScroll:(0,s.default)((function(e){var t=e.scrollTop;this.setData({navVisible:t>=10})}),10),verifyActivity:function(){var e=this;return i(t().mark((function i(){var o,s,n,r;return t().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return t.next=2,(0,a.Yoda)("verify-activity");case 2:(o=t.sent)&&(s=o.responseCode,n=o.requestCode,r=o.riskResultCode,e.riskQuery={responseCode:s,requestCode:n,riskResultCode:r});case 4:case"end":return t.stop()}}),i)})))()},onCloseExplosivesDialog:function(){this.setData({isShowExplosivesDialog:!1,isShowHotProductPannel:!0})},onClickCouponDialogUse:function(){var e=this,t=this.data,i=t.activityInfo,a=i.teamId,o=i.couponVO,s=o.couponConfigId,n=o.urlKey,r=o.couponViewId,c=t.activityUuid,u=t.message_id,d=decodeURIComponent(JSON.stringify({couponConfigId:s,urlKey:n,couponViewId:r}));l({url:"/sub-activity/new-landing/index?teamId=".concat(a,"&activityUuid=").concat(c,"&messageid=").concat(u,"&from=1&coupon=").concat(d),success:function(){setTimeout(e.onClickCouponDialogClose,1e3)}})},onClickCouponDialogClose:function(){this.setData({isShowSupriseCouponDialog:!1,showJingXiMoudle:!0})},onCloseCartoon:function(){this.setData({"luckyDynamicData.showDynamic":!1})},onTapPage:function(e){a.Jsguard.move(e)},pageReload:function(){this._lxPv(),this.isInfoLoading=!1,this.luckyDynamicPop()},onLoadPageInfo:function(){var e=this;return i(t().mark((function i(){return t().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:if(!e.isInfoLoading){t.next=2;break}return t.abrupt("return");case 2:return e.isInfoLoading=!0,t.next=5,e.getBaseInfo();case 5:return t.next=7,e.getActivityInfo();case 7:e.isInit=!1;case 8:case"end":return t.stop()}}),i)})))()},loginError:function(){this.setData({pageLoading:{show:!1},userNoLogin:!0})},onLogin:function(){f.off("user:login",this.pageRedirect),f.on("user:login",this.pageRedirect),(0,a.Login)()},luckyDynamicPop:function(){var e=this;return i(t().mark((function i(){var a;return t().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return t.prev=0,e.pageMetricsHandler&&e.pageMetricsHandler.pointId&&e.pageMetricsHandler.add({step:1}),t.next=4,w({teamId:e.teamId});case 4:a=t.sent,e.pageMetricsHandler&&e.pageMetricsHandler.pointId&&e.pageMetricsHandler.add({step:2}),a.showDynamic?e.metricsFMP({pageLoading:{show:!1},userNoLogin:!1,luckyDynamicData:a},{key:"fst_pop"}):(e.pageInfoMetricsHandler=e.startMetricsPoint("page_load_speed_act_init"),e.onLoadPageInfo()),t.next=12;break;case 9:t.prev=9,t.t0=t.catch(0),5===t.t0.code?e.loginError():(console.log("助力弹窗接口失败",t.t0),e.setData({pageLoading:{show:!1}}),e.error({ok:function(){e.setData({pageLoading:{show:!0}}),e.pageReload()},img:"no-net",textOK:"重新加载",message:(0,n.default)(Number(t.t0.code),"您的手机网络好像不太流畅哦~")}));case 12:case"end":return t.stop()}}),i,null,[[0,9]])})))()},onShareAppMessage:function(e){c.default.raptorSetMetric("SGSLShareMessage",1);var t={};e&&e.target&&e.target.dataset&&(t=this.getDatasetBySelector?this.getDatasetBySelector(e.target.dataset.selector,e.target.dataset):e.target.dataset);var i={};if("fission-pop"===t.type){var a=this.data.activityInfo.fissionPop.shareInfo;i={title:a.title,imageUrl:a.icon,path:a.url}}else{var o=this.data.baseInfo;i={title:o.shareText,imageUrl:o.shareImg,path:"".concat(d,"/sub-activity/spell-lucky/index/index?activityUuid=").concat(this.activityUuid,"&teamId=").concat(this.teamId,"&orderId=").concat(this.orderId,"&g_source=sg_412")}}return i},getBaseInfo:function(){var e=this;return i(t().mark((function i(){var a,o;return t().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return t.prev=0,a={activityUuid:e.activityUuid,orderId:e.orderId},t.next=4,v(a);case 4:o=t.sent,e.setData({baseInfo:o||{},userNoLogin:!1}),t.next=12;break;case 8:t.prev=8,t.t0=t.catch(0),5===t.t0.code?e.loginError():e.toast({message:"请求异常，请稍后重试"});case 12:case"end":return t.stop()}}),i,null,[[0,8]])})))()},joinRisk:function(e){var t=e.request_code,i=e.riskResultCode,o={};t&&(o="string"==typeof t?JSON.parse(t):t),701===i&&(this.riskResultCode=i,o.riskResultCode=i,(0,a.Yoda)("risk",o)),704===i&&(o.redirect=!0,o.requestCode=o.request_code,o.riskResultCode=i,(0,a.Yoda)("antiSpider",o))},startSupriseTimeCount:function(e){var t=this;u.startCountDown(e,(function(e){t.setData({supriseCouponTime:e})}))},getActivityInfo:function(){var e=this;return i(t().mark((function i(){var o,s,n,r,u,d,p,l,g,h,f,y,m,v,w,S,x,k,D,L,M,P,C;return t().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return t.prev=0,o=e.riskQuery||{},s=o.responseCode,n=o.requestCode,r=o.riskResultCode,e.riskQuery=null,e.pageInfoMetricsHandler&&e.pageInfoMetricsHandler.pointId&&e.pageInfoMetricsHandler.add({step:1}).end(),e.pageMetricsHandler&&e.pageMetricsHandler.pointId&&e.pageMetricsHandler.add({step:3}),t.next=7,a.Jsguard.getFinger();case 7:return u=t.sent,d={fingerprint:u,teamId:e.teamId,request_code:n,response_code:s,riskResultCode:r,activityUuid:e.activityUuid,orderId:e.orderId},e.pageMetricsHandler&&e.pageMetricsHandler.pointId&&e.pageMetricsHandler.add({step:4}),t.next=12,I(d);case 12:p=t.sent,e.pageMetricsHandler&&e.pageMetricsHandler.pointId&&e.pageMetricsHandler.add({step:5}),c.default.raptorSetMetric("SGSpellLuckyGetActivityInfoApiSuccess",1,{activityUuid:e.activityUuid,isOnLoad:e.isOnLoad}),e.joinRisk(p),l=p.showJingXiPop,g=p.fissionPop,h=p.couponVO,f=p.newUserStyle,y=p.bigSaleInfo,m=y&&y.bigSaleList&&y.bigSaleList.length<2,e.metricsFMP({pageLoading:{show:!1},activityInfo:p||{},g_source:e.g_source,showFissionPop:!l&&!!g,showJingXiMoudle:h&&h.etime>=0&&(null===f||"origin"===f||"newSup"===f&&p.clickNewuser),activityInfoError:!1,isActivityFinish:!1,userNoLogin:!1,isShowHotProductPannel:"bigSale_direct"===f||"bigSale_pop"===f&&(m||!y.showBigSalePop)},{key:"fst_info"},(function(){e.pageMetricsHandler&&e.pageMetricsHandler.pointId&&e.pageMetricsHandler.add({step:6}).end(),p&&c.default.raptorSetMetric("SGSepllLuckyGetActivityInfoRenderedSuccess",1,{activityUuid:e.activityUuid,isOnLoad:e.isOnLoad}),e.isOnLoad=1})),h&&h.etime>=0&&e.startSupriseTimeCount(h.etime),t.next=27;break;case 22:t.prev=22,t.t0=t.catch(0),v=t.t0.code,w=t.t0.msg,S=t.t0.data,v&&11!==v&&11008!==v&&c.default.raptorSetMetric("SGSpellLuckyGetActivityInfoApiFail",1,{activityUuid:e.activityUuid,isOnLoad:e.isOnLoad,code:v,msg:w}),5===v?(e.loginError(),e.pageMetricsHandler&&e.pageMetricsHandler.pointId&&e.pageMetricsHandler.add({step:"err_end"}).end()):11===v||11008===v?(e.pageMetricsHandler&&e.pageMetricsHandler.pointId&&e.pageMetricsHandler.add({step:5}),c.default.raptorSetMetric("SGSpellLuckyGetActivityInfoApiSuccess",1,{activityUuid:e.activityUuid,isOnLoad:e.isOnLoad}),x=S.showJingXiPop,k=S.fissionPop,D=S.couponVO,L=S.status,M=S.bigSaleInfo,P=M&&M.bigSaleList&&M.bigSaleList.length<2,0===L&&e.toast({message:w}),e.setData({pageLoading:{show:!1},activityInfo:S||{},g_source:e.g_source,showFissionPop:!x&&!!k,showJingXiMoudle:D&&D.etime>=0&&(null===S.newUserStyle||"origin"===S.newUserStyle||"newSup"===S.newUserStyle&&S.clickNewuser),activityInfoError:!1,isActivityFinish:!1,userNoLogin:!1,isShowHotProductPannel:"bigSale_direct"===S.newUserStyle||"bigSale_pop"===S.newUserStyle&&(P||!M.showBigSalePop)},(function(){e.pageMetricsHandler&&e.pageMetricsHandler.pointId&&e.pageMetricsHandler.add({step:6}).end(),c.default.raptorSetMetric("SGSepllLuckyGetActivityInfoRenderedSuccess",1,{activityUuid:e.activityUuid,isOnLoad:e.isOnLoad}),e.isOnLoad=1})),D&&D.etime>=0&&e.startSupriseTimeCount(D.etime)):(e.pageMetricsHandler&&e.pageMetricsHandler.pointId&&e.pageMetricsHandler.add({step:"err_end"}).end(),C=null,11009===v&&(C={show:!0,messageList:w.split("\n"),img:"testing"}),e.setData({testErrorInfo:C,isActivityFinish:!0,pageLoading:{show:!1},activityInfo:{teamId:e.teamId},g_source:e.g_source,activityInfoError:!0}));case 27:case"end":return t.stop()}}),i,null,[[0,22]])})))()},startNewActivity:function(e){var o=this;return i(t().mark((function i(){var s,n;return t().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return t.prev=0,t.next=3,a.Jsguard.getFinger();case 3:return s=t.sent,t.next=6,S({fingerprint:s});case 6:n=t.sent,o.setData({"activityInfo.fissionPop":n,showDynamicFissionPop:!0,"activityInfo.ongoingTeam":!0,fissionPopType:e}),t.next=14;break;case 10:t.prev=10,t.t0=t.catch(0),2===t.t0.code||9===t.t0.code?o.toast({message:t.t0.msg}):o.toast({message:"网络异常，请稍后再试~"}),console.log("发起裂变活动失败",t.t0);case 14:case"end":return t.stop()}}),i,null,[[0,10]])})))()},closeGuideSharePop:function(){this.setData({showGuideSharePop:!1})},closeFissionPopDynamic:function(){this.setData({showDynamicFissionPop:!1})},closeFissionPop:function(){this.setData({showFissionPop:!1})},hideJingXiMoudle:function(){this.setData({showJingXiMoudle:!1}),this.pageReload()},onTapButtonAction:function(e){var t=e.detail.target.dataset.type,i=this.data.activityInfo,a=i.customerStartLimit,o=i.customerStartDesc,s=i.ongoingTeam,n=i.status,r=i.fissionPop;if("withdraw"===t&&(0===n?this.setData({showGuideSharePop:!0}):l({url:"/sub-activity/spell-lucky/exchange/index"})),"goActivity"===t){var c=s.teamId,u=s.orderId,d=s.activityUuid;l(c&&u&&d?{url:"/sub-activity/spell-lucky/index/index?activityUuid=".concat(d,"&teamId=").concat(c,"&orderId=").concat(u)}:{url:r&&r.shareInfo&&r.shareInfo.url})}"startActivity"===t&&(a?this.toast({message:o}):this.startNewActivity())},goIndexPage:function(){g({url:"/pages/index/index"})}});(0,a.InitPage)(y(k,h));
+},{isPage:true,isComponent:true,currentFile:'sub-activity-inner/spell-lucky/index/index.js'});require("sub-activity-inner/spell-lucky/index/index.js");

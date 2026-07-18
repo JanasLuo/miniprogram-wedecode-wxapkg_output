@@ -1,0 +1,47 @@
+$gwx_XC_64=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx_XC_64 || [];
+function gz$gwx_XC_64_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx_XC_64_1)return __WXML_GLOBAL__.ops_cached.$gwx_XC_64_1
+__WXML_GLOBAL__.ops_cached.$gwx_XC_64_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+})(__WXML_GLOBAL__.ops_cached.$gwx_XC_64_1);return __WXML_GLOBAL__.ops_cached.$gwx_XC_64_1
+}
+__WXML_GLOBAL__.ops_set.$gwx_XC_64=z;
+__WXML_GLOBAL__.ops_init.$gwx_XC_64=true;
+var x=['./pages/login/wv-common/wv-common.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx_XC_64_1()
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx_XC_64";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx_XC_64();	if (__vd_version_info__.delayedGwx) __wxAppCode__['pages/login/wv-common/wv-common.wxml'] = [$gwx_XC_64, './pages/login/wv-common/wv-common.wxml'];else __wxAppCode__['pages/login/wv-common/wv-common.wxml'] = $gwx_XC_64( './pages/login/wv-common/wv-common.wxml' );
+	;__wxRoute = "pages/login/wv-common/wv-common";__wxRouteBegin = true;__wxAppCurrentFile__="pages/login/wv-common/wv-common.js";define("pages/login/wv-common/wv-common.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";var e=require("../../../@babel/runtime/helpers/interopRequireDefault").default,n=require("../../../@babel/runtime/helpers/defineProperty"),o=require("../../../@babel/runtime/helpers/objectSpread2");require("../../../@babel/runtime/helpers/Arrayincludes");var t=e(require("../util.js")),r=require("../../../public/loginUtil"),i=require("../../../util/sgm-log"),a=require("../../../util/util"),s=e(require("../../../api/imgUploadReport")),u=requirePlugin("loginPlugin"),l=require("../../../api/index.js"),c=[{url:"healthjd.com/jdhHealth/inquiry/preInquiry?businessSource=medicalRecordAudit",tip:"因网络问题上传失败，请重新上传",report:{event_name:"医带患上传图片崩溃提示曝光",eid:"MInternetHospital_NewInformationCollection_Collapse",page_id:"MInternetHospital_NewInformationCollection",view_name:"医带患提交信息页",eparamKey:[{key:"doctorId",type:"number"},{key:"businessSource"}]}},{url:"healthjd.com/jdhHealth/inquiry/preInquiry?businessSource=waitDiagnosis",tip:"如遇拍照异常，可从相册上传",report:{event_name:"医带患待审核页上传图片崩溃提示",eid:"MInternetHospital_WaitReview_Collapse",page_id:"MInternetHospital_WaitReview",view_name:"医带患信息待审核页",eparamKey:[{key:"doctorId",type:"number"},{key:"businessSource"}]}},{url:"healthjd.com/im/",tip:"如遇拍照异常，可从相册上传",report:{event_name:"IM页上传图片崩溃提示",eid:"MInternetHospitalXCX_Inquiry_Collapse",page_id:"MInternetHospital_Inquiry",view_name:"IM聊天页",eparamKey:[{key:"diagId"},{key:"relationId"},{key:"businessSource"}]}}],d=[];Page({data:{h5_url:"",customShare:!1,customShareInfo:{}},onLoad:function(){var e=this,n=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},o=n.needLogin,s=void 0===o?"":o;if(!s||(0,a.checkIsLogin)()){try{if(Number(n.isHideHome))wx.hideHomeButton();else if(n.h5_url){var u=(0,a.getUrlParam)(decodeURIComponent(n.h5_url));Number(u.isHideHome)&&(console.log("H5页面告知小程序需要隐藏头部==",u),wx.hideHomeButton())}}catch(e){}var c=function(){var o=decodeURIComponent(n.h5_url);(0,r.addParams)(o).then((function(o){console.log(o),n.h5_url=encodeURIComponent(o),(0,i.sgmLog)(3,"小程序-中间跳转页-addParams",{info:n});var r=n.h5_url,a=void 0===r?"":r;t.default.h5Init(n),e.setData({h5_url:a}),t.default.setCustomNavigation(),["go","73"].includes(n.out_source)?(console.log("药诊店C端视频 渠道值 ==== ",n),e._tokentologin(n.token_key)):e._genToken()}))};if(n.h5_url)c();else if(n.scene){var d=decodeURIComponent(n.scene),m=d.split("&"),h=m.reduce((function(e,n){var o=n.split("=");return e[o[0]]=o[1],e}),{}),g=h.bk;if(!g)return void wx.showToast({title:"businessKey 不存在",duration:2e3});l.requestApi("queryWechatAppletQrCodeInfo",{businessKey:g,appId:"wx86d0797d34f56442"},"POST").then((function(e){if(e&&"0000"===e.code&&e.data){var o=(e.data.businessParam||"").split("=")[1];if(!o)return void wx.showToast({title:"doctorId 不存在",duration:2e3});if(o){var t="https://laputa.healthjd.com/doctor_home/doctorHome/home?doctorId=".concat(o,"&hy_entry=Share_DoctorCard");n.h5_url=encodeURIComponent(t),c()}}else wx.showToast({title:"获取二维码信息异常",duration:2e3})})).catch((function(e){wx.showToast({title:"获取二维码信息错误",duration:2e3}),console.log(e)}))}else wx.showToast({title:"scene 不存在",duration:2e3})}else(0,r.toLogin)()},_tokentologin:function(e){var n=this;t.default.h5Init(),u.transferTokenToLogin({tokenkey:e}).then((function(o){(0,i.sgmLog)(3,"小程序-中间跳转页-tokentologin",{info:o});var r=o.isSuccess,a=o.err_code,s=(o.url,o.err_msg);r&&!a?((0,i.sgmLog)(3,"小程序-中间跳转页-tokentologin",{info:decodeURIComponent(n.data.h5_url)}),t.default.redirectToH5({page:decodeURIComponent(n.data.h5_url)})):wx.showModal({title:"提示",content:s||"页面跳转失败，请重试",success:function(o){o.confirm&&n._tokentologin(e)}})}))},_genToken:function(){var e=this,n=this.data.h5_url;u.genToken({h5_url:n}).then((function(o){var t=o.isSuccess,r=o.err_code,a=o.url,s=o.tokenkey,u=o.err_msg;if(t&&!r){var l="".concat(a,"?to=").concat(n,"&tokenkey=").concat(s);(0,i.sgmLog)(3,"小程序-中间跳转页-genToken",{info:decodeURIComponent(l)}),e.setData({url:l})}else wx.showModal({title:"提示",content:u||"页面跳转失败，请重试",success:function(n){n.confirm&&e._genToken()}})})).catch((function(e){return console.jdLoginLog(e)}))},postMessageHandle:function(e){var n=e.detail.data&&e.detail.data[e.detail.data.length-1]||{};this.setData({customShare:!0,customShareInfo:n})},onShareAppMessage:function(){var e=this.data,n=e.h5_url,o=e.customShareInfo,t=e.customShare,r={title:"京东",path:"/pages/login/wv-common/wv-common?h5_url=".concat(n)};return t&&(r.path="/pages/login/wv-common/wv-common?h5_url=".concat(encodeURIComponent(o.url)),r.title=o.title,r.imageUrl=o.imageUrl,r.desc=o.desc),r},offMemoryWarning:function(){wx.offMemoryWarning(this.onMemoryWarning)},clearMemoryWarning:function(){d=[],this.offMemoryWarning()},onUnload:function(){this.clearMemoryWarning()},onMemoryWarning:function(){var e=d[d.length-1];e&&(e.isMemoryWarning=!0)},handleWebViewLoad:function(e){var t=e.detail.src,r=c.findIndex((function(e){return t.includes(e.url)}));if(-1!==r){this.offMemoryWarning(),wx.onMemoryWarning(this.onMemoryWarning);var u=d[d.length-1];if(u){var m=c.findIndex((function(e){return u.url.includes(e.url)}));if(-1!==m&&m===r&&u.isMemoryWarning){var h=c[r];if(h){if(h.report){var g=u.url,p=h.report,f=p.event_name,_=p.eid,y=p.page_id,v=p.view_name,I=p.eparamKey,w=(0,a.getUrlParam)(g)||{},k={};I&&I.forEach((function(e){var n=e.key,o=w[n];o&&"number"===e.type&&(o=Number(o)),k[n]=o})),(0,s.default)({businessId:"2222222222222",phaseDTOS:[{phase:"小程序内存警告",event_name:f,eid:_,page_id:y,view_name:v}]}).catch((function(e){(0,i.sgmLog)(3,"uploadImageByJSFToReport",{e:e})}));try{(0,i.sgmLog)(1,"小程序-onMemoryWarning",{eid:_,pageId:y,ext:{event_name:f,view_name:v,page_id:y,event_param:JSON.stringify(k)}})}catch(e){console.log(e)}}wx.showToast({title:h.tip,icon:"none",duration:5e3});var b=o({},h);b.url=encodeURIComponent(b.url);var M="".concat("jdhHealth_inquiry_preInquiry_medicalRecordAudit","_MemoryWarningState");l.requestApi("JAD_P_cachePatientReportProcessInfo",n({},M,JSON.stringify(b)),"POST").then((function(e){console.log("JAD_P_cachePatientReportProcessInfo",e)})).catch((function(e){console.log("JAD_P_cachePatientReportProcessInfo",e)}))}}}d.push({url:t}),d=d.slice(d.length-2)}else this.clearMemoryWarning()}});
+},{isPage:true,isComponent:true,currentFile:'pages/login/wv-common/wv-common.js'});require("pages/login/wv-common/wv-common.js");

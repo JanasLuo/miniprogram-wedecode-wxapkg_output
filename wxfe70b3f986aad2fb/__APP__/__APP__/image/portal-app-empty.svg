@@ -1,0 +1,21 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="8.29028" y="11.3155" width="20.6165" height="20.6165" fill="#E3E6EB"/>
+<rect x="8.29016" y="35.6798" width="20.6165" height="20.6165" fill="#E3E6EB"/>
+<rect x="8.29016" y="35.6798" width="20.6165" height="20.6165" fill="#E3E6EB"/>
+<rect x="44.4227" y="4.75502" width="20.6165" height="20.6165" transform="rotate(45 44.4227 4.75502)" fill="#E3E6EB"/>
+<rect x="32.6554" y="35.6798" width="20.6165" height="20.6165" fill="#E3E6EB"/>
+<rect x="16.2872" y="19.3116" width="28.9876" height="28.9876" stroke="black"/>
+<g filter="url(#filter0_b_157_986)">
+<circle cx="45.7748" cy="48.7991" r="11.2454" fill="#10AEFF" fill-opacity="0.8"/>
+</g>
+<path d="M44.9999 42.7321H46.9999V50.8039H44.9999V42.7321Z" fill="white"/>
+<path d="M44.9999 52.4849H46.9999V54.4849H44.9999V52.4849Z" fill="white"/>
+<defs>
+<filter id="filter0_b_157_986" x="30.5294" y="33.5538" width="30.4907" height="30.4907" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feGaussianBlur in="BackgroundImageFix" stdDeviation="2"/>
+<feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_157_986"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_157_986" result="shape"/>
+</filter>
+</defs>
+</svg>

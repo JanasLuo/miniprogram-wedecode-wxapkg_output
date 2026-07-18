@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"task-browse":"./taskBrowse/index","task-click":"./taskClick/index","task-add-cart":"./taskAddCart/index"}}

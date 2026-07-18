@@ -1,0 +1,285 @@
+$gwx2_XC_44=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx2_XC_44 || [];
+function gz$gwx2_XC_44_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx2_XC_44_1)return __WXML_GLOBAL__.ops_cached.$gwx2_XC_44_1
+__WXML_GLOBAL__.ops_cached.$gwx2_XC_44_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([3,'data-v-14ddfad0'])
+Z([3,'svs-header data-v-14ddfad0'])
+Z([3,'title-block data-v-14ddfad0'])
+Z([3,'paddingtop:40rpx;'])
+Z([3,'svs-cover data-v-14ddfad0'])
+Z([3,'cover data-v-14ddfad0'])
+Z([3,'aspectFill'])
+Z([[6],[[7],[3,'info']],[3,'thumbnail']])
+Z([3,'main data-v-14ddfad0'])
+Z([3,'title data-v-14ddfad0'])
+Z([a,[[6],[[7],[3,'projectInfo']],[3,'name']]])
+Z([3,'sub data-v-14ddfad0'])
+Z([3,'一经支付不予退改'])
+Z([[6],[[6],[[7],[3,'form']],[3,'signUpUser']],[3,'fullName']])
+Z(z[2])
+Z([3,'label data-v-14ddfad0'])
+Z([3,'姓名'])
+Z([3,'value data-v-14ddfad0'])
+Z([a,[[6],[[6],[[7],[3,'form']],[3,'signUpUser']],[3,'fullName']]])
+Z(z[2])
+Z(z[15])
+Z([3,'证件号码'])
+Z(z[17])
+Z([a,[[6],[[6],[[7],[3,'form']],[3,'signUpUser']],[3,'identityNo']]])
+Z(z[2])
+Z(z[15])
+Z([3,'参赛时间'])
+Z(z[17])
+Z([a,[[2,'||'],[[6],[[7],[3,'info']],[3,'startTime']],[1,'']]])
+Z([3,'__e'])
+Z(z[2])
+Z([[4],[[5],[[4],[[5],[[5],[1,'tap']],[[4],[[5],[[4],[[5],[[5],[1,'guide']],[[4],[[5],[1,'$event']]]]]]]]]]])
+Z(z[15])
+Z([3,'参赛地点'])
+Z(z[17])
+Z([3,'__l'])
+Z(z[0])
+Z([3,'#333'])
+Z([3,'map-fill'])
+Z([3,'24'])
+Z([3,'5b5b7828-1'])
+Z([a,[[2,'+'],[[2,'+'],[1,''],[[2,'||'],[[6],[[7],[3,'info']],[3,'addressDetail']],[1,'']]],[1,'']]])
+Z(z[35])
+Z(z[0])
+Z(z[37])
+Z([3,'arrow-right'])
+Z(z[39])
+Z([3,'5b5b7828-2'])
+Z(z[2])
+Z(z[15])
+Z([3,'权益信息'])
+Z([3,'value align-left data-v-14ddfad0'])
+Z([a,[[2,'||'],[[6],[[7],[3,'info']],[3,'rightsRelate']],[1,'-']]])
+Z([3,'svs-block data-v-14ddfad0'])
+Z([3,'block-title data-v-14ddfad0'])
+Z([3,'报名项目'])
+Z([3,'inx'])
+Z([3,'item'])
+Z([[6],[[7],[3,'$root']],[3,'l0']])
+Z(z[56])
+Z([3,'project-item data-v-14ddfad0'])
+Z([3,'line data-v-14ddfad0'])
+Z(z[15])
+Z([3,'项目类型'])
+Z([3,'val data-v-14ddfad0'])
+Z([a,[[6],[[6],[[7],[3,'item']],[3,'$orig']],[3,'projectName']]])
+Z(z[61])
+Z(z[15])
+Z([3,'报名费用'])
+Z(z[64])
+Z([a,[[2,'+'],[1,'¥'],[[6],[[7],[3,'item']],[3,'g0']]]])
+Z(z[61])
+Z(z[15])
+Z([3,'分配组别'])
+Z(z[64])
+Z([a,[[6],[[7],[3,'form']],[3,'group']]])
+})(__WXML_GLOBAL__.ops_cached.$gwx2_XC_44_1);return __WXML_GLOBAL__.ops_cached.$gwx2_XC_44_1
+}
+__WXML_GLOBAL__.ops_set.$gwx2_XC_44=z;
+__WXML_GLOBAL__.ops_init.$gwx2_XC_44=true;
+var x=['./packageSVS/SVSSubmit/components/SkiSubmit.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx2_XC_44_1()
+var oTXB=_n('view')
+_rz(z,oTXB,'class',0,e,s,gg)
+var xUXB=_n('view')
+_rz(z,xUXB,'class',1,e,s,gg)
+var fWXB=_mz(z,'view',['class',2,'style',1],[],e,s,gg)
+var cXXB=_n('view')
+_rz(z,cXXB,'class',4,e,s,gg)
+var hYXB=_mz(z,'image',['class',5,'mode',1,'src',2],[],e,s,gg)
+_(cXXB,hYXB)
+var oZXB=_n('view')
+_rz(z,oZXB,'class',8,e,s,gg)
+var c1XB=_n('view')
+_rz(z,c1XB,'class',9,e,s,gg)
+var o2XB=_oz(z,10,e,s,gg)
+_(c1XB,o2XB)
+_(oZXB,c1XB)
+var l3XB=_n('view')
+_rz(z,l3XB,'class',11,e,s,gg)
+var a4XB=_oz(z,12,e,s,gg)
+_(l3XB,a4XB)
+_(oZXB,l3XB)
+_(cXXB,oZXB)
+_(fWXB,cXXB)
+_(xUXB,fWXB)
+var oVXB=_v()
+_(xUXB,oVXB)
+if(_oz(z,13,e,s,gg)){oVXB.wxVkey=1
+var t5XB=_n('view')
+_rz(z,t5XB,'class',14,e,s,gg)
+var e6XB=_n('view')
+_rz(z,e6XB,'class',15,e,s,gg)
+var b7XB=_oz(z,16,e,s,gg)
+_(e6XB,b7XB)
+_(t5XB,e6XB)
+var o8XB=_n('view')
+_rz(z,o8XB,'class',17,e,s,gg)
+var x9XB=_oz(z,18,e,s,gg)
+_(o8XB,x9XB)
+_(t5XB,o8XB)
+_(oVXB,t5XB)
+}
+var o0XB=_n('view')
+_rz(z,o0XB,'class',19,e,s,gg)
+var fAYB=_n('view')
+_rz(z,fAYB,'class',20,e,s,gg)
+var cBYB=_oz(z,21,e,s,gg)
+_(fAYB,cBYB)
+_(o0XB,fAYB)
+var hCYB=_n('view')
+_rz(z,hCYB,'class',22,e,s,gg)
+var oDYB=_oz(z,23,e,s,gg)
+_(hCYB,oDYB)
+_(o0XB,hCYB)
+_(xUXB,o0XB)
+var cEYB=_n('view')
+_rz(z,cEYB,'class',24,e,s,gg)
+var oFYB=_n('view')
+_rz(z,oFYB,'class',25,e,s,gg)
+var lGYB=_oz(z,26,e,s,gg)
+_(oFYB,lGYB)
+_(cEYB,oFYB)
+var aHYB=_n('view')
+_rz(z,aHYB,'class',27,e,s,gg)
+var tIYB=_oz(z,28,e,s,gg)
+_(aHYB,tIYB)
+_(cEYB,aHYB)
+_(xUXB,cEYB)
+var eJYB=_mz(z,'view',['bindtap',29,'class',1,'data-event-opts',2],[],e,s,gg)
+var bKYB=_n('view')
+_rz(z,bKYB,'class',32,e,s,gg)
+var oLYB=_oz(z,33,e,s,gg)
+_(bKYB,oLYB)
+_(eJYB,bKYB)
+var xMYB=_n('view')
+_rz(z,xMYB,'class',34,e,s,gg)
+var oNYB=_mz(z,'u-icon',['bind:__l',35,'class',1,'color',2,'name',3,'size',4,'vueId',5],[],e,s,gg)
+_(xMYB,oNYB)
+var fOYB=_oz(z,41,e,s,gg)
+_(xMYB,fOYB)
+var cPYB=_mz(z,'u-icon',['bind:__l',42,'class',1,'color',2,'name',3,'size',4,'vueId',5],[],e,s,gg)
+_(xMYB,cPYB)
+_(eJYB,xMYB)
+_(xUXB,eJYB)
+var hQYB=_n('view')
+_rz(z,hQYB,'class',48,e,s,gg)
+var oRYB=_n('view')
+_rz(z,oRYB,'class',49,e,s,gg)
+var cSYB=_oz(z,50,e,s,gg)
+_(oRYB,cSYB)
+_(hQYB,oRYB)
+var oTYB=_n('view')
+_rz(z,oTYB,'class',51,e,s,gg)
+var lUYB=_oz(z,52,e,s,gg)
+_(oTYB,lUYB)
+_(hQYB,oTYB)
+_(xUXB,hQYB)
+oVXB.wxXCkey=1
+_(oTXB,xUXB)
+var aVYB=_n('view')
+_rz(z,aVYB,'class',53,e,s,gg)
+var tWYB=_n('view')
+_rz(z,tWYB,'class',54,e,s,gg)
+var eXYB=_oz(z,55,e,s,gg)
+_(tWYB,eXYB)
+_(aVYB,tWYB)
+var bYYB=_v()
+_(aVYB,bYYB)
+var oZYB=function(o2YB,x1YB,f3YB,gg){
+var h5YB=_n('view')
+_rz(z,h5YB,'class',60,o2YB,x1YB,gg)
+var o6YB=_n('view')
+_rz(z,o6YB,'class',61,o2YB,x1YB,gg)
+var c7YB=_n('view')
+_rz(z,c7YB,'class',62,o2YB,x1YB,gg)
+var o8YB=_oz(z,63,o2YB,x1YB,gg)
+_(c7YB,o8YB)
+_(o6YB,c7YB)
+var l9YB=_n('view')
+_rz(z,l9YB,'class',64,o2YB,x1YB,gg)
+var a0YB=_oz(z,65,o2YB,x1YB,gg)
+_(l9YB,a0YB)
+_(o6YB,l9YB)
+_(h5YB,o6YB)
+var tAZB=_n('view')
+_rz(z,tAZB,'class',66,o2YB,x1YB,gg)
+var eBZB=_n('view')
+_rz(z,eBZB,'class',67,o2YB,x1YB,gg)
+var bCZB=_oz(z,68,o2YB,x1YB,gg)
+_(eBZB,bCZB)
+_(tAZB,eBZB)
+var oDZB=_n('view')
+_rz(z,oDZB,'class',69,o2YB,x1YB,gg)
+var xEZB=_oz(z,70,o2YB,x1YB,gg)
+_(oDZB,xEZB)
+_(tAZB,oDZB)
+_(h5YB,tAZB)
+var oFZB=_n('view')
+_rz(z,oFZB,'class',71,o2YB,x1YB,gg)
+var fGZB=_n('view')
+_rz(z,fGZB,'class',72,o2YB,x1YB,gg)
+var cHZB=_oz(z,73,o2YB,x1YB,gg)
+_(fGZB,cHZB)
+_(oFZB,fGZB)
+var hIZB=_n('view')
+_rz(z,hIZB,'class',74,o2YB,x1YB,gg)
+var oJZB=_oz(z,75,o2YB,x1YB,gg)
+_(hIZB,oJZB)
+_(oFZB,hIZB)
+_(h5YB,oFZB)
+_(f3YB,h5YB)
+return f3YB
+}
+bYYB.wxXCkey=2
+_2z(z,58,oZYB,e,s,gg,bYYB,'item','inx','inx')
+_(oTXB,aVYB)
+_(r,oTXB)
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+outerGlobal.__wxml_comp_version__=0.02
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx2_XC_44";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+if(typeof(outerGlobal.__webview_engine_version__)!='undefined'&&outerGlobal.__webview_engine_version__+1e-6>=0.02+1e-6&&outerGlobal.__mergeData__)
+{
+env=outerGlobal.__mergeData__(env,dd);
+}
+try{
+main(env,{},root,global);
+_tsd(root)
+if(typeof(outerGlobal.__webview_engine_version__)=='undefined'|| outerGlobal.__webview_engine_version__+1e-6<0.01+1e-6){return _ev(root);}
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx2_XC_44();	if (__vd_version_info__.delayedGwx) __wxAppCode__['packageSVS/SVSSubmit/components/SkiSubmit.wxml'] = [$gwx2_XC_44, './packageSVS/SVSSubmit/components/SkiSubmit.wxml'];else __wxAppCode__['packageSVS/SVSSubmit/components/SkiSubmit.wxml'] = $gwx2_XC_44( './packageSVS/SVSSubmit/components/SkiSubmit.wxml' );
+	
+var noCss=typeof __vd_version_info__!=='undefined'&&__vd_version_info__.noCss===true;if(!noCss){__wxAppCode__['packageSVS/SVSSubmit/components/SkiSubmit.wxss'] = setCssToHead([".",[1],"block-center.",[1],"data-v-14ddfad0{display:block;margin-left:auto;margin-right:auto}\n.",[1],"shadow.",[1],"data-v-14ddfad0{-webkit-boxbox-shadow:-4px 4px 5px -4px rgba(0,0,0,.05);-moz-boxbox-shadow:-4px 4px 5px -4px rgba(0,0,0,.05);box-shadow:-4px 4px 5px -4px rgba(0,0,0,.05)}\n.",[1],"data-v-14ddfad0 .",[1],"_block .",[1],"_img{background-size:contain}\n.",[1],"svs-header.",[1],"data-v-14ddfad0{background:#fff;margin-bottom:",[0,24],";padding:0 ",[0,28],"}\n.",[1],"svs-header .",[1],"title-block.",[1],"data-v-14ddfad0{-webkit-align-items:center;align-items:center;border-bottom:1px solid hsla(0,0%,93%,.5);display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row;-webkit-justify-content:space-between;justify-content:space-between;padding:",[0,24]," 0}\n.",[1],"svs-header .",[1],"title-block .",[1],"label.",[1],"data-v-14ddfad0{color:#333;-webkit-flex-shrink:0;flex-shrink:0;font-size:",[0,30],";font-weight:400}\n.",[1],"svs-header .",[1],"title-block .",[1],"label-mini.",[1],"data-v-14ddfad0{color:var(--main-color);-webkit-flex-shrink:0;flex-shrink:0;font-size:",[0,26],";font-weight:400}\n.",[1],"svs-header .",[1],"title-block .",[1],"value.",[1],"data-v-14ddfad0{text-align:right;width:",[0,500],";word-break:break-all}\n.",[1],"svs-header .",[1],"title-block .",[1],"align-left.",[1],"data-v-14ddfad0{text-align:left}\n.",[1],"svs-header .",[1],"title-block .",[1],"red.",[1],"data-v-14ddfad0{color:var(--main-color)}\n.",[1],"svs-header .",[1],"title-block.",[1],"data-v-14ddfad0 .",[1],"u-icon__label{-webkit-line-clamp:1;-webkit-box-orient:vertical;display:-webkit-box;line-height:normal;overflow:hidden;text-overflow:ellipsis;white-space:normal!important;word-break:break-all}\n.",[1],"svs-header .",[1],"title-block .",[1],"svs-cover.",[1],"data-v-14ddfad0{-webkit-align-items:flex-start;align-items:flex-start;display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row;-webkit-justify-content:flex-start;justify-content:flex-start}\n.",[1],"svs-header .",[1],"title-block .",[1],"svs-cover .",[1],"cover.",[1],"data-v-14ddfad0{border-radius:",[0,16],";-webkit-flex-shrink:0;flex-shrink:0;height:",[0,180],";width:",[0,180],"}\n.",[1],"svs-header .",[1],"title-block .",[1],"svs-cover .",[1],"main.",[1],"data-v-14ddfad0{-webkit-align-items:flex-start;align-items:flex-start;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;height:",[0,180],";-webkit-justify-content:space-between;justify-content:space-between;margin-left:",[0,24],"}\n.",[1],"svs-header .",[1],"title-block .",[1],"svs-cover .",[1],"main .",[1],"title.",[1],"data-v-14ddfad0{color:#333;font-size:",[0,36],";font-weight:700;margin-bottom:",[0,16],"}\n.",[1],"svs-header .",[1],"title-block .",[1],"svs-cover .",[1],"main .",[1],"sub.",[1],"data-v-14ddfad0{color:#ea364c;font-size:",[0,26],";font-weight:400}\n.",[1],"svs-header .",[1],"title-block.",[1],"data-v-14ddfad0:nth-last-child(1){border:none}\n.",[1],"svs-block.",[1],"data-v-14ddfad0{background:#fff;margin-bottom:",[0,24],";padding:",[0,40]," ",[0,28],"}\n.",[1],"svs-block .",[1],"block-title.",[1],"data-v-14ddfad0{color:#222;font-size:",[0,34],";font-weight:700;margin-bottom:",[0,24],"}\n.",[1],"svs-block .",[1],"header.",[1],"data-v-14ddfad0{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row;-webkit-justify-content:space-between;justify-content:space-between;margin-bottom:",[0,24],"}\n.",[1],"svs-block .",[1],"header .",[1],"block-title.",[1],"data-v-14ddfad0{font-size:",[0,34],";font-weight:700;margin-bottom:0}\n.",[1],"svs-block .",[1],"header .",[1],"section-sub.",[1],"data-v-14ddfad0{color:#999;font-size:",[0,24],";font-weight:400;margin-left:",[0,24],"}\n.",[1],"svs-block .",[1],"header .",[1],"section-sub .",[1],"num.",[1],"data-v-14ddfad0{color:#333;font-size:",[0,24],";font-weight:400}\n.",[1],"svs-block .",[1],"settle.",[1],"data-v-14ddfad0{margin-top:",[0,24],"}\n.",[1],"svs-block .",[1],"settle .",[1],"total.",[1],"data-v-14ddfad0{margin-bottom:",[0,24],"}\n.",[1],"svs-block .",[1],"settle .",[1],"coupon.",[1],"data-v-14ddfad0,.",[1],"svs-block .",[1],"settle .",[1],"total.",[1],"data-v-14ddfad0{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row;-webkit-justify-content:space-between;justify-content:space-between}\n.",[1],"svs-block .",[1],"settle .",[1],"coupon .",[1],"coupon-inner.",[1],"data-v-14ddfad0{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row;-webkit-justify-content:flex-end;justify-content:flex-end}\n.",[1],"svs-block .",[1],"settle .",[1],"key.",[1],"data-v-14ddfad0{color:#222;font-size:",[0,30],";font-weight:400}\n.",[1],"svs-block .",[1],"settle .",[1],"value.",[1],"data-v-14ddfad0{color:var(--main-color);font-size:",[0,30],";font-weight:400}\n.",[1],"svs-block .",[1],"project-item.",[1],"data-v-14ddfad0{padding-top:",[0,22],"}\n.",[1],"svs-block .",[1],"project-item .",[1],"line.",[1],"data-v-14ddfad0{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row;-webkit-justify-content:space-between;justify-content:space-between;margin-bottom:",[0,22],"}\n.",[1],"svs-block .",[1],"project-item .",[1],"line .",[1],"label.",[1],"data-v-14ddfad0{color:#999;font-size:",[0,26],";font-weight:400}\n.",[1],"svs-block .",[1],"project-item .",[1],"line .",[1],"val.",[1],"data-v-14ddfad0{color:#333;font-size:",[0,26],";font-weight:400}\n.",[1],"svs-block .",[1],"project-item.",[1],"data-v-14ddfad0:not(:last-child){border-bottom:1px solid #eee}\n.",[1],"pb0.",[1],"data-v-14ddfad0{padding-bottom:0}\n.",[1],"last.",[1],"data-v-14ddfad0{border-bottom:",[0,256]," solid #f7f7f7}\n.",[1],"bottom.",[1],"data-v-14ddfad0{bottom:0;position:fixed;width:100%}\n",],undefined,{path:"./packageSVS/SVSSubmit/components/SkiSubmit.wxss"});
+}

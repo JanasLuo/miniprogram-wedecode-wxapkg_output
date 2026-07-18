@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"modal":"/pages/components/modal/modal","mode-alter":"../widgets/navigation/modeAlter/index","cart-tips":"/subPages/shopping/shoppingcart/cartTips/index","workWx-price":"/pages/components/widgets/products/workwx-price/index"},"componentPlaceholder":{"cart-tips":"view"}}

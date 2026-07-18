@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"shopping-button":"/pages/components/widgets/products/shopping-button/index","side-dish-products":"/subPages/asyncComponents/sideDishProducts/index","workWx-price":"/pages/components/widgets/products/workwx-price/index"},"componentPlaceholder":{"side-dish-products":"view"}}

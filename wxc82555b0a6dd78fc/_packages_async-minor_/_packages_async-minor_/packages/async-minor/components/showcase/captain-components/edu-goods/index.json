@@ -1,0 +1,1 @@
+{"component":true,"enablePullDownRefresh":true,"onReachBottomDistance":300,"usingComponents":{"a":"../knowledge-goods/index","b":"../list/index","c":"/packages/async-main/@vant/weapp/dist/icon/index","_":"../../../../../../components/_/index"},"componentPlaceholder":{"c":"_"}}

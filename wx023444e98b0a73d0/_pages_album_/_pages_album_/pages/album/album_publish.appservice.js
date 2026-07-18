@@ -1,0 +1,63 @@
+$gwx1_XC_1=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx1_XC_1 || [];
+function gz$gwx1_XC_1_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx1_XC_1_1)return __WXML_GLOBAL__.ops_cached.$gwx1_XC_1_1
+__WXML_GLOBAL__.ops_cached.$gwx1_XC_1_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([3,'__l'])
+Z([3,'__e'])
+Z(z[1])
+Z(z[1])
+Z([3,'data-v-6b092136 vue-ref'])
+Z([[4],[[5],[[5],[[5],[[4],[[5],[[5],[1,'^deleteImage']],[[4],[[5],[[4],[[5],[1,'deleteImages']]]]]]]],[[4],[[5],[[5],[1,'^uploadImage']],[[4],[[5],[[4],[[5],[1,'uploadFiles2']]]]]]]],[[4],[[5],[[5],[1,'^input']],[[4],[[5],[[4],[[5],[[5],[1,'__set_model']],[[4],[[5],[[5],[[5],[[5],[1,'']],[1,'filesList']],[1,'$event']],[[4],[[5]]]]]]]]]]]]])
+Z([3,'image_grid'])
+Z([1,true])
+Z([[7],[3,'filesList']])
+Z([[7],[3,'imageStyles']])
+Z([[7],[3,'limitLength']])
+Z([1,false])
+Z(z[8])
+Z([3,'13c8f2e0-1'])
+})(__WXML_GLOBAL__.ops_cached.$gwx1_XC_1_1);return __WXML_GLOBAL__.ops_cached.$gwx1_XC_1_1
+}
+__WXML_GLOBAL__.ops_set.$gwx1_XC_1=z;
+__WXML_GLOBAL__.ops_init.$gwx1_XC_1=true;
+var x=['./pages/album/album_publish.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx1_XC_1_1()
+var oR=_mz(z,'image-grid-upload',['bind:__l',0,'bind:deleteImage',1,'bind:input',1,'bind:uploadImage',2,'class',3,'data-event-opts',4,'data-ref',5,'delIcon',6,'filesList',7,'imageStyles',8,'limit',9,'showFm',10,'value',11,'vueId',12],[],e,s,gg)
+_(r,oR)
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx1_XC_1";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx1_XC_1();	if (__vd_version_info__.delayedGwx) __wxAppCode__['pages/album/album_publish.wxml'] = [$gwx1_XC_1, './pages/album/album_publish.wxml'];else __wxAppCode__['pages/album/album_publish.wxml'] = $gwx1_XC_1( './pages/album/album_publish.wxml' );
+	;__wxRoute = "pages/album/album_publish";__wxRouteBegin = true;__wxAppCurrentFile__="pages/album/album_publish.js";define("pages/album/album_publish.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";(global.webpackJsonp=global.webpackJsonp||[]).push([["pages/album/album_publish"],{11:function(e,t,n){n.r(t);var i=n(12);for(var o in i)["default"].indexOf(o)<0&&function(e){n.d(t,e,(function(){return i[e]}))}(o);n(34);var s=n(36),l=Object(s.default)(i.default,void 0,void 0,!1,null,null,null,!1,void 0,void 0);l.options.__file="App.vue",t.default=l.exports},12:function(e,t,n){n.r(t);var i=n(13),o=n.n(i);for(var s in i)["default"].indexOf(s)<0&&function(e){n.d(t,e,(function(){return i[e]}))}(s);t.default=o.a},13:function(e,t,n){(function(e,i){Object.defineProperty(t,"__esModule",{value:!0}),t.default=void 0,s(n(14));var o=s(n(16));function s(e){return e&&e.__esModule?e:{default:e}}var l={data:function(){},onLaunch:function(){if(e.canIUse("getUpdateManager")){var t=e.getUpdateManager();t.onCheckForUpdate((function(n){n.hasUpdate&&(t.onUpdateReady((function(){e.showModal({title:"更新提示",content:"新版本已经准备好，是否重启应用？",success:function(e){e.confirm&&t.applyUpdate()}})})),t.onUpdateFailed((function(){e.showModal({title:"已经有新版本",content:"新版本已经上线，请您删除当前小程序，重新搜索打开"})})))}))}else e.showModal({title:"提示",content:"当前微信版本过低，无法使用该功能，请升级到最新微信版本后重试"});i.addInterceptor("navigateTo",{invoke:function(t){console.log("----------invoke------------"),console.log(t);var n=getApp().globalData.userInfo;if(n){var i=n.member;if(i&&"1"==i.delFlag)return e.showModal({title:"账号提示",content:"检测你的账号异常，无法正常使用",success:function(e){e.confirm&&o.default.redirectTo("/pages/login")}}),!1}return!0},success:function(e){},fail:function(e){console.log("interceptor-fail",e)},complete:function(e){console.log("interceptor-complete",e)}});try{i.getLocale("zh-Hans")}catch(e){}},onShow:function(){i.getStorageSync("phone")&&(this.globalData.loginPhone=i.getStorageSync("phone")),i.getStorageSync("UserInfo")&&(this.globalData.userInfo=i.getStorageSync("UserInfo")),i.getStorageSync("token")&&(this.globalData.token=i.getStorageSync("token")),i.getStorageSync("getConed")&&i.setStorageSync("getConed","0"),i.getStorageSync("sonGetConed")&&i.setStorageSync("sonGetConed","0"),console.log("App Show:"+JSON.stringify(this.globalData)),i.setStorageSync("remind_close",!1),i.removeStorageSync("message_dot")},onHide:function(){console.log("App Hide")},globalData:{loginPhone:"",userInfo:"",token:"",showLicense:!1,locationInfo:{latitude:0,longitude:0,time:0},photoInfo:"",needRequestSubscribeOrder:!1,template:""}};t.default=l}).call(this,n(1).default,n(2).default)},323:function(e,t,n){(function(e,t){n(6),n(7),o(n(5));var i=o(n(324));function o(e){return e&&e.__esModule?e:{default:e}}e.__webpack_require_UNI_MP_PLUGIN__=n,t(i.default)}).call(this,n(1).default,n(2).createPage)},324:function(e,t,n){n.r(t);var i=n(325),o=n(327);for(var s in o)["default"].indexOf(s)<0&&function(e){n.d(t,e,(function(){return o[e]}))}(s);n(329);var l=n(36),a=Object(l.default)(o.default,i.render,i.staticRenderFns,!1,null,"6b092136",null,!1,i.components,void 0);a.options.__file="pages/album/album_publish.vue",t.default=a.exports},325:function(e,t,n){n.r(t);var i=n(326);n.d(t,"render",(function(){return i.render})),n.d(t,"staticRenderFns",(function(){return i.staticRenderFns})),n.d(t,"recyclableRender",(function(){return i.recyclableRender})),n.d(t,"components",(function(){return i.components}))},326:function(e,t,n){var i;n.r(t),n.d(t,"render",(function(){return o})),n.d(t,"staticRenderFns",(function(){return l})),n.d(t,"recyclableRender",(function(){return s})),n.d(t,"components",(function(){return i}));try{i={imageGridUpload:function(){return n.e("components/image-grid-upload/image-grid-upload").then(n.bind(null,585))}}}catch(e){if(-1===e.message.indexOf("Cannot find module")||-1===e.message.indexOf(".vue"))throw e;console.error(e.message),console.error("1. 排查组件名称拼写是否正确"),console.error("2. 排查组件是否符合 easycom 规范，文档：https://uniapp.dcloud.net.cn/collocation/pages?id=easycom"),console.error("3. 若组件不符合 easycom 规范，需手动引入，并在 components 中注册该组件")}var o=function(){var e=this;e.$createElement;e._self._c,e._isMounted||(e.e0=function(t){return e.$u.throttle(e.submit2,2e3)})},s=!1,l=[];o._withStripped=!0},327:function(e,t,n){n.r(t);var i=n(328),o=n.n(i);for(var s in i)["default"].indexOf(s)<0&&function(e){n.d(t,e,(function(){return i[e]}))}(s);t.default=o.a},328:function(e,t,n){(function(e){Object.defineProperty(t,"__esModule",{value:!0}),t.default=void 0;var i=s(n(16)),o=s(n(14));function s(e){return e&&e.__esModule?e:{default:e}}var l={data:function(){return{imageStyles:{width:"auto",height:"auto",border:!1},filesList:[],albums:null,deleteAlbums:[],limitLength:30,uploading:!1,activityId:""}},onLoad:function(e){console.log(JSON.stringify(e)),this.activityId=e.activityId},onReady:function(){this.activityId&&this.getActivityDetail()},methods:{getActivityDetail:function(){var e=this;o.default.getOrganizationInfo(this.activityId).then((function(t){if(200==t.data.code){var n=t.data.data;n&&(n.activityCompleteAlbums&&n.activityCompleteAlbums.length>0?e.albums=n.activityCompleteAlbums.map((function(e){return{url:"",progress:100,errMsg:"",success:e.activityImg}}))||[]:e.albums=[])}})).finally((function(){e.albums?e.filesList=e.albums:i.default.showWxToast("获取影集信息失败")}))},uploadFiles2:function(e){if(this.filesList.length>0&&e>=0&&e<this.filesList.length)for(var t=0;t<this.filesList.length;t++)if(e==t&&this.filesList[t].url&&!this.filesList[t].success)return void this.uploadImage(this.filesList[t],!1)},uploadImage:function(t,n){var i=this;if(!this.uploading&&!t.success){try{this.uploading=!0,t.errMsg="",this.uploadTask=e.uploadFile({url:o.default.FileUpload,filePath:t.url,files:[{uri:t.url}],header:{"Content-Type":"application/x-www-form-urlencoded",Authorization:"Bearer "+e.getStorageSync("token")},name:"file",formData:{strPath:"dev"},success:function(e){if(i.uploading=!1,e.data){console.log(e.data);var o=e.data;if("string"==typeof o&&(o=JSON.parse(o)),200==o.code)return console.log("---------------------"),console.log(o.url),t.success=o.url,t.progress=100,void(n&&i.fileForIndex(n))}i.uploading=!1,t.errMsg="上传失败",t.success="",t.progress=0},fail:function(e){this.uploading=!1,t.errMsg="上传失败",t.success="",t.progress=0,n&&(this.loading=!1)},complete:function(){}}),this.uploadTask&&this.uploadTask.onProgressUpdate((function(e){t.progress=e.progress}))}catch(e){t.errMsg="上传失败",t.success="",this.uploading=!1}console.log("_4")}},fileForIndex:function(e){if(this.filesList&&this.filesList.length>0)for(var t=0;t<this.filesList.length;t++)if(this.filesList[t].url&&!this.filesList[t].success)return void this.uploadImage(this.filesList[t],e);e&&this.publish()},submit2:function(){if(this.filesList&&0!=this.filesList.length)if(this.filesList&&this.filesList.length>0){for(var e=0;e<this.filesList.length;e++)if(this.filesList[e].url&&!this.filesList[e].success)return void this.uploadImage(this.filesList[e],!0);this.publish()}else i.default.showWxToast("请选择上传的图片");else i.default.showWxToast("请选择上传的图片")},deleteImages:function(e){if(e&&e.length>0)for(var t=0;t<e.length;t++)e[t].success&&!e[t].url&&this.deleteAlbums.push(e[t])},publish:function(){var t=this,n=[];if(this.deleteAlbums&&this.deleteAlbums.length>0)for(var s=0;s<this.deleteAlbums.length;s++)n.push({flag:3,url:this.deleteAlbums[s].success});if(this.filesList&&this.filesList.length>0){for(s=0;s<this.filesList.length;s++){if(this.filesList[s].url&&!this.filesList[s].success)return void i.default.showWxToast("请先上传图片");this.filesList[s].success&&(this.filesList[s].url?n.push({flag:1,url:this.filesList[s].success}):n.push({flag:2,url:this.filesList[s].success}))}e.showModal({title:"",content:"是否确定上传影集？",cancelText:"取消",cancelColor:"#333333",confirmText:"确定",confirmColor:"#FF5838",success:function(s){if(s.confirm){var l={activityId:t.activityId,clubId:e.getStorageSync("UserInfo").member.userId,albumImgs:n,imgType:"2"};o.default.addAlbum(l).then((function(t){var n=t.data;200==n.code?(i.default.showNoneToast("上传成功"),setTimeout((function(){e.navigateBack({delta:1})}),1e3)):i.default.showNoneToast(n.msg)})).catch((function(e){i.default.showNoneToast("提交异常")}))}else s.cancel&&console.log("用户点击取消")}})}else i.default.showWxToast("请选择上传的图片")}}};t.default=l}).call(this,n(2).default)},329:function(e,t,n){n.r(t);var i=n(330),o=n.n(i);for(var s in i)["default"].indexOf(s)<0&&function(e){n.d(t,e,(function(){return i[e]}))}(s);t.default=o.a},330:function(e,t,n){},34:function(e,t,n){n.r(t);var i=n(35),o=n.n(i);for(var s in i)["default"].indexOf(s)<0&&function(e){n.d(t,e,(function(){return i[e]}))}(s);t.default=o.a},35:function(e,t,n){}},[[323,"common/runtime","common/vendor"]]]);
+},{isPage:true,isComponent:true,currentFile:'pages/album/album_publish.js'});require("pages/album/album_publish.js");

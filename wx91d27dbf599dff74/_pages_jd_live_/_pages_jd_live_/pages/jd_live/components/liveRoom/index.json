@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"replay":"./replay/index","live":"./live/index","closed":"./closed/index","notice":"./notice/index","error":"../common/error/index","loading":"../common/loading/index","status-bar":"../statusBar/index"}}

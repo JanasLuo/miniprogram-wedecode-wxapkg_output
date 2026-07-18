@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"navigationBar":"/components/navigationBar/index","van-icon":"/vant-weapp/dist/icon/index","van-popup":"/vant-weapp/dist/popup/index","van-field":"/vant-weapp/dist/field/index","van-loading":"/vant-weapp/dist/loading/index","areaGuide":"/components/areaGuide/areaGuide","hotelSearchPopup":"/components/hotelSeacrhPopup/hotelSeacrhPopup"}}

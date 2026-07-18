@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"product-count-tips":"../productCountTips/productCountTips","cartPop":"../cartPop/cartPop","settles-account":"../settleAccounts/settleAccounts","couponCartLayer":"../common/mlayer/mlayer","couponCart":"../coupon/coupon"}}

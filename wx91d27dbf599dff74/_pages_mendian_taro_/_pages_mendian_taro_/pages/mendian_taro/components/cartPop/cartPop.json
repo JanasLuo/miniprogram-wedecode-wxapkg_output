@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"popup":"../common/popup/popup","cartItem":"../cartItem/cartItem","productCountTips":"../productCountTips/productCountTips","storeTip":"../storeTip/storeTip","loading":"../common/loading/loading"}}

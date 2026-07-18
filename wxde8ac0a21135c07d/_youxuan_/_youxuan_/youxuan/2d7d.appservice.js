@@ -1,0 +1,145 @@
+$gwx38_XC_19=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx38_XC_19 || [];
+function gz$gwx38_XC_19_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx38_XC_19_1)return __WXML_GLOBAL__.ops_cached.$gwx38_XC_19_1
+__WXML_GLOBAL__.ops_cached.$gwx38_XC_19_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([[7],[3,'isShowPlaceholder']])
+Z([a,[3,'placeholder-img-container '],[[2,'?:'],[[7],[3,'isWithEmptyBoder']],[1,'border'],[1,'']],[3,' custom-class']])
+Z([a,[[7],[3,'styleStr']],[3,';'],[[7],[3,'externalStyle']],[3,';background-color:'],[[7],[3,'pbgColor']],[3,'; width:'],[[2,'?:'],[[6],[[7],[3,'webpConf']],[3,'isAuto']],[1,'100%'],[[2,'||'],[[6],[[7],[3,'webpConf']],[3,'width']],[1,'50rpx']]],[3,'; height: '],[[2,'?:'],[[6],[[7],[3,'webpConf']],[3,'isAuto']],[1,'100%'],[[2,'||'],[[6],[[7],[3,'webpConf']],[3,'height']],[1,'50rpx']]]])
+Z([[2,'&&'],[[12],[[6],[[7],[3,'tools']],[3,'getPlaceHolderSize']],[[5],[[7],[3,'webpConf']]]],[[2,'!'],[[7],[3,'customPlaceholder']]]])
+Z([[7],[3,'customPlaceholder']])
+Z([3,'webpLoadError'])
+Z([3,'webpLoadSuccess'])
+Z([3,'coustom-placeholder-img'])
+Z([[7],[3,'src']])
+Z([[6],[[12],[[6],[[7],[3,'tools']],[3,'transformSrc']],[[5],[[5],[[5],[[5],[[5],[[5],[[5],[[7],[3,'customPlaceholder']]],[[7],[3,'webpConf']]],[[7],[3,'useWebpUrl']]],[[7],[3,'deviceW']]],[[7],[3,'deviceGrading']]],[1,false]],[1,'']]],[3,'url']])
+Z([[7],[3,'lazyLoad']])
+Z([[7],[3,'mode']])
+Z(z[9])
+Z([a,[[2,'?:'],[[7],[3,'isBlockImg']],[1,'display: block;'],[1,'']],[3,'width:'],[[2,'?:'],[[6],[[7],[3,'webpConf']],[3,'isAuto']],[1,'100%'],[[6],[[7],[3,'webpConf']],[3,'width']]],[3,';height:'],[[2,'?:'],[[6],[[7],[3,'webpConf']],[3,'isAuto']],[1,'100%'],[[6],[[7],[3,'webpConf']],[3,'height']]]])
+Z([[2,'&&'],[[7],[3,'iOS15WebpAttr']],[[12],[[6],[[7],[3,'tools']],[3,'openWebpAttr']],[[5],[[5],[[7],[3,'customPlaceholder']]],[[7],[3,'useWebpUrl']]]]])
+Z([[2,'||'],[[6],[[7],[3,'webpConf']],[3,'isProgressive']],[[2,'==='],[[7],[3,'state']],[1,2]]])
+Z(z[5])
+Z(z[6])
+Z([a,[[2,'?:'],[[6],[[7],[3,'webpConf']],[3,'isWithBackground']],[1,'img-yx'],[1,'']],[3,' '],[[2,'?:'],[[6],[[7],[3,'webpConf']],[3,'isProgressive']],[1,'progressive-img'],[1,'']],[3,' '],z[1][2],[3,' custom-class '],[[2,'?:'],[[2,'==='],[[7],[3,'imgDegradeMode']],[1,'degrade']],[1,'img-degrade'],[1,'']],[3,' low-quality']])
+Z(z[8])
+Z([[6],[[12],[[6],[[7],[3,'tools']],[3,'transformSrc']],[[5],[[5],[[5],[[5],[[5],[[5],[[5],[[7],[3,'src']]],[[7],[3,'webpConf']]],[[7],[3,'useWebpUrl']]],[[7],[3,'deviceW']]],[[7],[3,'deviceGrading']]],[1,false]],[1,'']]],[3,'progressiveUrl']])
+Z(z[10])
+Z(z[11])
+Z(z[20])
+Z([a,z[2][1],z[2][2],z[2][3],z[2][2],z[13][1],z[13][2],z[13][3],z[13][4],z[13][5],z[2][2]])
+Z([[2,'&&'],[[7],[3,'iOS15WebpAttr']],[[12],[[6],[[7],[3,'tools']],[3,'openWebpAttr']],[[5],[[5],[[7],[3,'src']]],[[7],[3,'useWebpUrl']]]]])
+Z([[2,'||'],[[2,'||'],[[2,'==='],[[7],[3,'state']],[1,1]],[[2,'!'],[[12],[[6],[[7],[3,'tools']],[3,'isML']],[[5],[[7],[3,'webpConf']]]]]],[[7],[3,'unblurPre']]])
+Z(z[5])
+Z(z[6])
+Z([a,z[18][1],z[18][2],[[2,'?:'],[[2,'||'],[[6],[[7],[3,'webpConf']],[3,'isProgressive']],[[7],[3,'unblurPre']]],[1,'real-img-with-progressive'],[1,'']],z[18][2],z[1][2],z[18][6],z[18][7],z[18][8]])
+Z([[7],[3,'imgDegradeMode']])
+Z(z[8])
+Z([[6],[[12],[[6],[[7],[3,'tools']],[3,'transformSrc']],[[5],[[5],[[5],[[5],[[5],[[5],[[5],[[7],[3,'src']]],[[7],[3,'webpConf']]],[[7],[3,'useWebpUrl']]],[[7],[3,'deviceW']]],[[7],[3,'deviceGrading']]],[1,false]],[[7],[3,'imgDegradeMode']]]],[3,'url']])
+Z(z[10])
+Z(z[11])
+Z(z[32])
+Z([a,z[2][1],z[2][2],z[2][3],z[2][2],z[13][1],z[13][2],z[13][3],z[13][4],z[13][5],z[2][2]])
+Z(z[25])
+Z([[7],[3,'imgUpgrade']])
+Z(z[5])
+Z([[6],[[7],[3,'tools']],[3,'webpLoadSuccessForOriginQuality']])
+Z([a,z[18][1],z[18][2],z[18][3],z[18][2],z[1][2],z[18][6],z[18][7],[3,' origin-quality']])
+Z(z[30])
+Z(z[8])
+Z([[6],[[12],[[6],[[7],[3,'tools']],[3,'transformSrc']],[[5],[[5],[[5],[[5],[[5],[[5],[[5],[[7],[3,'src']]],[[7],[3,'webpConf']]],[[7],[3,'useWebpUrl']]],[[7],[3,'deviceW']]],[[7],[3,'deviceGrading']]],[[7],[3,'imgUpgrade']]],[1,'']]],[3,'url']])
+Z(z[10])
+Z(z[11])
+Z([[2,'?:'],[[7],[3,'imgUpgrade']],[[6],[[12],[[6],[[7],[3,'tools']],[3,'transformSrc']],[[5],[[5],[[5],[[5],[[5],[[5],[[5],[[7],[3,'src']]],[[7],[3,'webpConf']]],[[7],[3,'useWebpUrl']]],[[7],[3,'deviceW']]],[[7],[3,'deviceGrading']]],[[7],[3,'imgUpgrade']]],[1,'']]],[3,'url']],[1,'']])
+Z([a,z[2][1],z[2][2],z[2][3],z[2][2],z[13][1],z[13][2],z[13][3],z[13][4],z[13][5],z[2][2]])
+Z(z[25])
+})(__WXML_GLOBAL__.ops_cached.$gwx38_XC_19_1);return __WXML_GLOBAL__.ops_cached.$gwx38_XC_19_1
+}
+__WXML_GLOBAL__.ops_set.$gwx38_XC_19=z;
+__WXML_GLOBAL__.ops_init.$gwx38_XC_19=true;
+var x=['./youxuan/2d7d.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx38_XC_19_1()
+var aFN=_v()
+_(r,aFN)
+if(_oz(z,0,e,s,gg)){aFN.wxVkey=1
+var tGN=_mz(z,'view',['class',1,'style',1],[],e,s,gg)
+var eHN=_v()
+_(tGN,eHN)
+if(_oz(z,3,e,s,gg)){eHN.wxVkey=1
+}
+var bIN=_v()
+_(tGN,bIN)
+if(_oz(z,4,e,s,gg)){bIN.wxVkey=1
+var oJN=_mz(z,'image',['binderror',5,'bindload',1,'class',2,'data-new-src',3,'data-src',4,'lazyLoad',5,'mode',6,'src',7,'style',8,'webp',9],[],e,s,gg)
+_(bIN,oJN)
+}
+eHN.wxXCkey=1
+bIN.wxXCkey=1
+bIN.wxXCkey=3
+_(aFN,tGN)
+}
+else{aFN.wxVkey=2
+var xKN=_v()
+_(aFN,xKN)
+if(_oz(z,15,e,s,gg)){xKN.wxVkey=1
+var cNN=_mz(z,'image',['binderror',16,'bindload',1,'class',2,'data-new-src',3,'data-src',4,'lazyLoad',5,'mode',6,'src',7,'style',8,'webp',9],[],e,s,gg)
+_(xKN,cNN)
+}
+var oLN=_v()
+_(aFN,oLN)
+if(_oz(z,26,e,s,gg)){oLN.wxVkey=1
+var hON=_mz(z,'image',['binderror',27,'bindload',1,'class',2,'data-imgdegrade-mode',3,'data-new-src',4,'data-src',5,'lazyLoad',6,'mode',7,'src',8,'style',9,'webp',10],[],e,s,gg)
+_(oLN,hON)
+}
+var fMN=_v()
+_(aFN,fMN)
+if(_oz(z,38,e,s,gg)){fMN.wxVkey=1
+var oPN=_mz(z,'image',['binderror',39,'bindload',1,'class',2,'data-imgdegrade-mode',3,'data-new-src',4,'data-src',5,'lazyLoad',6,'mode',7,'src',8,'style',9,'webp',10],[],e,s,gg)
+_(fMN,oPN)
+}
+xKN.wxXCkey=1
+xKN.wxXCkey=3
+oLN.wxXCkey=1
+oLN.wxXCkey=3
+fMN.wxXCkey=1
+fMN.wxXCkey=3
+}
+aFN.wxXCkey=1
+aFN.wxXCkey=3
+aFN.wxXCkey=3
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx38_XC_19";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx38_XC_19();	if (__vd_version_info__.delayedGwx) __wxAppCode__['youxuan/2d7d.wxml'] = [$gwx38_XC_19, './youxuan/2d7d.wxml'];else __wxAppCode__['youxuan/2d7d.wxml'] = $gwx38_XC_19( './youxuan/2d7d.wxml' );
+	;__wxRoute = "youxuan/2d7d";__wxRouteBegin = true;__wxAppCurrentFile__="youxuan/2d7d.js";define("youxuan/2d7d.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";require("../@babel/runtime/helpers/Arrayincludes");var e=require("./7ef8.js").getApp,t=require("./7ef8.js").Component,r=require("./2ed2.js"),i=require("./b952.js"),s=(require("./1fcc.js"),require("./8460.js")),a=require("./b8a1.js")(t),o=e();!0!==o.$imgRecordNext&&(o.$imgRecordNext=!0,(0,s.addImgWeakNetListener)((function(){var t,r=null==(t=e())?void 0:t.page();r&&r.toast&&(r.showWeekNetWorkTime=Date.now(),r.toast({message:"网络环境差，图片加载异常，请切换网络或稍后重试~",timeout:3e3}))}))),a({properties:{src:{type:String,value:""},mode:{type:String,value:"scaleToFill"},lazyLoad:{type:Boolean,value:!0},webpConf:{type:Object,value:{width:"",height:"",watermark:"",quality:"",minify:"",isAuto:!1,isWithBackground:!1,isProgressive:!1,progressiveWith:"",progressiveHeight:"",useWebp:!0}},isWithEmptyBoder:{type:Boolean,value:!1},styleStr:{type:String},externalStyle:{type:String},pbgColor:{type:String,value:"#fff"},customPlaceholder:{type:String},isBlockImg:{type:Boolean,value:!1},imgDegradeMode:{type:String,value:""}},externalClasses:["bitc-image","custom-class","custom-cls"],behaviors:[(0,s.BehaviorFactory)({srcKey:"src",lazyLoadKey:"lazyLoad"})],data:{isShowPlaceholder:!1,useWebpUrl:(0,i.useWebpUrl)(),iOS15WebpAttr:(0,i.iOS15WebpAttr)(),deviceW:o.$systemInfo.getDeviceW(),deviceGrading:o.$deviceGrade.getSimpleDeviceGrading(),unblurPre:!1,state:1,imgUpgrade:!1},lifetimes:{created:function(){this.errorNum=0},attached:function(){try{var e=this.data,t=e.webpConf,i=void 0===t?{}:t,s=i.width,a=i.height,o=e.state;this.isML=parseInt(s,10)>=80||parseInt(a,10)>=80,this.jsState=this.isML?o:1}catch(e){r.log.error("error tag0:"+e.message)}this.jsState||(this.setData({state:1}),this.jsState=1)}},methods:{onImgRetry:function(e,t,r){this.data.isShowPlaceholder&&this.setData({isShowPlaceholder:!1}),this.setData({src:r})},getSecCategory:function(e,t){return void 0===e&&(e=!0),void 0===t&&(t=!1),e?"_webp":t?"_source":"_clip"},webpLoadError:function(e){var t;this.errorNum++;var r=e.target.dataset.src,i=void 0===r?"":r,s=i.indexOf(".webp")>-1,a=!(i.indexOf("@")>-1);(""===e.detail.errMsg||null!=(t=e.detail.errMsg)&&t.includes(this.data.src))&&(this.setData({isShowPlaceholder:!0}),this.bindImageError(e));var o={e:e,url:i,msg:this.getSecCategory(s,a)+"，报错时是否为原图:"+a+"，第"+this.errorNum+"次报错msg:"+(e.detail&&e.detail.errMsg)+"，原始路径: "+this.data.src};this.triggerEvent("error",o)},webpLoadSuccess:function(e){var t=this.data.src;this.bindImageSuccess(e);var r={e:e,url:t};this.triggerEvent("load",r),this.data.unblurPre&&this.setData({unblurPre:!1,state:1})}}});
+},{isPage:false,isComponent:true,currentFile:'youxuan/2d7d.js'});require("youxuan/2d7d.js");

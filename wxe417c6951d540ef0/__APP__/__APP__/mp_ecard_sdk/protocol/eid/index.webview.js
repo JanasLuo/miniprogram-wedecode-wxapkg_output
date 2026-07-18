@@ -1,0 +1,253 @@
+$gwx_XC_14=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx_XC_14 || [];
+function gz$gwx_XC_14_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx_XC_14_1)return __WXML_GLOBAL__.ops_cached.$gwx_XC_14_1
+__WXML_GLOBAL__.ops_cached.$gwx_XC_14_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([3,'protocol'])
+Z([3,'main'])
+Z([3,'h1'])
+Z([3,'eID数字身份小程序服务协议'])
+Z([3,'strong'])
+Z([3,'display:inline'])
+Z([3,' eID '])
+Z([3,' 数字身份小程序是公安部第三研究所提供的为用户签发的采用国产密码算法生成的中国公民数字身份标记，并就用户身份信息和人脸信息通过腾讯的人脸识别验证身份信息功能向权威机构核验与权威数据的相符性。 '])
+Z([3,' 我们特别提示您， '])
+Z(z[4])
+Z(z[5])
+Z([3,' 您在页面点击“已阅读并同意《eID数字身份申请协议》”的行为视为您已经充分阅读并理解、同意本协议的内容并作出相关授权。 '])
+Z(z[4])
+Z([3,'一、eID数字身份说明'])
+Z([3,' eID数字身份是以公民身份号码为根，由公安部第三研究所（以下称“三所”）承建的“公安部公民网络身份识别系统”采用国产密码算法为中国公民生成的数字身份标记。eID数字身份具有以下特点： '])
+Z([3,' 1.1 eID数字身份以公民身份号码为根生成； '])
+Z([3,' 1.2 eID数字身份采用国产密码算法产生，从eID数字身份无法逆推出公民身份号码原文； '])
+Z([3,' 1.3 eID服务体系对于同一用户，在不同的互联网应用中产生的eID数字身份并不相同，即碎片化处理，防止被大数据技术追踪； '])
+Z([3,' 1.4 eID数字身份由“公安部公民网络身份识别系统”统一管理，碎片化处理后的eID数字身份可以有条件进行同一化处理。 '])
+Z(z[4])
+Z([3,'二、eID数字身份的签发'])
+Z([3,' 2.1 三所通过eID数字身份小程序在向您签发eID数字身份之前，三所需要对您提供的姓名、身份号码、人脸信息通过腾讯提供的人脸识别验证身份功能与权威机构中的信息进行相符性比对，以确认您提供信息的真实性。 '])
+Z([3,' 2.2 在通过相符性比对后，三所为您签发eID数字身份。您的eID数字身份与您申请时提供的身份信息及人脸信息唯一关联。 '])
+Z(z[4])
+Z([3,'三、eID数字身份小程序的使用'])
+Z([3,' 在接入了腾讯云E证通的应用场景中，向您提供服务的应用会请您使用腾讯云E证通证明您的身份，腾讯云E证通会跳转到eID数字身份小程序，小程序会拉起腾讯的人脸识别验证功能，提取您的现场人脸视频并通过向权威机构的相应数据进行相符性比对，并将比对结果反馈给eID数字身份小程序。比对通过后，小程序会签发您的eID数字身份，并通过腾讯云E证通转发给向您提供服务的应用，由其决定是否继续向您提供服务。 '])
+Z(z[4])
+Z([3,'四、个人信息收集、使用、处理'])
+Z([3,' 4.1 为了使用eID数字身份小程序， '])
+Z(z[4])
+Z(z[5])
+Z([3,' 您授权并同意三所收集、使用您的姓名、身份号码信息、人脸视频，并通过腾讯人脸识别验证身份功能与权威机构的相应数据进行相符性比对，比对通过之后，由三所为您签发eID数字身份并存储您的姓名、身份证号码、人脸照片信息。 '])
+Z([3,' 4.2 您授权并同意三所基于您的姓名、身份号码生成您的eID数字身份，并将您的eID数字身份向为您提供服务的应用方提供以完成实名登记、实名认证要求。 '])
+Z([3,' 4.3 在您通过eID数字身份向为您提供服务的应用证明您的身份时，您授权并同意三所将相符性比对结果转发给向您提供服务的应用方，由其判断是否通过您的实名实人认证。 '])
+Z([3,' 4.4 某些应用方基于国家监管要求或法律要求，在向您提供服务时需要采集并保存您的姓名、身份号码、人脸图像身份信息证明您的身份，在得到您的同意后，三所会将您的身份信息向这些应用方提供。 '])
+Z([3,' 4.5 三所在后台存储收集到的个人信息，包括您的姓名、身份号码、人脸图像，对这些信息采取包括但不限于加密处理的技术安全措施进行妥善保管。三所未经您的授权或许可不会向第三方提供您的个人信息。 '])
+Z([3,' 4.6 如您希望访问、撤回授权、修改、删除您的个人信息，因eID数字身份小程序未单独为用户提供服务，您可以通过“关于腾讯云E证通-意见反馈”联系我们，并提供必要的身份证明。 '])
+Z(z[4])
+Z([3,'五、提示'])
+Z(z[4])
+Z([3,' 5.1 请您提供真实、准确的姓名、身份号码，否则，无法为您生成eID数字身份； '])
+Z(z[4])
+Z([3,' 5.2 请您提供本人的姓名、身份号码、人脸图像，并申请本人的eID数字身份。冒用他人身份者将承担身份冒用带来的一切后果与责任。 '])
+Z([3,' 5.3 冒用他人身份给第三方或三所造成的任何损失，应当依法进行赔偿。 '])
+Z(z[4])
+Z([3,'六、免责'])
+Z(z[4])
+Z([3,' 您理解并同意，三所仅通过腾讯提供的人脸识别验证身份功能对用户提供的身份信息是否与权威机构的相应数据相符而提供技术服务以及签发eID数字身份，三所不承诺权威机构所提供的相符性验证结果的准确性，对可能导致的不利后果三所不承担责任。 '])
+Z(z[4])
+Z([3,'七、其它'])
+Z(z[4])
+Z([3,' 若您与三所发生任何纠纷或争议，您同意将纠纷或争议提交本协议签订地（即中国上海市徐汇区）有管辖权的人民法院管辖。本协议的成立、生效、履行、解释及纠纷解决，适用中华人民共和国大陆地区法律。 '])
+})(__WXML_GLOBAL__.ops_cached.$gwx_XC_14_1);return __WXML_GLOBAL__.ops_cached.$gwx_XC_14_1
+}
+__WXML_GLOBAL__.ops_set.$gwx_XC_14=z;
+__WXML_GLOBAL__.ops_init.$gwx_XC_14=true;
+var x=['./mp_ecard_sdk/protocol/eid/index.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx_XC_14_1()
+var x7M=_n('view')
+_rz(z,x7M,'class',0,e,s,gg)
+var o8M=_n('view')
+_rz(z,o8M,'class',1,e,s,gg)
+var f9M=_n('view')
+_rz(z,f9M,'class',2,e,s,gg)
+var c0M=_n('text')
+var hAN=_oz(z,3,e,s,gg)
+_(c0M,hAN)
+_(f9M,c0M)
+_(o8M,f9M)
+var oBN=_n('view')
+var cCN=_mz(z,'view',['class',4,'style',1],[],e,s,gg)
+var oDN=_oz(z,6,e,s,gg)
+_(cCN,oDN)
+_(oBN,cCN)
+var lEN=_oz(z,7,e,s,gg)
+_(oBN,lEN)
+_(o8M,oBN)
+var aFN=_n('view')
+var tGN=_oz(z,8,e,s,gg)
+_(aFN,tGN)
+var eHN=_mz(z,'view',['class',9,'style',1],[],e,s,gg)
+var bIN=_oz(z,11,e,s,gg)
+_(eHN,bIN)
+_(aFN,eHN)
+_(o8M,aFN)
+var oJN=_n('view')
+_rz(z,oJN,'class',12,e,s,gg)
+var xKN=_oz(z,13,e,s,gg)
+_(oJN,xKN)
+_(o8M,oJN)
+var oLN=_n('view')
+var fMN=_oz(z,14,e,s,gg)
+_(oLN,fMN)
+_(o8M,oLN)
+var cNN=_n('view')
+var hON=_oz(z,15,e,s,gg)
+_(cNN,hON)
+_(o8M,cNN)
+var oPN=_n('view')
+var cQN=_oz(z,16,e,s,gg)
+_(oPN,cQN)
+_(o8M,oPN)
+var oRN=_n('view')
+var lSN=_oz(z,17,e,s,gg)
+_(oRN,lSN)
+_(o8M,oRN)
+var aTN=_n('view')
+var tUN=_oz(z,18,e,s,gg)
+_(aTN,tUN)
+_(o8M,aTN)
+var eVN=_n('view')
+_rz(z,eVN,'class',19,e,s,gg)
+var bWN=_oz(z,20,e,s,gg)
+_(eVN,bWN)
+_(o8M,eVN)
+var oXN=_n('view')
+var xYN=_oz(z,21,e,s,gg)
+_(oXN,xYN)
+_(o8M,oXN)
+var oZN=_n('view')
+var f1N=_oz(z,22,e,s,gg)
+_(oZN,f1N)
+_(o8M,oZN)
+var c2N=_n('view')
+_rz(z,c2N,'class',23,e,s,gg)
+var h3N=_oz(z,24,e,s,gg)
+_(c2N,h3N)
+_(o8M,c2N)
+var o4N=_n('view')
+var c5N=_oz(z,25,e,s,gg)
+_(o4N,c5N)
+_(o8M,o4N)
+var o6N=_n('view')
+_rz(z,o6N,'class',26,e,s,gg)
+var l7N=_oz(z,27,e,s,gg)
+_(o6N,l7N)
+_(o8M,o6N)
+var a8N=_n('view')
+var t9N=_oz(z,28,e,s,gg)
+_(a8N,t9N)
+var e0N=_mz(z,'view',['class',29,'style',1],[],e,s,gg)
+var bAO=_oz(z,31,e,s,gg)
+_(e0N,bAO)
+_(a8N,e0N)
+_(o8M,a8N)
+var oBO=_n('view')
+var xCO=_oz(z,32,e,s,gg)
+_(oBO,xCO)
+_(o8M,oBO)
+var oDO=_n('view')
+var fEO=_oz(z,33,e,s,gg)
+_(oDO,fEO)
+_(o8M,oDO)
+var cFO=_n('view')
+var hGO=_oz(z,34,e,s,gg)
+_(cFO,hGO)
+_(o8M,cFO)
+var oHO=_n('view')
+var cIO=_oz(z,35,e,s,gg)
+_(oHO,cIO)
+_(o8M,oHO)
+var oJO=_n('view')
+var lKO=_oz(z,36,e,s,gg)
+_(oJO,lKO)
+_(o8M,oJO)
+var aLO=_n('view')
+_rz(z,aLO,'class',37,e,s,gg)
+var tMO=_oz(z,38,e,s,gg)
+_(aLO,tMO)
+_(o8M,aLO)
+var eNO=_n('view')
+_rz(z,eNO,'class',39,e,s,gg)
+var bOO=_oz(z,40,e,s,gg)
+_(eNO,bOO)
+_(o8M,eNO)
+var oPO=_n('view')
+_rz(z,oPO,'class',41,e,s,gg)
+var xQO=_oz(z,42,e,s,gg)
+_(oPO,xQO)
+_(o8M,oPO)
+var oRO=_n('view')
+var fSO=_oz(z,43,e,s,gg)
+_(oRO,fSO)
+_(o8M,oRO)
+var cTO=_n('view')
+_rz(z,cTO,'class',44,e,s,gg)
+var hUO=_oz(z,45,e,s,gg)
+_(cTO,hUO)
+_(o8M,cTO)
+var oVO=_n('view')
+_rz(z,oVO,'class',46,e,s,gg)
+var cWO=_oz(z,47,e,s,gg)
+_(oVO,cWO)
+_(o8M,oVO)
+var oXO=_n('view')
+_rz(z,oXO,'class',48,e,s,gg)
+var lYO=_oz(z,49,e,s,gg)
+_(oXO,lYO)
+_(o8M,oXO)
+var aZO=_n('view')
+_rz(z,aZO,'class',50,e,s,gg)
+var t1O=_oz(z,51,e,s,gg)
+_(aZO,t1O)
+_(o8M,aZO)
+_(x7M,o8M)
+_(r,x7M)
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+outerGlobal.__wxml_comp_version__=0.02
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx_XC_14";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+if(typeof(outerGlobal.__webview_engine_version__)!='undefined'&&outerGlobal.__webview_engine_version__+1e-6>=0.02+1e-6&&outerGlobal.__mergeData__)
+{
+env=outerGlobal.__mergeData__(env,dd);
+}
+try{
+main(env,{},root,global);
+_tsd(root)
+if(typeof(outerGlobal.__webview_engine_version__)=='undefined'|| outerGlobal.__webview_engine_version__+1e-6<0.01+1e-6){return _ev(root);}
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx_XC_14();	if (__vd_version_info__.delayedGwx) __wxAppCode__['mp_ecard_sdk/protocol/eid/index.wxml'] = [$gwx_XC_14, './mp_ecard_sdk/protocol/eid/index.wxml'];else __wxAppCode__['mp_ecard_sdk/protocol/eid/index.wxml'] = $gwx_XC_14( './mp_ecard_sdk/protocol/eid/index.wxml' );
+	
+var noCss=typeof __vd_version_info__!=='undefined'&&__vd_version_info__.noCss===true;if(!noCss){__wxAppCode__['mp_ecard_sdk/protocol/eid/index.wxss'] = setCssToHead([".",[1],"protocol{position:relative}\n.",[1],"protocol .",[1],"main{background:#f8f9fa;color:#3c3c3c;font-size:",[0,24],";padding:",[0,40]," ",[0,40]," ",[0,140],"}\n.",[1],"protocol .",[1],"main wx-view{margin:",[0,20]," 0}\n.",[1],"protocol .",[1],"main .",[1],"h1{font-size:",[0,36],";font-weight:700;line-height:2;margin:0 0 ",[0,20],";text-align:center}\n.",[1],"protocol .",[1],"main .",[1],"p{margin:",[0,4]," 0;text-indent:2em}\n.",[1],"protocol .",[1],"main .",[1],"strong{font-weight:700}\n.",[1],"protocol .",[1],"main .",[1],"dl{margin-top:",[0,40],"}\n.",[1],"protocol .",[1],"main .",[1],"dt{margin-bottom:",[0,20],"}\n.",[1],"protocol .",[1],"main .",[1],"h2{font-size:",[0,28],";font-weight:700}\n.",[1],"protocol .",[1],"main .",[1],"dd{margin-bottom:",[0,20],"}\n.",[1],"protocol .",[1],"main .",[1],"dd wx-view{padding-left:2em}\n.",[1],"protocol .",[1],"pop-btn-line{background:#f8f9fa;bottom:0;box-sizing:border-box;left:0;padding:",[0,30],";position:fixed;width:100%}\n.",[1],"protocol .",[1],"pop-btn{background:transparent;background-color:#2787f3;border:none;border-radius:",[0,6],";color:#00a5e0;color:#fff;display:block;font-size:",[0,34],";height:",[0,90],";line-height:",[0,90],";min-width:5.6rem;outline:none;text-align:center}\n",],"Some selectors are not allowed in component wxss, including tag name selectors, ID selectors, and attribute selectors.(./mp_ecard_sdk/protocol/eid/index.wxss:1:536)",{path:"./mp_ecard_sdk/protocol/eid/index.wxss"});
+}

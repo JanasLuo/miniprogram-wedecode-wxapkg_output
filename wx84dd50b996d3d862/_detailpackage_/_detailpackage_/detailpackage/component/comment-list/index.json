@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"comment-item":"./comment-item/index","comment-list-sub-pop":"../comment-list-sub-pop/index","list-loading":"/component/common/list-loading/index","list-nodata":"/component/common/list-nodata/index","comment-input-box":"/detailpackage/component/comment-input-box/index"}}

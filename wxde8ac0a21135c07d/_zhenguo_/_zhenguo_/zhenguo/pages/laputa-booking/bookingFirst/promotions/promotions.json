@@ -1,0 +1,1 @@
+{"navigationBarTitleText":"优惠","usingComponents":{"loader":"/zhenguo/components/loader/loader","coupon":"../components/coupon/item","savemoney":"../components/savemoney/index","phx-dialog":"/zhenguo/components/phx-dialog/phx-dialog","dialog-content":"/zhenguo/components/phx-dialog/dialog-content"},"component":true}

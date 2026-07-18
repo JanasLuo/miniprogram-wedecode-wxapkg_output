@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"van-button":"../../../../@vant/weapp/dist/button/index","van-icon":"/packages/async-main/@vant/weapp/dist/icon/index","order-item":"./order-item/index","welike-entry":"../../../../components/welike-entry/index","van-popup":"/@vant/weapp/dist/popup/index","_":"../../../../../../components/_/index"},"componentPlaceholder":{"van-icon":"_"}}

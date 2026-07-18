@@ -1,0 +1,3 @@
+__wxCodeSpace__.batchAddCompiledTemplate(function(G,R,D,Q,gdc,X,Y,Z,RG={}){var P=RG.P||function(a){return typeof a==='function'?a:()=>{}};return {'gnc/comp':(()=>{var H={};var S;var I=(P)=>{if(!S)S=Object.assign({},(G["gnc/base~submitorder~slidesubmitorder"]||{})._,H);return S[P]};H[""]=(R,C,D,U)=>{var L=R.c,M=R.m,O=R.r,A={},K=U===true,b,c=(C,T,E,B,F,S,J)=>{var $A=I(b);if(b&&$A)$A(R,C,{i:D.i,l:D.l},K||(U?{i:U.i,l:U.l}:undefined)).C(C,T,E,B,F,S,J)},a=(C,T,E,B,F,S,J)=>{b="tmpl_0_container";B(b,c)};;return {C:a,B:A}};return Object.assign(function(R){return H[R]},{_:H})})(),}});
+var noCss=typeof __vd_version_info__!=='undefined'&&__vd_version_info__.noCss===true;if(!noCss){__wxAppCode__['gnc/comp.wxss'] = setCssToHead([],undefined,{path:"./gnc/comp.wxss"});
+}

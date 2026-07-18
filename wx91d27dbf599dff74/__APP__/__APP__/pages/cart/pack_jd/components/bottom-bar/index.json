@@ -1,0 +1,1 @@
+{"component":true,"styleIsolation":"apply-shared","usingComponents":{"send-coupon":"plugin://sendCoupon/send-coupon"},"componentPlaceholder":{"send-coupon":"view"},"__warning__":"invalid page.json [\"styleIsolation\"]、page.json [\"componentPlaceholder\"]"}

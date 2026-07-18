@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"styled-text":"../component-styled-text/styled-text","component-img":"../../../index/components/component-img/index","hotel":"../component-sug-hotel/hotel","train":"../component-sug-train/train","plan":"../component-sug-plan/plan","bus":"../component-sug-bus/bus"}}

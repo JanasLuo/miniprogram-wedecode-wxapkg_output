@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"custom-modal":"../../../../components/customModal/customModal","dialog-return-battery":"../../../../components/orderDetail/dialogReturnBattery","authorization-modal":"../../../../components/customModal/authorizationModal","order-detail-fun-btn":"./detailFunBtn"}}

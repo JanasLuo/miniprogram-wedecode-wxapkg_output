@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"sku-price":"./SkuPrice/index","sku-coupon":"./SkuCoupon/index","sku-title":"./SkuTitle/index","combo-module":"./ComboModule/index"},"renderer":"skyline"}

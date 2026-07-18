@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"popup":"../../components/popup/popup","mp-loading":"../../components/loading/loading","authPopup":"../../components/authPopup/index","painter":"../../components/painter/painter","safeAreaView":"../../components/safeAreaView/index","mpImg":"../../components/mpImg/index","images-preview":"./imagesPreview/index"}}

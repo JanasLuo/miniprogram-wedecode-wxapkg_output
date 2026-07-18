@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"a":"/@y-open/vt/dist/icon/index","b":"/packages/async-tee/@y-open/vt/dist/tag/index","c":"/packages/async-tee/@y-open/vt/dist/toast/index","d":"../../../@y/wsc-tee-trade-common/components/Stepper","e":"./Price","f":"./SaleCountDown","g":"./ComboDetail","_":"../../../../../components/_/index"},"componentPlaceholder":{"b":"_","c":"_"}}

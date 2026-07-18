@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"Layer":"../../../npm/@wmfe/phf-mini/release/native/Layer/index","singlePic-popup":"./components/singlePic-popup/index","qr-popup":"./components/qr-popup/index","general-popup":"./components/general-popup/index"}}

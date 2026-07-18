@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"navigationBar":"/components/navigationBar/index","userAppraise":"/components/userAppraise/userAppraise","appraiseContent":"/components/appraiseContent/appraiseContent","hotelRaply":"/components/hotelRaply/hotelRaply","van-dialog":"/vant-weapp/dist/dialog/index"}}

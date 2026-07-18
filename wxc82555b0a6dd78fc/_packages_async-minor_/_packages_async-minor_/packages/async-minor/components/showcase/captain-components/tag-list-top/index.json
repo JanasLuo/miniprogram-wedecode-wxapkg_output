@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"a":"/packages/async-main/vant-weapp/dist/tab/index","b":"/packages/async-main/vant-weapp/dist/tabs/index","_":"../../../../../../components/_/index"},"componentGenerics":{"tag-item-tab":{"default":"./components/list/index"}},"componentPlaceholder":{"a":"_","b":"_"}}

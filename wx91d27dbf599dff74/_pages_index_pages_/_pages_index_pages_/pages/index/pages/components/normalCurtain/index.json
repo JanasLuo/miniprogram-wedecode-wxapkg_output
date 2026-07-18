@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"modal-feedback":"/pages/common-components/modalFeedBack/index","modal-box":"/pages/common-components/modal/index"},"componentPlaceholder":{"modal-feedback":"view","modal-box":"view"},"__warning__":"invalid page.json [\"componentPlaceholder\"]"}

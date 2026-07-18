@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"my-logistics":"../../sub_components/my-logistics/index","common-model":"../../sub_components/common-model/index"},"componentPlaceholder":{"my-logistics":"view","common-model":"view"},"__warning__":"invalid page.json [\"componentPlaceholder\"]"}

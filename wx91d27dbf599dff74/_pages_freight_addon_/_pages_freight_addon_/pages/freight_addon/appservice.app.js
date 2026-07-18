@@ -1,0 +1,49 @@
+/*v0.5vv_20211229_syb_scopedata*/global.__wcc_version__='v0.5vv_20211229_syb_scopedata';global.__wcc_version_info__={"customComponents":true,"fixZeroRpx":true,"propValueDeepCopy":false};
+var $gwxc
+var $gaic={}
+$gwx45=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+if (typeof $gwx === 'function') $gwx('init', global);
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx45 || [];
+__WXML_GLOBAL__.ops_set.$gwx45=z;
+__WXML_GLOBAL__.ops_init.$gwx45=true;
+var nv_require=function(){var nnm={"p_./pages/freight_addon/tools.wxs":np_0,};var nom={};return function(n){if(n[0]==='p'&&n[1]==='_'&&f_[n.slice(2)])return f_[n.slice(2)];return function(){if(!nnm[n]) return undefined;try{if(!nom[n])nom[n]=nnm[n]();return nom[n];}catch(e){e.message=e.message.replace(/nv_/g,'');var tmp = e.stack.substring(0,e.stack.lastIndexOf(n));e.stack = tmp.substring(0,tmp.lastIndexOf('\n'));e.stack = e.stack.replace(/\snv_/g,' ');e.stack = $gstack(e.stack);e.stack += '\n    at ' + n.substring(2);console.error(e);}
+}}}()
+f_['./pages/freight_addon/index.wxml']={};
+f_['./pages/freight_addon/index.wxml']['tools'] =f_['./pages/freight_addon/tools.wxs'] || nv_require("p_./pages/freight_addon/tools.wxs");
+f_['./pages/freight_addon/index.wxml']['tools']();
+
+f_['./pages/freight_addon/tools.wxs'] = nv_require("p_./pages/freight_addon/tools.wxs");
+function np_0(){var nv_module={nv_exports:{}};function nv_getFreightDesc(nv_category,nv_freight){var nv_key = nv_category == 0 ? 'nofresh':'fresh';var nv_freightObj = nv_freight[((nt_0=(nv_key),null==nt_0?undefined:'number'=== typeof nt_0?nt_0:"nv_"+nt_0))];if (nv_freightObj){if (nv_freightObj.nv_overweight)return('已超重，需支付续重运费'); else if (nv_freightObj.nv_amount <= 0)return('已免运费'); else if (nv_freightObj.nv_amount > 0)return('差' + nv_freightObj.nv_amount + '元，免运费');};return('')};function nv_formatNumber(nv_val,nv_len){nv_len = nv_len || 2;var nv_value = +nv_val;var nv_num = nv_value.nv_toFixed(nv_len);if (nv_num == 0){nv_num = nv_value.nv_toPrecision(1)};return(nv_num)};nv_module.nv_exports = ({nv_getFreightDesc:nv_getFreightDesc,nv_formatNumber:nv_formatNumber,});return nv_module.nv_exports;}
+
+var x=[];if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx45";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||true)$gwx45();;__wxRoute = undefined;__wxRouteBegin = undefined;__wxAppCurrentFile__=undefined;define("pages/freight_addon/api.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";function e(e){if(e&&e.__esModule)return e;var r={};if(null!=e)for(var t in e)Object.prototype.hasOwnProperty.call(e,t)&&(r[t]=e[t]);return r.default=e,r}function r(){return!1}function t(){var e=c.getUserAddressID();return(e=3===e.split(/_/).length?e+"_0":e).replace(/_/g,"-")}function n(){return m.getPPMS(28282).then(function(e){var r=null;return r=i(e,"couDanPlusBanner"),Promise.resolve(r)}).catch(function(e){return Promise.resolve(null)})}function o(e){if(e){var r=new Date(e.begintime).getTime(),t=new Date(e.endtime).getTime(),n=Date.now();return n>=r&&n<=t&&"1"===e.lockvalue}}function i(e,r){var t=u(e,r);if(o(t))return t}function u(e,r){return Array.isArray(e)&&e.filter(function(e){return e.lockname===r})[0]}function a(){var e={bizId:x,opId:S.PLUS_STATUS_INFO,errOpId:S.PLUS_STATUS_INFO,reportHook:function(e){return e?{code:e.retcode,message:e.msg}:{code:-1}}},r={type:3,scene:"weixin",t:Math.round(2147483647*Math.random())};return s.request.get({url:"https://wq.jd.com/vipplus/GetPlusVerifyStatusInfo",data:r,ump:e}).then(function(e){var r=e.body;return 0==r.retcode&&r.data?Promise.resolve(r.data):Promise.resolve(null)},function(e){return Promise.reject(e)})}Object.defineProperty(exports,"__esModule",{value:!0}),exports.addCart=exports.getRecProps=exports.getQueryParams=exports.getPlusBannerConfig=exports.queryPlusStatus=exports.getPlusBannerFromPPMS=exports.getRule=exports.CATEGORY=exports.createNavsPrice=void 0;var s=require("../cart/pack_jd/common/grayscale/request"),c=e(require("../../common/user_info")),m=e(require("../../common/biz")),l=require("../../common/fe_report/usability.js"),f=require("@base/function"),d=require("@base/object"),p=require("./ptag-constants.js"),g=[{title:"10元以下",min:0,max:10},{title:"10-20元",min:10,max:20},{title:"20-30元",min:20,max:30},{title:"30-40元",min:30,max:40},{title:"40-50元",min:40,max:50},{title:"50-100元",min:50,max:100},{title:"100元以上",min:100,max:499}],_={ALL:0,FRESH:1,NON_FRESH:2},P={DEFAULT:0,D_BUSER:1,T_BUSER:10,T_ING:11,T_READY:12,T_DEADLINE:13,S_BUSER:100,S_ING:101,S_READY:102,S_DEADLINE:103,Z_BUSER:200,Z_ING:201,Z_DEADLINE:203},x=616,S={REC_INFO:22,PLUS_STATUS_INFO:23,SUCCESS:0,FAIL:1};exports.createNavsPrice=function(e){return g.map(function(r){return r.selected=r.min<=+e&&+e<r.max,r})},exports.CATEGORY=_,exports.getRule=function(e,r){var t=r.total,n=r.weight,o=e.filter(function(e){return+n<=+e.fWeight});return o.find(function(e){return+t>=+e.rangeSt&&+t<=+e.rangeEd})||o[0]||e[0]},exports.getPlusBannerFromPPMS=n,exports.queryPlusStatus=a,exports.getPlusBannerConfig=function(){return new Promise(function(e,r){a().then(function(t){if(t&&t.mapingstatus){var o=t.mapingstatus,i=P.S_READY==o;P.S_ING==o||P.S_DEADLINE==o||P.Z_DEADLINE==o||i?n().then(function(r){e(r?{url:r.text||"",imgUrl:i?r.ext1:r.ext2,show:!0,showTry:i}:null)},function(e){return r(e)}):e(null)}else e(null)},function(e){return r(e)})})},exports.getQueryParams=function(e){var r=e.skus,t=void 0===r?"":r,n=e.max,o=void 0===n?0:n,i=e.min,u=void 0===i?0:i,a=e.price,s=void 0===a?0:a,m=e.weight,l=void 0===m?0:m,f=e.category,d=void 0===f?0:f,p={sku:t,max:o+"",min:u+"",area:c.getAddress().areaId.replace(/_/g,","),wt:l+"",fr:d+""},_=g.find(function(e){return e.min<=+s&&+s<e.max});return 0==o&&0==u&&_&&Object.assign(p,{max:_.max+"",min:_.min+""}),p},exports.getRecProps=function(e){var t=e.queryParams,n=e.success,o=e.fail;return{appType:r()?"jd-pingou":"jd-mall",recId:10259,reload:!0,layout:"custom",bottom:{type:"custom"},pageSize:50,maxPage:1,queryParams:t,onLoadSuccess:function(e){if((0,l.umpBiz)({bizid:x,operation:S.REC_INFO,result:"0"}),(0,f.isFunction)(n)){var r=void 0;e&&e.response?r={data:(0,d.gets)(e,"response.data.feeds.content",null),impr:(0,d.gets)(e,"response.data.feeds.impr","")}:e&&e.data&&(r=e),n(r)}},onLoadFail:function(){(0,l.umpBiz)({bizid:x,operation:S.REC_INFO,result:"-1",message:"params:"+encodeURIComponent(JSON.stringify(t))}),(0,f.isFunction)(o)&&o()}}},exports.addCart=function(e,r){return s.request.get({url:"https://wq.jd.com/deal/mshopcart/addCmdy",data:{templete:1,commlist:[e,"",1,e,"1,0,0"].join(","),type:0,locationid:t(),reg:1,scene:0,referer:p.FREIGHT_OPTIONS.FREIGHT_REFERER}}).then(function(e){var t=e.body;if(0==t.errId){var n=(0,d.gets)(t,"cart.freightconfig",[]).find(function(e){return e&&e.sequence==r&&e.basefreightconfig});return Promise.resolve(n?n.basefreightconfig:null)}return Promise.reject(new Error(t.errMsg))}).catch(function(e){return Promise.reject(new Error("加入购物车失败，请稍后再试"))})};
+},{isPage:false,isComponent:false,currentFile:'pages/freight_addon/api.js'});;__wxRoute = undefined;__wxRouteBegin = undefined;__wxAppCurrentFile__=undefined;define("pages/freight_addon/ptag-constants.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0});exports.CART_FREIGHT_ADDON_ADD2CART_CLK="7014.18.55",exports.PLUS_TRY_BANNER="7014.10.32",exports.PLUS_TRY_BANNER_TAP="7014.10.33",exports.PLUS_OPEN_BANNER="7014.10.34",exports.PLUS_OPEN_BANNER_TAP="7014.10.35",exports.FREIGHT_OPTIONS={FREIGHT_REFERER:"",get _FREIGHT_REFERER(){return this.FREIGHT_REFERER},set _FREIGHT_REFERER(_){this.FREIGHT_REFERER=_}};exports.PAGE_ID="W_jdgwxcx_cart_freight_free_goodsdetail1",exports.ADD_EVENT="W_jdgwxcx_cart_freight_free_goodsdetail_add";
+},{isPage:false,isComponent:false,currentFile:'pages/freight_addon/ptag-constants.js'});

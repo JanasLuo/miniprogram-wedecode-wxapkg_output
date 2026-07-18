@@ -1,0 +1,64 @@
+$gwx67_XC_113=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx67_XC_113 || [];
+function gz$gwx67_XC_113_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx67_XC_113_1)return __WXML_GLOBAL__.ops_cached.$gwx67_XC_113_1
+__WXML_GLOBAL__.ops_cached.$gwx67_XC_113_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([3,'page-container page-container-abs page-container-tab'])
+Z([3,'page-root'])
+Z([3,'afterExchange'])
+Z([3,'onClickCoupon'])
+Z([3,'onClickTab'])
+Z([3,'onScrollBottom'])
+Z([[7],[3,'exchangeData']])
+Z([[7],[3,'goodInfo']])
+Z([3,'businessCoupon'])
+Z([[7],[3,'poiInfo']])
+})(__WXML_GLOBAL__.ops_cached.$gwx67_XC_113_1);return __WXML_GLOBAL__.ops_cached.$gwx67_XC_113_1
+}
+__WXML_GLOBAL__.ops_set.$gwx67_XC_113=z;
+__WXML_GLOBAL__.ops_init.$gwx67_XC_113=true;
+var x=['./waimai-mt-sub-2/sub_inner_pages/my-poi-coupons/my-poi-coupons.wxml','../../pages/base.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx67_XC_113_1()
+var oT5B=_mz(z,'view',['class',0,'id',1],[],e,s,gg)
+var xU5B=e_[x[0]].j
+_ic(x[1],e_,x[0],e,s,oT5B,gg);
+var oV5B=_mz(z,'business-coupon',['bind:afterExchange',2,'bind:clickCoupon',1,'bind:clickTab',2,'bind:scrollBottom',3,'exchangeData',4,'goodInfo',5,'id',6,'poiInfo',7],[],e,s,gg)
+_(oT5B,oV5B)
+xU5B.pop()
+_(r,oT5B)
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx67_XC_113";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx67_XC_113();	if (__vd_version_info__.delayedGwx) __wxAppCode__['waimai-mt-sub-2/sub_inner_pages/my-poi-coupons/my-poi-coupons.wxml'] = [$gwx67_XC_113, './waimai-mt-sub-2/sub_inner_pages/my-poi-coupons/my-poi-coupons.wxml'];else __wxAppCode__['waimai-mt-sub-2/sub_inner_pages/my-poi-coupons/my-poi-coupons.wxml'] = $gwx67_XC_113( './waimai-mt-sub-2/sub_inner_pages/my-poi-coupons/my-poi-coupons.wxml' );
+	;__wxRoute = "waimai-mt-sub-2/sub_inner_pages/my-poi-coupons/my-poi-coupons";__wxRouteBegin = true;__wxAppCurrentFile__="waimai-mt-sub-2/sub_inner_pages/my-poi-coupons/my-poi-coupons.js";define("waimai-mt-sub-2/sub_inner_pages/my-poi-coupons/my-poi-coupons.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";var e=require("../../../waimai-mt/mt-app-adaptor.js"),t=e.wx,o=e.getApp,i=require("../../../waimai-mt/npm/babel/runtime7_2_0/helpers/interopRequireDefault.js"),a=i(require("../../../waimai-mt/npm/babel/runtime7_2_0/regenerator/index.js")),n=i(require("../../../waimai-mt/npm/babel/runtime7_2_0/helpers/extends.js")),s=require("../../../waimai-mt/npm/wmfe/mp-perf1_0_7-beta_1/index.js"),r=require("../../../waimai-mt/components/business-coupon/coupon-type.js"),u=require("../../../waimai-mt/api/index.js"),c=i(require("../../../waimai-mt/utils/shangou-navigate-switch.js")),p=(require("../../../npm/@wmfe/wxapp-component-abtest/src/components/abtest/index.js").abtest,require("../../../waimai-mt/npm/promise-polyfill6_0_2/promise.js"),require("../../../waimai-mt/pages/base.js")),d=require("../../../waimai-mt/utils/split-float.js"),_=require("../../../waimai-mt/api/index.js"),l=_.getPoiCouponsList,h=_.getBusCouponNum,f=_.getGoodsCoupons,m=require("./coupon-status.js").COUPON_STATUS,g=require("../../../waimai-mt/utils/format-time.js"),b=(o().__isMtGroup__,{poiInfo:{more:!0,page:0,couponList:[]},goodInfo:{more:!0,page:0,couponList:[]},exchangeData:{show:!1,title:"选择兑换的满减券",goodsViewId:"",exchangeTip:"配送范围内，可选择一下等额满减券兑换",distanceTip:"注：配送范围以外，还有40家商家可使用该商品券",exchangeList:[]}}),v=p({pageName:"my-poi-coupons",data:JSON.parse(JSON.stringify(b)),activeTab:r.COUPON_TYPE_GOOD,hasInit:!1,getReportData:function(){return{cid:"c_pyctaqtz"}},onClickTab:function(e){var t=e.detail;if(this.activeTab=t,this.error({}),t===r.COUPON_TYPE_GOOD){this.lxGoodsCouponTabClick();var o=this.data.goodInfo,i=o.couponList,a=o.more;0===i.length&&a&&this.load()}else if(t===r.COUPON_TYPE_POI){this.lxPoiCouponTabClick();var n=this.data.poiInfo,s=n.couponList,u=n.more;0===s.length&&u&&this.load(),this.lxPoiCouponTabClick()}},lxPoiCouponView:function(e,t){this.lxMge.view({val_bid:"b_efk5v3la",poi_id:t||e})},lxPoiCouponClick:function(e,t){this.lxMge.click({val_bid:"b_zdn9ud2x",poi_id:t||e})},lxPoiCouponTabClick:function(){this.lxMge.click({val_bid:"b_rad52a4d"})},lxGoodsCouponTabClick:function(){this.lxMge.click({val_bid:"b_9jpjk8he"})},getH5Host:function(){var e=o().store.getState().dev.env;return"qa"===e?"https://i.waimai.test.sankuai.com":"st"===e?"https://i.waimai.st.meituan.com":"https://i.waimai.meituan.com"},handleExpiredCouponsNew:function(){var e=this.getH5Host()+"/shooter/coupon/h5/invalid-coupon?wxapp_force_loc=1&wxapp_force_login=1&used_pay_scene=1";return t.navigateTo({url:"/pages/web-view/web-view?isHideShareMenu=1&type=DIRECT&webviewUrl="+encodeURIComponent(e)})},load:function(){var e,t,o,i,s,u,c,p,d,_,l,f,g,b,v,x;return a.default.async((function(w){for(;;)switch(w.prev=w.next){case 0:if(e=this.activeTab,t=e===r.COUPON_TYPE_POI?"poiInfo":"goodInfo",(o=e===r.COUPON_TYPE_POI?this.data.poiInfo:this.data.goodInfo).more){w.next=5;break}return w.abrupt("return");case 5:if(this.error({}),this.loading(!0),i=this.loadBusCoupon(e,o,{status:m.CAN_USE,page_index:o.page,page_size:20}),this.hasInit){w.next=27;break}return this.hasInit=!0,w.prev=10,w.next=13,a.default.awrap(h());case 13:s=w.sent,u=s.poi_coupon_count,c=void 0===u?0:u,p=s.goods_coupon_count,d=void 0===p?0:p,this.setData({poiInfo:(0,n.default)({},this.data.poiInfo,{count:c}),goodInfo:(0,n.default)({},this.data.goodInfo,{count:d})}),e===r.COUPON_TYPE_POI?o.count=c:o.count=d,w.next=27;break;case 22:w.prev=22,w.t0=w.catch(10),w.t0.code,_=w.t0.message,this.toast({message:_});case 27:return w.next=29,a.default.awrap(i);case 29:l=w.sent,f=l.more,g=l.couponList,b=l.useTips,l.error||(x=o.couponList.concat(g),this.setData(((v={})[t]=this.createCouponInfo(o,f,x,b),v))),this.loading(!1);case 36:case"end":return w.stop()}}),null,this,[[10,22]])},loadBusCoupon:function(e,t,i){var n,s,u,c,p,_,h,m,b,v,x,w,O,C,T,P,k,y=this;return a.default.async((function(I){for(;;)switch(I.prev=I.next){case 0:if(I.prev=0,e!==r.COUPON_TYPE_POI){I.next=12;break}return I.next=4,a.default.awrap(l(i));case 4:for(p=I.sent,n=p.has_more,s=p.poi_coupon_info_list,u=p.use_tip,c=p.use_tip_link,_=s.length-1;_>-1;--_)(h=s[_]).deadline=g(h.deadline,"yyyy.MM.dd"),this.lxPoiCouponView(h.poi_id,h.poi_id_str),m=h.amount,b=d(m),h.amount=b[0],h.tail=b[1];I.next=21;break;case 12:if(e!==r.COUPON_TYPE_GOOD){I.next=21;break}return I.next=15,a.default.awrap(f(i));case 15:v=I.sent,n=v.has_more,s=v.goods_coupon_info_list,u=v.use_tip,c=v.use_tip_link,s=s||[];case 21:return I.abrupt("return",{useTips:{text:u,url:c},more:!0===n||1===n,couponList:s});case 24:return I.prev=24,I.t0=I.catch(0),x=I.t0.code,w=I.t0.message,O=I.t0.type,C=I.t0.stack,"",T=x?"requestError"===O?"N10":"B1048":"F1049",0===t.couponList.length?(P="no-coupon"!==x?"重新加载":"",k="no-coupon"!==x?"啊哦，网络悄悄跑到外星球去了~":w,this.error({img:"no-coupon",message:k,textOK:P,ok:function(){y.load()},errorCode:o().errorCode.getCode({code:T}),stack:C})):this.toast({message:w,errorCode:o().errorCode.getCode({code:T}),stack:C}),I.abrupt("return",{error:x||!0});case 34:case"end":return I.stop()}}),null,this,[[0,24]])},createCouponInfo:function(e,t,o,i){return Object.assign(e,{page:e.page+1,more:t,useTips:i,couponList:o})},onLoad:function(e){e&&e.tab&&(this.activeTab=e.tab===r.COUPON_TYPE_POI?r.COUPON_TYPE_POI:r.COUPON_TYPE_GOOD),this.selectComponent("#businessCoupon").switchTab(this.activeTab),this.load()},onReady:function(){},onScrollBottom:function(){this.data.loading.show||this.load()},onClickCoupon:function(e){var o,i,n,s,u,p,d,_,l,h,f;return a.default.async((function(a){for(;;)switch(a.prev=a.next){case 0:if(o=e.detail,i=o.item,(n=o.couponType)!==r.COUPON_TYPE_POI){a.next=8;break}s=i.scheme,u=i.biz_type,p=i.poi_id,d=i.poi_id_str,this.lxPoiCouponClick(p,d),_=(0,c.default)({query:{poi_id:p,poi_id_str:d,cat_id:0},url:s,biz_type:u}),t.navigateTo({url:_}),a.next=28;break;case 8:if(n!==r.COUPON_TYPE_GOOD){a.next=28;break}if(i.valid){a.next=11;break}return a.abrupt("return",!1);case 11:try{f=JSON.parse(i.extend_info),l=f.isWmSmCoupon,h=f.useCouponDirectLink}catch(e){}if(2!==i.biz_type){a.next=27;break}if(!l){a.next=18;break}this.newGoUse(i),a.next=25;break;case 18:if(!h){a.next=23;break}return this.navToYYGood(i),a.abrupt("return",!1);case 23:return this.navToShangouGood(i),a.abrupt("return",!1);case 25:a.next=28;break;case 27:l?this.newGoUse(i):this.oldGoUse(i);case 28:return a.abrupt("return",!1);case 29:case"end":return a.stop()}}),null,this)},newGoUse:function(e){var o,i,n,s,r,c,p,d;return a.default.async((function(_){for(;;)switch(_.prev=_.next){case 0:return _.prev=0,o=e.goods_coupon_view_id,i=e.sale_poi_coupon_jumper,n=e.outer_code,s=(i||{}).outcode,r=void 0===s?"":s,c=(n||r).split("_")[1]||"",_.next=7,a.default.awrap((0,u.newUseGoodCoupon)({order_view_id:c,general_sign:!1,goods_coupon_view_id:o,scene_code:1}));case 7:p=_.sent,d=p?p.url:"",t.navigateTo({url:d}),_.next=15;break;case 12:_.prev=12,_.t0=_.catch(0),this.toast({message:_.t0&&_.t0.msg||"网络错误"});case 15:case"end":return _.stop()}}),null,this,[[0,12]])},oldGoUse:function(e){var o,i,n,s,r,c,p,d,_,l;return a.default.async((function(h){for(;;)switch(h.prev=h.next){case 0:return h.next=2,a.default.awrap((0,u.useGoodCoupon)({goods_coupon_view_id:e.goods_coupon_view_id}));case 2:o=h.sent,i=o.search_key_word,n=o.poi_id,s=o.poi_id_str,r=o.spu_id,c=o.poi_coupon_info_list,p=o.use_channel,d=o.exchange_tip,_=o.distance_tip,l=o.tip_title,h.t0=p,h.next=0===h.t0?15:1===h.t0?17:2===h.t0?19:3===h.t0?21:23;break;case 15:return this.alert({title:l,message:_}),h.abrupt("return",!1);case 17:return t.navigateTo({url:"/packages/restaurant/restaurant/restaurant?poi_id="+(n||"")+"&poi_id_str="+(s||"")+"&spu_id="+r}),h.abrupt("return",!0);case 19:return t.navigateTo({url:"/packages/index/search/search?keyword="+i+"&auto_search=true"}),h.abrupt("return",!0);case 21:return c&&this.setData({exchangeData:{title:l,show:!0,exchangeTip:d,distanceTip:_,exchangeList:c,goodsViewId:e.goods_coupon_view_id}}),h.abrupt("return",!1);case 23:return h.abrupt("return",!1);case 24:case"end":return h.stop()}}),null,this)},navToShangouGood:function(e){var o="/sub_shangou/sg/sub-inner/select-apply-pois/select-apply-pois?activityId="+e.activity_id+"&isMultiple=false";t.navigateTo({url:o})},navToYYGood:function(e){var o=e.scheme;t.navigateTo({url:o})},afterExchange:function(e){var t=e.detail,o=t.message;t.success?(this.toast({message:"兑换成功"}),this.hasInit=!1,this.activeTab=r.COUPON_TYPE_GOOD,this.selectComponent("#businessCoupon").switchTab(r.COUPON_TYPE_GOOD),this.setData((0,n.default)({},JSON.parse(JSON.stringify(b)))),this.load()):this.toast({message:o})}});(0,s.page)(v);
+},{isPage:true,isComponent:true,currentFile:'waimai-mt-sub-2/sub_inner_pages/my-poi-coupons/my-poi-coupons.js'});require("waimai-mt-sub-2/sub_inner_pages/my-poi-coupons/my-poi-coupons.js");

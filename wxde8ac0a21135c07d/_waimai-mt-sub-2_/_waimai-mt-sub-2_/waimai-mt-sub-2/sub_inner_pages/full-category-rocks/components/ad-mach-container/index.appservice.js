@@ -1,0 +1,65 @@
+$gwx67_XC_96=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx67_XC_96 || [];
+function gz$gwx67_XC_96_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx67_XC_96_1)return __WXML_GLOBAL__.ops_cached.$gwx67_XC_96_1
+__WXML_GLOBAL__.ops_cached.$gwx67_XC_96_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([[2,'&&'],[[2,'!'],[[2,'!'],[[7],[3,'templateId']]]],[[2,'!'],[[7],[3,'hideTemplate']]]])
+Z([3,'dynamicTagsRenderEvent'])
+Z([3,'handleModuleError'])
+Z([3,'waimaiadwx'])
+Z([[7],[3,'contextId']])
+Z([[7],[3,'customEnvs']])
+Z([[12],[[6],[[7],[3,'utils']],[3,'format']],[[5],[[2,'||'],[[7],[3,'data']],[[7],[3,'templateData']]]]])
+Z([[7],[3,'debug']])
+Z([[7],[3,'moduleId']])
+Z([[7],[3,'templateId']])
+})(__WXML_GLOBAL__.ops_cached.$gwx67_XC_96_1);return __WXML_GLOBAL__.ops_cached.$gwx67_XC_96_1
+}
+__WXML_GLOBAL__.ops_set.$gwx67_XC_96=z;
+__WXML_GLOBAL__.ops_init.$gwx67_XC_96=true;
+var x=['./waimai-mt-sub-2/sub_inner_pages/full-category-rocks/components/ad-mach-container/index.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx67_XC_96_1()
+var c4RB=_v()
+_(r,c4RB)
+if(_oz(z,0,e,s,gg)){c4RB.wxVkey=1
+var h5RB=_mz(z,'common-container',['bind:dynamicTagsRenderEvent',1,'bind:moduleError',1,'biz',2,'contextId',3,'customEnvs',4,'data',5,'debug',6,'moduleId',7,'templateId',8],[],e,s,gg)
+_(c4RB,h5RB)
+}
+c4RB.wxXCkey=1
+c4RB.wxXCkey=3
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx67_XC_96";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx67_XC_96();	if (__vd_version_info__.delayedGwx) __wxAppCode__['waimai-mt-sub-2/sub_inner_pages/full-category-rocks/components/ad-mach-container/index.wxml'] = [$gwx67_XC_96, './waimai-mt-sub-2/sub_inner_pages/full-category-rocks/components/ad-mach-container/index.wxml'];else __wxAppCode__['waimai-mt-sub-2/sub_inner_pages/full-category-rocks/components/ad-mach-container/index.wxml'] = $gwx67_XC_96( './waimai-mt-sub-2/sub_inner_pages/full-category-rocks/components/ad-mach-container/index.wxml' );
+	;__wxRoute = "waimai-mt-sub-2/sub_inner_pages/full-category-rocks/components/ad-mach-container/index";__wxRouteBegin = true;__wxAppCurrentFile__="waimai-mt-sub-2/sub_inner_pages/full-category-rocks/components/ad-mach-container/index.js";define("waimai-mt-sub-2/sub_inner_pages/full-category-rocks/components/ad-mach-container/index.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";require("../../../../../@babel/runtime/helpers/Objectentries");var e=require("../../../../../waimai-mt/mt-app-adaptor.js"),t=e.Component,a=e.wx,r=e.getApp,n=require("../../../../../waimai-mt/npm/babel/runtime7_2_0/helpers/interopRequireDefault.js"),i=n(require("../../../../../waimai-mt/npm/babel/runtime7_2_0/helpers/extends.js")),s=n(require("../../../../../waimai-mt/npm/babel/runtime7_2_0/regenerator/index.js")),d=require("../../../../../waimai-mt/constants.js"),o=n(require("../../../../../waimai-mt/api/trace-id.js")),u=require("../../utils.js"),c=require("../../../../../waimai-mt/reducers/selectors/common-param.js").async,m=require("../../../../../npm/qs/lib/index.js"),l=require("../../../../../waimai-mt/npm/r2x/module-container1_5_2/lib/index.js"),p=new(0,require("../../../../../waimai-mt/npm/@dp/owl-wxapp/build/owl-wxapp.js").OWL)({project:"com.sankuai.miniprogrammach.r2xmodule",devMode:"qa"===r().store.getState().dev.env}),_="wxapp",g="8",f="AwaimaiBwaimai",w="5000",h="",v=["wx_homepage_tianjiang","wx_homepage_platinum_old"];t({behaviors:[],properties:{useOldViewLogic:Boolean,debug:Boolean,data:Object||String||null,templateId:String,cid:{type:String,value:"c_m84bv26"},customLxExtra:Object||null,templateData:String||Object||null,style:String,moduleId:{type:String,value:"wx_homepage_platinum"},customEnvs:{type:Object,value:{}}},data:{_context:null,contextId:null,hideTemplate:!1},observers:{data:function(){this.data.hideTemplate&&this.setData({hideTemplate:!1})}},lifetimes:{attached:function(){var e=this,t=function(e,t,a){return e+"_"+t+"_"+a};try{this._context=l.default.createContext({onClick:function(t){var r,n;return s.default.async((function(i){for(;;)switch(i.prev=i.next){case 0:if("string"!=typeof t||0!==t.indexOf("https://wxapp")){i.next=5;break}r=t.slice(13),a.navigateTo({url:r}),i.next=13;break;case 5:if("string"!=typeof t||0!==t.indexOf("/pages/web-view/web-view?")){i.next=12;break}return i.next=8,s.default.awrap(e.addWxMpCommonParams(t));case 8:n=i.sent,a.navigateTo({url:n}),i.next=13;break;case 12:"string"==typeof t&&a.navigateTo({url:t});case 13:return i.abrupt("return",!0);case 14:case"end":return i.stop()}}))},onLongpress:function(){return!0},machNativeEventHandler:function(t,a){"parentClose"!==t&&"close"!==t||e.triggerEvent("close")},onLxEvent:function(r,n,o){var c,_,g,f,w,h,v,y,x,b,I,S,k,M,E,j,q,O,T,C,L,N,R,A;return s.default.async((function(D){for(;;)switch(D.prev=D.next){case 0:return c=o.uniqueID,D.prev=1,_=n.bid,(g=n.lab||{}).ad&&delete(g=(0,i.default)({},g,g.ad)).ad,D.next=7,s.default.awrap(global.mmb.getLoginInfo());case 7:if(D.t0=D.sent,D.t0){D.next=10;break}D.t0={};case 10:if(f=D.t0,w=f.userId,_){D.next=14;break}return D.abrupt("return",null);case 14:return D.next=16,s.default.awrap((0,u.getCommonBurryParams)());case 16:h=D.sent,v=h.current_screen,y=h.filter,x=h.load_type,b=h.seqNumber,I=h.rank_list_id,S=t(c,_,g.slide_num),(k=g.extra||{}).userId=w,M=g.chargeInfo||g.charge_info||g.adChargeInfo||{};try{"string"==typeof M&&(M=m.parse(M||""))}catch(e){}(E=m.parse(m.stringify(M)))&&Array.isArray(E.templateId)&&E.templateId.length&&(E.templateId=E.templateId[E.templateId.length-1]),j=1===r,q={extra:k,adType:g.ad_type||g.adType,adChargeInfo:E},O=e.properties.customEnvs||{},T=(0,i.default)({},g,e.properties.customLxExtra||{},{ad:q,adlog_identifier:S,ad_id:g.ad_id||g.adId,poi_id:g.poi_id||g.poiId,api_pos:"P0_1",mach_type:"R2XModule",adType:g.ad_type||g.adType,market_tag:"",cid:e.properties.cid,intent_type:0,load_type:x,request_type:2,filter:y,current_screen:v,seqNumber:b,rank_list_id:I,index:O.index,rank_trace_id:O.rank_trace_id,is_rank:O.is_rank,resource_id:O.data_id}),["chargeInfo","charge_info","adChargeInfo","adId","poiId"].forEach((function(e){delete T[e]})),C={mach_type:"R2XModule",wm_ctype:d.NAME};try{C.wm_did=a.getStorageSync("UUID")}catch(e){e.message}try{C.lch=a.getStorageSync("wx_scene")}catch(e){e.message}for(N in L=m.parse(m.stringify(M||{})))Array.isArray(L[N])&&L[N].length&&(R=L[N],L[N]=R[0],L[N].length>1&&(L["actenv_"+N]=R[R.length-1]));return A=(A=(A=Object.entries(L)).map((function(e){return e[0]+"="+e[1]}))).join("&"),e.isLXWithSH()&&l.NativeModules.call("wmstatistics",j?"viewsh":"clicksh",JSON.stringify({eventid:_,chargeinfo:A,adtype:q.adType,ext:m.stringify(C),templateId:g.templateId||""}),(function(e){})),j?(p.setMetric("lxMvReport",1,{templateId:e.data.templateId,bid:_,version:"8.1.4"}),global.mmb.lx.view(_,T)):global.mmb.lx.click(_,T),p.setMetric("lxError",0,{templateId:e.data.templateId,errorMessage:""}),D.abrupt("return",!1);case 48:D.prev=48,D.t1=D.catch(1),p.setMetric("lxError",1,{templateId:e.data.templateId,errorMessage:D.t1&&D.t1.message});case 52:case"end":return D.stop()}}),null,null,[[1,48]])},onShEvent:function(t,r,n){var o,u,c,_,g,f,w,h,v,y,x,b,I;return s.default.async((function(S){for(;;)switch(S.prev=S.next){case 0:if(n.uniqueID,!e.isLXWithSH()){S.next=3;break}return S.abrupt("return");case 3:return S.prev=3,o=r.bid||r.eventId||r.event_id||r.event_Id,(u=r.lab||{}).ad&&delete(u=(0,i.default)({},u,u.ad)).ad,S.next=9,s.default.awrap(global.mmb.getLoginInfo());case 9:if(S.t0=S.sent,S.t0){S.next=12;break}S.t0={};case 12:c=S.t0,_=c.userId,(g=u.extra||{}).userId=_,f=u.chargeInfo||u.charge_info||u.adChargeInfo||r.adChargeInfo||r.chargeInfo||r.charge_info||{};try{"string"==typeof f&&(f=m.parse(f||""))}catch(e){}w=1===t,h={extra:g,adType:u.ad_type||u.adType||r.ad_type||r.adType},v={mach_type:"R2XModule",wm_ctype:d.NAME};try{v.wm_did=a.getStorageSync("UUID")}catch(e){e.message}try{v.lch=a.getStorageSync("wx_scene")}catch(e){e.message}for(x in y=m.parse(m.stringify(f||{})))Array.isArray(y[x])&&y[x].length&&(b=y[x],y[x]=b[0],y[x].length>1&&(y["actenv_"+x]=b[b.length-1]));I=(I=(I=Object.entries(y)).map((function(e){return e[0]+"="+e[1]}))).join("&"),l.NativeModules.call("wmstatistics",w?"viewsh":"clicksh",JSON.stringify({eventid:o,chargeinfo:I,adtype:h.adType,ext:m.stringify(v),templateId:u.templateId||""}),(function(){})),S.next=34;break;case 31:S.prev=31,S.t1=S.catch(3),p.setMetric("shMvReportError",1,{templateId:e.data.templateId,errorMessage:S.t1&&S.t1.message});case 34:case"end":return S.stop()}}),null,null,[[3,31]])},useOldViewLogic:!!this.properties.useOldViewLogic}),this.setData({contextId:this._context.id}),p.setMetric("initError",0,{templateId:this.data.templateId,errorMessage:"",version:"8.1.4"})}catch(e){p.setMetric("initError",1,{templateId:this.data.templateId,errorMessage:e&&e.message,version:"8.1.4"})}}},methods:{dynamicTagsRenderEvent:function(e){var t=e.detail,a=void 0===t?{}:t;this._context&&this._context.triggerEvent("dynamic_tags_render_event",a)},isLXWithSH:function(){var e=this.properties.moduleId||"";return!!v.filter((function(t){return e.indexOf(t)>-1})).length},getWebUrl:function(e){return e.slice(e.indexOf("http"))},getCommonParams:function(){var e,t,n,i,u,m,l,p,_,g;return s.default.async((function(f){for(;;)switch(f.prev=f.next){case 0:return e=a.getStorageSync("wx_set_info")||"",t=e.split(",")||[,""],n=t[0],i=t[1],u=void 0===i?"":i,m=n.split("=")||[,""],l=m[1],f.next=5,s.default.awrap(c(r().store.getState()));case 5:if(f.t0=f.sent,f.t0){f.next=8;break}f.t0={};case 8:return p=f.t0,_=o.default.getTraceId(p.wm_uuid,"pages/index/index",{}),g=_.rank_list_id,f.abrupt("return",{commonParams:p,utm_term:d.VERSION,utm_campaign:"AwaimaiBwaimai",utm_medium:p.wm_dtype,utm_source:"5000",region_id:l,region_version:u,wm_appversion:d.VERSION,wm_ctype:d.appnm,wm_dversion:d.VERSION,wm_dtype:p.wm_dtype,wm_visitid:p.wm_visitid,wm_uuid:p.wm_uuid,uuid:p.wm_uuid,rank_list_id:g});case 11:case"end":return f.stop()}}))},addWxMpCommonParams:function(e){var t,a,r,n,i,d,o,u,c,m,l,p,v,y,x,b;return s.default.async((function(I){for(;;)switch(I.prev=I.next){case 0:return I.next=2,s.default.awrap(this.getCommonParams());case 2:return t=I.sent,e=(e=decodeURIComponent(this.getWebUrl(e)))+"&utm_campaign="+f+"&utm_content="+h+"&utm_source="+w+"&wm_channel="+g+"&wm_ctype="+_,a=t.region_id,r=t.region_version,n=t.utm_medium,i=t.utm_term,d=t.wm_appversion,o=t.wm_dtype,u=t.wm_dversion,c=t.wm_uuid,m=t.wm_visitid,e=e+"&region_id="+a+"&region_version="+r+"&utm_medium="+n+"&utm_term="+i+"&wm_appversion="+d+"&wm_dtype="+o+"&wm_dversion="+u+"&wm_uuid="+c+"&wm_visitid="+m,l=t.commonParams||{},p=l.wm_actual_latitude,v=l.wm_actual_longitude,y=l.wm_logintoken,x=l.wm_latitude,b=l.wm_longitude,e=e+"&wm_actual_latitude="+p+"&wm_actual_longitude="+v+"&wm_latitude="+x+"&wm_longitude="+b+"&wm_logintoken="+y,I.abrupt("return","/pages/web-view/web-view?webviewUrl="+encodeURIComponent(e));case 11:case"end":return I.stop()}}),null,this)},handleModuleError:function(e){this.triggerEvent("error"),this.setData({hideTemplate:!0})}}});
+},{isPage:false,isComponent:true,currentFile:'waimai-mt-sub-2/sub_inner_pages/full-category-rocks/components/ad-mach-container/index.js'});require("waimai-mt-sub-2/sub_inner_pages/full-category-rocks/components/ad-mach-container/index.js");

@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"normal-item":"./normalItem/index","personal-item":"./normalItemInPersonal/index","search-item":"./searchItem/index","appear":"../appear/index","detail-item":"./normalItemInDetail/index","fish-image":"../fish-image/index"}}

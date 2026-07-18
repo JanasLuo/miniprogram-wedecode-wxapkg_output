@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="25px" height="25px" viewBox="0 0 25 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 60.1 (88133) - https://sketch.com -->
+    <title>变更项目</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="64.0112755%" y1="100%" x2="64.0112755%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#73C7ED" offset="0%"></stop>
+            <stop stop-color="#4FD7E6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="64.0112755%" y1="100%" x2="64.0112755%" y2="0%" id="linearGradient-2">
+            <stop stop-color="#73C7ED" offset="0%"></stop>
+            <stop stop-color="#4FD7E6" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="审核状态" transform="translate(-32.000000, -400.000000)">
+            <g id="编组备份" transform="translate(15.000000, 385.000000)">
+                <g id="变更项目" transform="translate(17.000000, 15.000000)">
+                    <rect id="矩形" fill="url(#linearGradient-1)" fill-rule="nonzero" x="0" y="0" width="17.369727" height="21.7121588" rx="1.7369727"></rect>
+                    <g id="编组-3" transform="translate(11.290323, 11.290323)" stroke="#FFFFFF">
+                        <ellipse id="椭圆形" fill="url(#linearGradient-2)" fill-rule="nonzero" cx="6.31004146" cy="6.31944158" rx="6.31004146" ry="6.31944158"></ellipse>
+                        <polyline id="路径-2" stroke-linecap="round" stroke-linejoin="round" points="8.5 4.5 9.74890069 6.5 2.64181292 6.31944158"></polyline>
+                    </g>
+                    <rect id="矩形" fill="#FFFFFF" x="2.75537634" y="3.76344086" width="4.70430108" height="1" rx="0.470430108"></rect>
+                    <rect id="矩形复制-4" fill="#FFFFFF" x="2.75537634" y="7.39247312" width="7.05645161" height="1" rx="0.470430108"></rect>
+                    <rect id="矩形复制-6" fill="#FFFFFF" x="2.75537634" y="11.0215054" width="10.3494624" height="1" rx="0.470430108"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

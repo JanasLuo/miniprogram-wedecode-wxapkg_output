@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"skeleton":"../../bitc/skeleton/index","loading-icon":"../../bitc/loading-icon/index","edit-number":"../editNumber/index","popup":"../../bitc/popup/index","new-tag":"../newTag/index","price":"./price/index","old-price":"../price/index","member-price-tag":"../memberPriceTag/index","bitc-image":"../../bitc/image/index"}}

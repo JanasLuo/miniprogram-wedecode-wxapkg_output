@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"a":"../avatar-wrap/index","b":"../../../async-main/common/components/form-view/index","c":"../../common/components/subscribe-message/index","d":"../../../async-main/components/account/user-authorize/index","e":"../../@vant/weapp/dist/button/index","_":"../../../../components/_/index"},"componentPlaceholder":{"b":"_","d":"_"}}

@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"picker-custom":"../../../../../../../sub_medicine_pages/medicine/components/picker-custom/index","toast":"../../../../../../../sub_medicine_pages/medicine/msc-components/component/wmp/toast/toast","double-channel-payment":"./components/double-channel-payment/index"},"componentPlaceholder":{"picker-custom":"view","toast":"view"}}

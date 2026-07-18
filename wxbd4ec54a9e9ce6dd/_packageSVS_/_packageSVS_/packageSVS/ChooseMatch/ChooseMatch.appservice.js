@@ -1,0 +1,93 @@
+$gwx2_XC_3=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx2_XC_3 || [];
+function gz$gwx2_XC_3_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx2_XC_3_1)return __WXML_GLOBAL__.ops_cached.$gwx2_XC_3_1
+__WXML_GLOBAL__.ops_cached.$gwx2_XC_3_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([3,'all-match data-v-0907033a'])
+Z([3,'#000'])
+Z([3,'__l'])
+Z([3,'data-v-0907033a vue-ref'])
+Z([3,'navbar'])
+Z([3,'#fff'])
+Z([3,'选择赛点'])
+Z([3,'ef6bfd20-1'])
+Z([3,'inx'])
+Z([3,'item'])
+Z([[7],[3,'list']])
+Z(z[8])
+Z([3,'__e'])
+Z([3,'val data-v-0907033a'])
+Z([[4],[[5],[[4],[[5],[[5],[1,'tap']],[[4],[[5],[[4],[[5],[[5],[[5],[1,'locate']],[[4],[[5],[1,'$0']]]],[[4],[[5],[[4],[[5],[[4],[[5],[[5],[[5],[1,'list']],[1,'']],[[7],[3,'inx']]]]]]]]]]]]]]]])
+Z(z[2])
+Z([3,'data-v-0907033a'])
+Z([3,'#ffffff80'])
+Z([3,'map-fill'])
+Z([3,'24'])
+Z([[2,'+'],[1,'ef6bfd20-2-'],[[7],[3,'inx']]])
+Z(z[2])
+Z(z[16])
+Z(z[17])
+Z([3,'arrow-right'])
+Z(z[19])
+Z([[2,'+'],[1,'ef6bfd20-3-'],[[7],[3,'inx']]])
+})(__WXML_GLOBAL__.ops_cached.$gwx2_XC_3_1);return __WXML_GLOBAL__.ops_cached.$gwx2_XC_3_1
+}
+__WXML_GLOBAL__.ops_set.$gwx2_XC_3=z;
+__WXML_GLOBAL__.ops_init.$gwx2_XC_3=true;
+var x=['./packageSVS/ChooseMatch/ChooseMatch.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx2_XC_3_1()
+var cAB=_n('view')
+_rz(z,cAB,'class',0,e,s,gg)
+var oBB=_mz(z,'navbar',['background',1,'bind:__l',1,'class',2,'data-ref',3,'textColor',4,'title',5,'vueId',6],[],e,s,gg)
+_(cAB,oBB)
+var lCB=_v()
+_(cAB,lCB)
+var aDB=function(eFB,tEB,bGB,gg){
+var xIB=_mz(z,'view',['bindtap',12,'class',1,'data-event-opts',2],[],eFB,tEB,gg)
+var oJB=_mz(z,'u-icon',['bind:__l',15,'class',1,'color',2,'name',3,'size',4,'vueId',5],[],eFB,tEB,gg)
+_(xIB,oJB)
+var fKB=_mz(z,'u-icon',['bind:__l',21,'class',1,'color',2,'name',3,'size',4,'vueId',5],[],eFB,tEB,gg)
+_(xIB,fKB)
+_(bGB,xIB)
+return bGB
+}
+lCB.wxXCkey=4
+_2z(z,10,aDB,e,s,gg,lCB,'item','inx','inx')
+_(r,cAB)
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx2_XC_3";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx2_XC_3();	if (__vd_version_info__.delayedGwx) __wxAppCode__['packageSVS/ChooseMatch/ChooseMatch.wxml'] = [$gwx2_XC_3, './packageSVS/ChooseMatch/ChooseMatch.wxml'];else __wxAppCode__['packageSVS/ChooseMatch/ChooseMatch.wxml'] = $gwx2_XC_3( './packageSVS/ChooseMatch/ChooseMatch.wxml' );
+	;__wxRoute = "packageSVS/ChooseMatch/ChooseMatch";__wxRouteBegin = true;__wxAppCurrentFile__="packageSVS/ChooseMatch/ChooseMatch.js";define("packageSVS/ChooseMatch/ChooseMatch.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";var t=require("../../@babel/runtime/helpers/typeof");(global.webpackJsonp=global.webpackJsonp||[]).push([["packageSVS/ChooseMatch/ChooseMatch"],{"212f":function(t,e,r){var n=r("c2c1");r.n(n).a},"47da":function(t,e,r){r.r(e);var n=r("7200"),o=r.n(n);for(var a in n)["default"].indexOf(a)<0&&function(t){r.d(e,t,(function(){return n[t]}))}(a);e.default=o.a},7200:function(e,r,n){(function(e){function o(e){return(o="function"==typeof Symbol&&"symbol"==t(Symbol.iterator)?function(e){return t(e)}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":t(e)})(e)}Object.defineProperty(r,"__esModule",{value:!0}),r.default=void 0;var a=n("9ab4"),i=n("60a3"),c=n("a5be"),u=n("780d"),l=n("6022"),f=n("0b42"),s=n("4bb5"),h=n("a3cc");function p(){
+/*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */p=function(){return e};var t,e={},r=Object.prototype,n=r.hasOwnProperty,a=Object.defineProperty||function(t,e,r){t[e]=r.value},i="function"==typeof Symbol?Symbol:{},c=i.iterator||"@@iterator",u=i.asyncIterator||"@@asyncIterator",l=i.toStringTag||"@@toStringTag";function f(t,e,r){return Object.defineProperty(t,e,{value:r,enumerable:!0,configurable:!0,writable:!0}),t[e]}try{f({},"")}catch(t){f=function(t,e,r){return t[e]=r}}function s(t,e,r,n){var o=e&&e.prototype instanceof m?e:m,i=Object.create(o.prototype),c=new P(n||[]);return a(i,"_invoke",{value:L(t,r,c)}),i}function h(t,e,r){try{return{type:"normal",arg:t.call(e,r)}}catch(t){return{type:"throw",arg:t}}}e.wrap=s;var d="suspendedStart",y="executing",v="completed",g={};function m(){}function b(){}function w(){}var S={};f(S,c,(function(){return this}));var _=Object.getPrototypeOf,O=_&&_(_(M([])));O&&O!==r&&n.call(O,c)&&(S=O);var E=w.prototype=m.prototype=Object.create(S);function j(t){["next","throw","return"].forEach((function(e){f(t,e,(function(t){return this._invoke(e,t)}))}))}function x(t,e){function r(a,i,c,u){var l=h(t[a],t,i);if("throw"!==l.type){var f=l.arg,s=f.value;return s&&"object"==o(s)&&n.call(s,"__await")?e.resolve(s.__await).then((function(t){r("next",t,c,u)}),(function(t){r("throw",t,c,u)})):e.resolve(s).then((function(t){f.value=t,c(f)}),(function(t){return r("throw",t,c,u)}))}u(l.arg)}var i;a(this,"_invoke",{value:function(t,n){function o(){return new e((function(e,o){r(t,n,e,o)}))}return i=i?i.then(o,o):o()}})}function L(e,r,n){var o=d;return function(a,i){if(o===y)throw new Error("Generator is already running");if(o===v){if("throw"===a)throw i;return{value:t,done:!0}}for(n.method=a,n.arg=i;;){var c=n.delegate;if(c){var u=T(c,n);if(u){if(u===g)continue;return u}}if("next"===n.method)n.sent=n._sent=n.arg;else if("throw"===n.method){if(o===d)throw o=v,n.arg;n.dispatchException(n.arg)}else"return"===n.method&&n.abrupt("return",n.arg);o=y;var l=h(e,r,n);if("normal"===l.type){if(o=n.done?v:"suspendedYield",l.arg===g)continue;return{value:l.arg,done:n.done}}"throw"===l.type&&(o=v,n.method="throw",n.arg=l.arg)}}}function T(e,r){var n=r.method,o=e.iterator[n];if(o===t)return r.delegate=null,"throw"===n&&e.iterator.return&&(r.method="return",r.arg=t,T(e,r),"throw"===r.method)||"return"!==n&&(r.method="throw",r.arg=new TypeError("The iterator does not provide a '"+n+"' method")),g;var a=h(o,e.iterator,r.arg);if("throw"===a.type)return r.method="throw",r.arg=a.arg,r.delegate=null,g;var i=a.arg;return i?i.done?(r[e.resultName]=i.value,r.next=e.nextLoc,"return"!==r.method&&(r.method="next",r.arg=t),r.delegate=null,g):i:(r.method="throw",r.arg=new TypeError("iterator result is not an object"),r.delegate=null,g)}function I(t){var e={tryLoc:t[0]};1 in t&&(e.catchLoc=t[1]),2 in t&&(e.finallyLoc=t[2],e.afterLoc=t[3]),this.tryEntries.push(e)}function k(t){var e=t.completion||{};e.type="normal",delete e.arg,t.completion=e}function P(t){this.tryEntries=[{tryLoc:"root"}],t.forEach(I,this),this.reset(!0)}function M(e){if(e||""===e){var r=e[c];if(r)return r.call(e);if("function"==typeof e.next)return e;if(!isNaN(e.length)){var a=-1,i=function r(){for(;++a<e.length;)if(n.call(e,a))return r.value=e[a],r.done=!1,r;return r.value=t,r.done=!0,r};return i.next=i}}throw new TypeError(o(e)+" is not iterable")}return b.prototype=w,a(E,"constructor",{value:w,configurable:!0}),a(w,"constructor",{value:b,configurable:!0}),b.displayName=f(w,l,"GeneratorFunction"),e.isGeneratorFunction=function(t){var e="function"==typeof t&&t.constructor;return!!e&&(e===b||"GeneratorFunction"===(e.displayName||e.name))},e.mark=function(t){return Object.setPrototypeOf?Object.setPrototypeOf(t,w):(t.__proto__=w,f(t,l,"GeneratorFunction")),t.prototype=Object.create(E),t},e.awrap=function(t){return{__await:t}},j(x.prototype),f(x.prototype,u,(function(){return this})),e.AsyncIterator=x,e.async=function(t,r,n,o,a){void 0===a&&(a=Promise);var i=new x(s(t,r,n,o),a);return e.isGeneratorFunction(r)?i:i.next().then((function(t){return t.done?t.value:i.next()}))},j(E),f(E,l,"Generator"),f(E,c,(function(){return this})),f(E,"toString",(function(){return"[object Generator]"})),e.keys=function(t){var e=Object(t),r=[];for(var n in e)r.push(n);return r.reverse(),function t(){for(;r.length;){var n=r.pop();if(n in e)return t.value=n,t.done=!1,t}return t.done=!0,t}},e.values=M,P.prototype={constructor:P,reset:function(e){if(this.prev=0,this.next=0,this.sent=this._sent=t,this.done=!1,this.delegate=null,this.method="next",this.arg=t,this.tryEntries.forEach(k),!e)for(var r in this)"t"===r.charAt(0)&&n.call(this,r)&&!isNaN(+r.slice(1))&&(this[r]=t)},stop:function(){this.done=!0;var t=this.tryEntries[0].completion;if("throw"===t.type)throw t.arg;return this.rval},dispatchException:function(e){if(this.done)throw e;var r=this;function o(n,o){return c.type="throw",c.arg=e,r.next=n,o&&(r.method="next",r.arg=t),!!o}for(var a=this.tryEntries.length-1;a>=0;--a){var i=this.tryEntries[a],c=i.completion;if("root"===i.tryLoc)return o("end");if(i.tryLoc<=this.prev){var u=n.call(i,"catchLoc"),l=n.call(i,"finallyLoc");if(u&&l){if(this.prev<i.catchLoc)return o(i.catchLoc,!0);if(this.prev<i.finallyLoc)return o(i.finallyLoc)}else if(u){if(this.prev<i.catchLoc)return o(i.catchLoc,!0)}else{if(!l)throw new Error("try statement without catch or finally");if(this.prev<i.finallyLoc)return o(i.finallyLoc)}}}},abrupt:function(t,e){for(var r=this.tryEntries.length-1;r>=0;--r){var o=this.tryEntries[r];if(o.tryLoc<=this.prev&&n.call(o,"finallyLoc")&&this.prev<o.finallyLoc){var a=o;break}}a&&("break"===t||"continue"===t)&&a.tryLoc<=e&&e<=a.finallyLoc&&(a=null);var i=a?a.completion:{};return i.type=t,i.arg=e,a?(this.method="next",this.next=a.finallyLoc,g):this.complete(i)},complete:function(t,e){if("throw"===t.type)throw t.arg;return"break"===t.type||"continue"===t.type?this.next=t.arg:"return"===t.type?(this.rval=this.arg=t.arg,this.method="return",this.next="end"):"normal"===t.type&&e&&(this.next=e),g},finish:function(t){for(var e=this.tryEntries.length-1;e>=0;--e){var r=this.tryEntries[e];if(r.finallyLoc===t)return this.complete(r.completion,r.afterLoc),k(r),g}},catch:function(t){for(var e=this.tryEntries.length-1;e>=0;--e){var r=this.tryEntries[e];if(r.tryLoc===t){var n=r.completion;if("throw"===n.type){var o=n.arg;k(r)}return o}}throw new Error("illegal catch attempt")},delegateYield:function(e,r,n){return this.delegate={iterator:M(e),resultName:r,nextLoc:n},"next"===this.method&&(this.arg=t),g}},e}function d(t,e){return function(t){if(Array.isArray(t))return t}(t)||function(t,e){var r=null==t?null:"undefined"!=typeof Symbol&&t[Symbol.iterator]||t["@@iterator"];if(null!=r){var n,o,a,i,c=[],u=!0,l=!1;try{if(a=(r=r.call(t)).next,0===e){if(Object(r)!==r)return;u=!1}else for(;!(u=(n=a.call(r)).done)&&(c.push(n.value),c.length!==e);u=!0);}catch(t){l=!0,o=t}finally{try{if(!u&&null!=r.return&&(i=r.return(),Object(i)!==i))return}finally{if(l)throw o}}return c}}(t,e)||function(t,e){if(t){if("string"==typeof t)return y(t,e);var r=Object.prototype.toString.call(t).slice(8,-1);return"Object"===r&&t.constructor&&(r=t.constructor.name),"Map"===r||"Set"===r?Array.from(t):"Arguments"===r||/^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(r)?y(t,e):void 0}}(t,e)||function(){throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")}()}function y(t,e){(null==e||e>t.length)&&(e=t.length);for(var r=0,n=new Array(e);r<e;r++)n[r]=t[r];return n}function v(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function g(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,m(n.key),n)}}function m(t){var e=function(t,e){if("object"!=o(t)||!t)return t;var r=t[Symbol.toPrimitive];if(void 0!==r){var n=r.call(t,e);if("object"!=o(n))return n;throw new TypeError("@@toPrimitive must return a primitive value.")}return String(t)}(t,"string");return"symbol"==o(e)?e:String(e)}function b(t,e,r){return e=w(e),function(t,e){if(e&&("object"===o(e)||"function"==typeof e))return e;if(void 0!==e)throw new TypeError("Derived constructors may only return object or undefined");return function(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}(t)}(t,function(){try{var t=!Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],(function(){})))}catch(t){}return!!t}()?Reflect.construct(e,r||[],w(t).constructor):e.apply(t,r))}function w(t){return(w=Object.setPrototypeOf?Object.getPrototypeOf.bind():function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}function S(t,e){return(S=Object.setPrototypeOf?Object.setPrototypeOf.bind():function(t,e){return t.__proto__=e,t})(t,e)}var _=(0,s.namespace)("newsvs"),O={1:"不可报名",2:"暂未开启",3:"报名已结束",4:"已报名",5:"去报名"},E=function(t){function r(){var t;return v(this,r),(t=b(this,r,arguments)).MATCHIMG=f.MATCHIMG,t.ERaceStatus=h.ERaceStatus,t.RaceStatusMapper=O,t.list=[],t}return function(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),Object.defineProperty(t,"prototype",{writable:!1}),e&&S(t,e)}(r,t),function(t,e,r){e&&g(t.prototype,e),Object.defineProperty(t,"prototype",{writable:!1})}(r,[{key:"onLoad",value:function(t){this.signupMatchInfo.length>1?this.handleData(this.signupMatchInfo):this.init(t.seasonId)}},{key:"mounted",value:function(){setTimeout((function(){e.createSelectorQuery().selectAll(".active").boundingClientRect((function(t){t[0]&&e.pageScrollTo({scrollTop:t[0].top-250,duration:300})})).exec()}),500)}},{key:"init",value:function(t){return(0,a.__awaiter)(this,void 0,void 0,p().mark((function r(){var n,o,a,i;return p().wrap((function(r){for(;;)switch(r.prev=r.next){case 0:return r.next=2,(0,l.queryMatchInfo)({seasonId:t,projectClassify:1});case 2:n=r.sent,o=d(n,2),a=o[0],i=o[1],a&&(e.showToast({title:"暂无数据",duration:3e3}),setTimeout((function(){e.navigateBack({delta:1})}),2500)),this.handleData(i);case 8:case"end":return r.stop()}}),r,this)})))}},{key:"handleData",value:function(t){this.list=t.map((function(t){return Object.assign(Object.assign({},t),{signUpStartTime:t.signUpStartTime?t.signUpStartTime.substring(0,10):"",signUpEndTime:t.signUpEndTime?t.signUpEndTime.substring(0,10):"",startTime:t.startTime.substring(0,10),raceStatus:t.raceStatus?t.raceStatus:h.ERaceStatus["选择"]})}))}},{key:"locate",value:function(t){return(0,a.__awaiter)(this,void 0,void 0,p().mark((function r(){return p().wrap((function(r){for(;;)switch(r.prev=r.next){case 0:if(!e.getSystemInfoSync().mPaaS&&!e.getSystemInfoSync().platformType){r.next=6;break}return r.next=4,(0,u.js_openMapNavigationEvent)({latitude:"".concat(t.latitude),longitude:"".concat(t.longitude),place:t.address});case 4:r.next=8;break;case 6:return r.next=8,(0,u.openLocation)({latitude:parseFloat(t.latitude),longitude:parseFloat(t.longitude),name:t.address,address:t.addressDetail});case 8:case"end":return r.stop()}}),r)})))}},{key:"onPageScroll",value:function(){}},{key:"gotoMatchInfo",value:function(t){t.raceStatus===h.ERaceStatus["选择"]&&(this.setSingleState(["seasonId",t.seasonId]),this.setSingleState(["raceDateId",t.raceDateId]),this.signupMatchInfo.length>1&&this.setSingleState(["signupType","mymatch"]),e.redirectTo({url:"/packageSVS/MatchInfo/MatchInfo"}))}}]),r}(i.Vue);(0,a.__decorate)([_.State("signupMatchInfo")],E.prototype,"signupMatchInfo",void 0),(0,a.__decorate)([_.Mutation("setSingleState")],E.prototype,"setSingleState",void 0),(0,a.__decorate)([(0,c.NavbarOpacity)()],E.prototype,"onPageScroll",null),E=(0,a.__decorate)([(0,i.Component)({components:{Navbar:function(){Promise.all([n.e("common/vendor"),n.e("components/Navbar/Navbar")]).then(function(){return resolve(n("0d5b"))}.bind(null,n)).catch(n.oe)}}})],E),r.default=E}).call(this,n("543d").default)},"91a7":function(t,e,r){(function(t,e){r("6cdc");var n=function(t){return t&&t.__esModule?t:{default:t}}(r("faaf"));t.__webpack_require_UNI_MP_PLUGIN__=r,e(n.default)}).call(this,r("bc2e").default,r("543d").createPage)},c1b7:function(t,e,r){r.d(e,"b",(function(){return o})),r.d(e,"c",(function(){return a})),r.d(e,"a",(function(){return n}));var n={Navbar:function(){return Promise.all([r.e("common/vendor"),r.e("components/Navbar/Navbar")]).then(r.bind(null,"0d5b"))},uIcon:function(){return r.e("node-modules/uview-ui/components/u-icon/u-icon").then(r.bind(null,"f86b"))}},o=function(){this.$createElement,this._self._c},a=[]},c2c1:function(t,e,r){},faaf:function(t,e,r){r.r(e);var n=r("c1b7"),o=r("47da");for(var a in o)["default"].indexOf(a)<0&&function(t){r.d(e,t,(function(){return o[t]}))}(a);r("212f");var i=r("f0c5"),c=Object(i.a)(o.default,n.b,n.c,!1,null,"0907033a",null,!1,n.a,void 0);e.default=c.exports}},[["91a7","common/runtime","common/vendor"]]]);
+},{isPage:true,isComponent:true,currentFile:'packageSVS/ChooseMatch/ChooseMatch.js'});require("packageSVS/ChooseMatch/ChooseMatch.js");

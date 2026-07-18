@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"van-checkbox":"/packages/async-main/@vant/weapp/dist/checkbox/index","user-authorize":"/packages/async-main/components/account/user-authorize/index","theme-view":"../../../common/components/theme-view/index","_":"../../../../../components/_/index"},"componentPlaceholder":{"van-checkbox":"_","user-authorize":"_"}}

@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"activity-tip":"../shopping_bag/activity_tip","delivery-fee-info-modal":"../../components/DeliveryFeeInfoModal/index","couponlistmodal":"../../pages/coupon/_coupon/components/coupon_list_modal/index"},"componentPlaceholder":{"couponlistmodal":"view"}}

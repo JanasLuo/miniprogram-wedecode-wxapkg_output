@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"signinPeriod":"../signinPeriod/signinPeriod","scrollVertical":"../scrollVertical/scrollVertical","countSignGuide":"../countSignGuide/index","ruleDialog":"../ruleDialog/index","modalFeedBack":"../../../../modalFeedBack/index"}}

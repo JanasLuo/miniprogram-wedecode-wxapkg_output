@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 18.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="图层_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 710 239.3" enable-background="new 0 0 710 239.3" xml:space="preserve">
+<g>
+	<path fill="#F6F6F6" d="M-787.3,165.8c-1.9,0-3.5-1.6-3.5-3.5V34c0-1.9,1.6-3.5,3.5-3.5H-116l8.4-14.6l8.4,14.6h13.9
+		c1.9,0,3.5,1.6,3.5,3.5v128.3c0,1.9-1.6,3.5-3.5,3.5H-787.3z"/>
+	<path fill="#CCCCCC" d="M-107.6,16.9l7.9,13.6l0.3,0.5h0.6h13.6c1.7,0,3,1.3,3,3v128.3c0,1.7-1.3,3-3,3h-702c-1.7,0-3-1.3-3-3V34
+		c0-1.7,1.3-3,3-3h670.9h0.6l0.3-0.5L-107.6,16.9 M-107.6,14.9l-8.7,15.1h-670.9c-2.2,0-4,1.8-4,4v128.3c0,2.2,1.8,4,4,4h702
+		c2.2,0,4-1.8,4-4V34c0-2.2-1.8-4-4-4h-13.6L-107.6,14.9L-107.6,14.9z"/>
+</g>
+<text transform="matrix(1 0 0 1 -761.2548 86.3692)"><tspan x="0" y="0" font-size="30">下图中的预测针对的地理范围是：</tspan><tspan x="0" y="46" font-size="30">以您当前位置为中心，1公里×1公里正方形区域。</tspan></text>
+<g>
+	<path fill="#8E8E8E" d="M-119.7,49.5c-10,0-18,8-18,18s8,18,18,18s18-8,18-18S-109.7,49.5-119.7,49.5L-119.7,49.5z"/>
+	<g>
+		
+			<line fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-miterlimit="10" x1="-126.7" y1="60.5" x2="-112.7" y2="74.5"/>
+		
+			<line fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-miterlimit="10" x1="-126.7" y1="74.5" x2="-112.7" y2="60.5"/>
+	</g>
+</g>
+<g>
+	<path fill="#F6F6F6" d="M4,238.8c-1.9,0-3.5-1.6-3.5-3.5V34c0-1.9,1.6-3.5,3.5-3.5h671.2l8.4-14.6l8.4,14.6H706
+		c1.9,0,3.5,1.6,3.5,3.5v201.3c0,1.9-1.6,3.5-3.5,3.5H4z"/>
+	<path fill="#CCCCCC" d="M683.7,16.9l7.9,13.6l0.3,0.5h0.6H706c1.7,0,3,1.3,3,3v201.3c0,1.7-1.3,3-3,3H4c-1.7,0-3-1.3-3-3V34
+		c0-1.7,1.3-3,3-3h670.9h0.6l0.3-0.5L683.7,16.9 M683.7,14.9L674.9,30H4c-2.2,0-4,1.8-4,4v201.3c0,2.2,1.8,4,4,4h702
+		c2.2,0,4-1.8,4-4V34c0-2.2-1.8-4-4-4h-13.6L683.7,14.9L683.7,14.9z"/>
+</g>
+<text transform="matrix(1 0 0 1 63.4591 90.3692)"><tspan x="0" y="0" font-size="30">暴雨~大暴雨</tspan><tspan x="165" y="0" font-size="30" letter-spacing="-6">，</tspan><tspan x="189" y="0" font-size="30">可能伴随雷电</tspan><tspan x="369" y="0" font-size="30" letter-spacing="-4">、</tspan><tspan x="394.8" y="0" font-size="30">大风</tspan><tspan x="454.8" y="0" font-size="30" letter-spacing="-4">、</tspan><tspan x="480.6" y="0" font-size="30">冰雹</tspan><tspan x="0" y="46" font-size="30">中雨~大雨</tspan><tspan x="0" y="92" font-size="30">绵绵细雨</tspan></text>
+<g>
+	<path fill="#8E8E8E" d="M671.6,49.5c-10,0-18,8-18,18s8,18,18,18s18-8,18-18S681.5,49.5,671.6,49.5L671.6,49.5z"/>
+	<g>
+		
+			<line fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-miterlimit="10" x1="664.6" y1="60.5" x2="678.6" y2="74.5"/>
+		
+			<line fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-miterlimit="10" x1="664.6" y1="74.5" x2="678.6" y2="60.5"/>
+	</g>
+</g>
+<g>
+	<rect x="31" y="60.2" fill="#B396FC" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="12"/>
+	<rect x="31" y="72.2" fill="#A206CA" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="12"/>
+	<rect x="31" y="84.2" fill="#F006EF" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="11"/>
+	<rect x="31" y="95.2" fill="#DE0606" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="11"/>
+	<rect x="31" y="106.2" fill="#AA040A" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="12"/>
+	<rect x="31" y="118.2" fill="#F70709" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="12"/>
+	<rect x="31" y="130.2" fill="#FC8D08" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="11"/>
+	<rect x="31" y="141.2" fill="#FACD17" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="11"/>
+	<rect x="31" y="152.2" fill="#FFFA09" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="12"/>
+	<rect x="31" y="164.2" fill="#009604" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="12"/>
+	<rect x="31" y="176.2" fill="#09F809" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="11"/>
+	<rect x="31" y="187.2" fill="#0FFBF8" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="11"/>
+	<rect x="31" y="198.2" fill="#10ABFE" stroke="#8E8E8E" stroke-miterlimit="10" width="22" height="11"/>
+</g>
+</svg>

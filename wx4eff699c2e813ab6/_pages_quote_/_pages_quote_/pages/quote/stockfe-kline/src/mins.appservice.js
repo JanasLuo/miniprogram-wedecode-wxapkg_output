@@ -1,0 +1,53 @@
+$gwx6_XC_44=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx6_XC_44 || [];
+function gz$gwx6_XC_44_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx6_XC_44_1)return __WXML_GLOBAL__.ops_cached.$gwx6_XC_44_1
+__WXML_GLOBAL__.ops_cached.$gwx6_XC_44_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([[7],[3,'showChart']])
+})(__WXML_GLOBAL__.ops_cached.$gwx6_XC_44_1);return __WXML_GLOBAL__.ops_cached.$gwx6_XC_44_1
+}
+__WXML_GLOBAL__.ops_set.$gwx6_XC_44=z;
+__WXML_GLOBAL__.ops_init.$gwx6_XC_44=true;
+var x=['./pages/quote/stockfe-kline/src/mins.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx6_XC_44_1()
+var oRM=_v()
+_(r,oRM)
+if(_oz(z,0,e,s,gg)){oRM.wxVkey=1
+}
+oRM.wxXCkey=1
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx6_XC_44";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx6_XC_44();	if (__vd_version_info__.delayedGwx) __wxAppCode__['pages/quote/stockfe-kline/src/mins.wxml'] = [$gwx6_XC_44, './pages/quote/stockfe-kline/src/mins.wxml'];else __wxAppCode__['pages/quote/stockfe-kline/src/mins.wxml'] = $gwx6_XC_44( './pages/quote/stockfe-kline/src/mins.wxml' );
+	;__wxRoute = "pages/quote/stockfe-kline/src/mins";__wxRouteBegin = true;__wxAppCurrentFile__="pages/quote/stockfe-kline/src/mins.js";define("pages/quote/stockfe-kline/src/mins.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";require("../common/vendor.js"),(global.webpackJsonp=global.webpackJsonp||[]).push([["/pages/quote/stockfe-kline/src/mins"],{"5c0c":function(i,t,e){e.r(t);var n=e("8511"),o=e("f793"),s=e("2d2d"),a=e("2a58"),r=e("d952");function c(i){return(c="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(i){return typeof i}:function(i){return i&&"function"==typeof Symbol&&i.constructor===Symbol&&i!==Symbol.prototype?"symbol":typeof i})(i)}function h(i,t){var e=Object.keys(i);if(Object.getOwnPropertySymbols){var n=Object.getOwnPropertySymbols(i);t&&(n=n.filter((function(t){return Object.getOwnPropertyDescriptor(i,t).enumerable}))),e.push.apply(e,n)}return e}function l(i){for(var t=1;t<arguments.length;t++){var e=null!=arguments[t]?arguments[t]:{};t%2?h(Object(e),!0).forEach((function(t){p(i,t,e[t])})):Object.getOwnPropertyDescriptors?Object.defineProperties(i,Object.getOwnPropertyDescriptors(e)):h(Object(e)).forEach((function(t){Object.defineProperty(i,t,Object.getOwnPropertyDescriptor(e,t))}))}return i}function p(i,t,e){return(t=function(i){var t=function(i,t){if("object"!==c(i)||null===i)return i;var e=i[Symbol.toPrimitive];if(void 0!==e){var n=e.call(i,t||"default");if("object"!==c(n))return n;throw new TypeError("@@toPrimitive must return a primitive value.")}return("string"===t?String:Number)(i)}(i,"string");return"symbol"===c(t)?t:String(t)}(t))in i?Object.defineProperty(i,t,{value:e,enumerable:!0,configurable:!0,writable:!0}):i[t]=e,i}var u={props:{options:{type:Object,default:{}},width:{type:Number},height:{type:Number},cid:{type:String,default:"mins"}},computed:{refName:function(){return"mins-canvas".concat(this.options.options.type)},shinePosStyle:function(){return-1===this.shinePos.x?"display: none":"position: absolute;left: ".concat(this.shinePos.x,"px; top: ").concat(this.shinePos.y,"px;")},shineDotStyle:function(){return"background: ".concat(this.shinePos.color,";")}},watch:{options:function(i,t){var e=this,n=this.event&&this.event.isCrossLine;if(i.isTrading||this.view&&this.view.clearShine(),i.options.minsIndicator!==t.options.minsIndicator)n&&this.event.hideCrossLine(),this.view.switchIndicator(i.options.minsIndicator);else if(i.options.showAuction!==t.options.showAuction)this.view&&this.view.clearShine(),this.init();else if(i.options.labels[0]!==t.options.labels[0])this.init();else if(i.options.hideIndicator!==t.options.hideIndicator&&i.options.isWzqMiniProgram)this.view&&this.view.clearShine(),this.init();else{if(n||!this.view)return;i.data&&this.view.draw({data:i.data,auctionData:i.auctionData,isTrading:i.isTrading}),this.isMini&&this.$emit("getInitData",(function(t){e.view&&e.view.draw({data:t.data,auctionData:t.auctionData,isTrading:i.isTrading,isAuctionTime:i.isAuctionTime})}))}}},data:function(){return{ratio:this.options.devicePixelRatio||Object(r.c)(),isMini:!!this.options.platform||Object(r.f)(),showChart:!0,shinePos:{x:-1,y:-1,color:"transparent"},disableScroll:!1}},mounted:function(){var i=this;this.isMini?wx.createSelectorQuery().in(this).select("#".concat(i.cid)).fields({node:!0,size:!0}).exec((function(t){if(t&&t.length){var e=t[0].node;e.width=i.width*i.ratio,e.height=i.height*i.ratio,i.elem=e,s.a.initForMP(i.elem),setTimeout((function(){i.init()}),0)}else i.$emit("error",{key:"query element error"})})):(this.elem=this.$refs["mins-canvas".concat(this.options.options.type)],this.init())},beforeDestroy:function(){this.view&&(this.view.ctx=null),this.elem=null,this.view=null,this.event=null,this.showChart=!1},methods:{init:function(){var i=this;if(this.elem){(!this.options.options.minsIndicator||this.options.options.isHistoryMins)&&(this.options.options.minsIndicator="volume"),this.isMini&&this.setDisableScroll("mins-landscape"===this.options.options.layout);try{var t=getComputedStyle(document.documentElement),e=t.getPropertyValue("--color-rise"),s=t.getPropertyValue("--color-drop"),a=t.getPropertyValue("--color-blue");if(e&&s&&a){o.a.mins.plain.rise=e,o.a.mins.plain.drop=s,o.a.mins.plain.chart.priceLine=a;var r=parseInt(a.trim().slice(1,3),16),c=parseInt(a.trim().slice(3,5),16),h=parseInt(a.trim().slice(5,7),16);o.a.mins.plain.chart.rgba.shinePoint="rgba(".concat(r,", ").concat(c,", ").concat(h,", 1)"),o.a.mins.plain.chart.avgPriceLine="#dac100"}}catch(i){}try{this.view=new n.a(this.elem,this.placeShine,l(l({},this.options.options),{},{isMiniPorgram:this.isMini,canvasWidth:this.width,canvasHeight:this.height,devicePixelRatio:this.ratio}),this.isMini?2:0,null),this.options.data?this.repaint():this.$emit("getInitData",(function(t){i.repaint(t)}));var p=this.view.layout,u=p.height,f=p.indicatorHeight;this.firstPercent=1-f/u,this.initEvent()}catch(i){this.$emit("error",{key:i.message,options:l(l({},this.options.options),{},{isMiniPorgram:this.isMini,canvasWidth:this.width,canvasHeight:this.height,devicePixelRatio:this.ratio})})}}},dispatchEvent:function(i){this.options.options.disableInteract||!this.view||(this.event||this.initEvent(),this.event.handleEvent(i))},placeShine:function(i,t,e){this.shinePos={x:i,y:t,color:e}},setDisableScroll:function(i){this.disableScroll=i},cancelEvent:function(){this.event&&this.event.cancleAll()},initEvent:function(){var i=this,t=this.options.options;this.event||(this.event=new a.a(this.elem,l(l({},this.options.options),{},{isMiniPorgram:this.isMini}),{onTap:function(e){if("fmins"!==t.type&&!t.isHistoryMins){var n=e.changedTouches[0];if(/portrait/.test(t.layout)||t.isWzqMiniProgram&&!t.hideIndicator){if(i.view.isTapButtonRegion(n))return e.preventDefault&&e.preventDefault(),i.$emit("onPopup",1),!0;if(i.view.isTapIndicatorRegion(n)){var o=i.view.switchIndicator();return i.$emit("onChange",o),!0}}if(i.view.isTapTipRegion(n))return i.$emit("onTipTap","iopv"),!0}i.$emit("onTap",e)},onCrossLineTap:function(t){var e=t.changedTouches[0];if(i.view.isTapTradeBarRegion(e))return i.$emit("onBarTap","trade",i.view.tradeBarData),!0},onDoubleTap:function(t){i.$emit("onDoubleTap",t)},onTouchMove:function(t){i.view&&(i.setDisableScroll(i.isMini),i.view.showCrossLine(t,(function(t){i.$emit("onTouchMove",l({},t))})))},onTouchCancle:function(){i.isMini&&"mins-landscape"!=i.options.options.layout&&i.setDisableScroll(!1),i.view&&(i.view.draw(),i.$emit("onTouchCancle"))}}))},getPointPosition:function(i,t){return this.view.getPointPosition(i,t)},updateTradeData:function(i){this.view&&this.view.updateTradeData(i)},clearTradeData:function(){this.view&&this.view.clearTradeData()},repaint:function(i){if(!this.event||!this.event.isCrossLine){var t={isTrading:this.options.isTrading,isAuctionTime:this.options.isAuctionTime,data:this.options.data,auctionData:this.options.auctionData};this.view&&this.view.draw(l(l({},t),i))}}}},f=(e("d374"),e("2877")),v=Object(f.a)(u,(function(){this.$createElement;this._self._c}),[],!1,null,null,null);t.default=v.exports},8935:function(i,t,e){},d374:function(i,t,e){var n=e("8935");e.n(n).a}}]),(global.webpackJsonp=global.webpackJsonp||[]).push(["/pages/quote/stockfe-kline/src/mins-create-component",{"/pages/quote/stockfe-kline/src/mins-create-component":function(i,t,e){e("543d").createComponent(e("5c0c"))}},[["/pages/quote/stockfe-kline/src/mins-create-component"]]]);
+},{isPage:false,isComponent:true,currentFile:'pages/quote/stockfe-kline/src/mins.js'});require("pages/quote/stockfe-kline/src/mins.js");

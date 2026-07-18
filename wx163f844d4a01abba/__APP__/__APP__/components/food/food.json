@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"navigationBar":"/components/navigationBar/index","van-popup":"/vant-weapp/dist/popup/index","van-tag":"/vant-weapp/dist/tag/index","van-icon":"/vant-weapp/dist/icon/index","van-overlay":"/vant-weapp/dist/overlay/index","van-dialog":"/vant-weapp/dist/dialog/index","posters":"/components/posters/posters"}}

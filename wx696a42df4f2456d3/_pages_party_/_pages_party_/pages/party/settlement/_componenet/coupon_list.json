@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"packing-or-tableware-modal":"../../../../components/packingOrTablewareModal/index","settlement-entrance-item":"../../../../components/settlement_entrance_item/index","mode-item":"./mode_item/index","dinetakemodal":"../../../../subPackageComponent/DineTakeComponents/DineTakeModal/index"},"componentPlaceholder":{"dinetakemodal":"view"}}

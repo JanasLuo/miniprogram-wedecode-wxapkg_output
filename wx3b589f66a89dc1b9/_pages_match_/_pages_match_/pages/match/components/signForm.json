@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"mescroll-uni":"/uni_modules/mescroll-uni/components/mescroll-uni/mescroll-uni","team-tabs":"/pages/match/components/teamTabs","round-swiper":"/pages/match/components/roundswiper","match-battle":"/pages/match/components/over","round-number":"/pages/match/components/roundNumber","round-form":"/pages/match/components/roundForm"}}

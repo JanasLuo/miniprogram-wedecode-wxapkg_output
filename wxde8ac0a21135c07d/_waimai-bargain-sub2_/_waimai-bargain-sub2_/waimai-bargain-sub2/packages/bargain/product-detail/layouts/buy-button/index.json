@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"buyButton":"../../modules/buy-button/index","cannotSingleBuyActionSheet":"../../modules/cannot-single-buy-action-sheet/index","button-notification":"../button-notification/index","avaliable-sale-time-pop":"../../components/AvaliableSaleTime/index"}}

@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"cart-base-dialog":"../CartBaseDialog/index","cart-dialog-top-title":"../CartDialogTopTitle/index","multi-link":"./components/MultiLink/index","dialog-buy-now":"../MultiSpecAttrsDialog/components/DialogBuyNow/index"},"renderer":"skyline"}

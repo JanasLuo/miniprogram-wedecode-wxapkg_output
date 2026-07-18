@@ -1,0 +1,82 @@
+$gwx7_XC_92=function(_,_v,_n,_p,_s,_wp,_wl,$gwn,$gwl,$gwh,wh,$gstack,$gwrt,gra,grb,TestTest,wfor,_ca,_da,_r,_rz,_o,_oz,_1,_1z,_2,_2z,_m,_mz,nv_getDate,nv_getRegExp,nv_console,nv_parseInt,nv_parseFloat,nv_isNaN,nv_isFinite,nv_decodeURI,nv_decodeURIComponent,nv_encodeURI,nv_encodeURIComponent,$gdc,nv_JSON,_af,_gv,_ai,_grp,_gd,_gapi,$ixc,_ic,_w,_ev,_tsd){return function(path,global){
+if(typeof global==='undefined'){if (typeof __GWX_GLOBAL__==='undefined')global={};else global=__GWX_GLOBAL__;}if(typeof __WXML_GLOBAL__ === 'undefined') {__WXML_GLOBAL__={};
+}__WXML_GLOBAL__.modules = __WXML_GLOBAL__.modules || {};
+var e_={}
+if(typeof(global.entrys)==='undefined')global.entrys={};e_=global.entrys;
+var d_={}
+if(typeof(global.defines)==='undefined')global.defines={};d_=global.defines;
+var f_={}
+if(typeof(global.modules)==='undefined')global.modules={};f_=global.modules || {};
+var p_={}
+__WXML_GLOBAL__.ops_cached = __WXML_GLOBAL__.ops_cached || {}
+__WXML_GLOBAL__.ops_set = __WXML_GLOBAL__.ops_set || {};
+__WXML_GLOBAL__.ops_init = __WXML_GLOBAL__.ops_init || {};
+var z=__WXML_GLOBAL__.ops_set.$gwx7_XC_92 || [];
+function gz$gwx7_XC_92_1(){
+if( __WXML_GLOBAL__.ops_cached.$gwx7_XC_92_1)return __WXML_GLOBAL__.ops_cached.$gwx7_XC_92_1
+__WXML_GLOBAL__.ops_cached.$gwx7_XC_92_1=[];
+(function(z){var a=11;function Z(ops){z.push(ops)}
+Z([3,'national-debt-container _div'])
+Z([3,'__l'])
+Z([3,'__e'])
+Z(z[2])
+Z([[4],[[5],[[5],[[4],[[5],[[5],[1,'^getHightlightPercent']],[[4],[[5],[[4],[[5],[1,'getHightlightPercent']]]]]]]],[[4],[[5],[[5],[1,'^subscribe']],[[4],[[5],[[4],[[5],[1,'handleSubscribe']]]]]]]]])
+Z([[6],[[7],[3,'$root']],[3,'m0']])
+Z([3,'02136f74-1'])
+Z([[7],[3,'loaded']])
+Z(z[1])
+Z(z[2])
+Z(z[2])
+Z(z[2])
+Z([[4],[[5],[[5],[[5],[[4],[[5],[[5],[1,'^onClickTrade']],[[4],[[5],[[4],[[5],[1,'onClickTrade']]]]]]]],[[4],[[5],[[5],[1,'^onClickAccount']],[[4],[[5],[[4],[[5],[1,'onClickAccount']]]]]]]],[[4],[[5],[[5],[1,'^goToStockDetail']],[[4],[[5],[[4],[[5],[1,'goToStockDetail']]]]]]]]])
+Z([[7],[3,'isAccountOpen']])
+Z([[7],[3,'market']])
+Z([[7],[3,'mData']])
+Z([[7],[3,'userInfo']])
+Z([3,'02136f74-2'])
+Z(z[1])
+Z([3,'02136f74-3'])
+})(__WXML_GLOBAL__.ops_cached.$gwx7_XC_92_1);return __WXML_GLOBAL__.ops_cached.$gwx7_XC_92_1
+}
+__WXML_GLOBAL__.ops_set.$gwx7_XC_92=z;
+__WXML_GLOBAL__.ops_init.$gwx7_XC_92=true;
+var x=['./pages/market/stock-national-debt/nationalDebtIndex.wxml'];d_[x[0]]={}
+var m0=function(e,s,r,gg){
+var z=gz$gwx7_XC_92_1()
+var l7U=_n('view')
+_rz(z,l7U,'class',0,e,s,gg)
+var t9U=_mz(z,'header-view',['bind:__l',1,'bind:getHightlightPercent',1,'bind:subscribe',2,'data-event-opts',3,'oneYearPercent',4,'vueId',5],[],e,s,gg)
+_(l7U,t9U)
+var a8U=_v()
+_(l7U,a8U)
+if(_oz(z,7,e,s,gg)){a8U.wxVkey=1
+var e0U=_mz(z,'list-content',['bind:__l',8,'bind:goToStockDetail',1,'bind:onClickAccount',2,'bind:onClickTrade',3,'data-event-opts',4,'isAccountOpen',5,'market',6,'stockData',7,'userInfo',8,'vueId',9],[],e,s,gg)
+_(a8U,e0U)
+}
+var bAV=_mz(z,'footer-view',['bind:__l',18,'vueId',1],[],e,s,gg)
+_(l7U,bAV)
+a8U.wxXCkey=1
+a8U.wxXCkey=3
+_(r,l7U)
+return r
+}
+e_[x[0]]={f:m0,j:[],i:[],ti:[],ic:[]}
+if(path&&e_[path]){
+return function(env,dd,global){$gwxc=0;var root={"tag":"wx-page"};root.children=[]
+;g="$gwx7_XC_92";var main=e_[path].f
+if (typeof global==="undefined")global={};global.f=$gdc(f_[path],"",1);
+try{
+main(env,{},root,global);
+_tsd(root)
+}catch(err){
+console.log(err)
+}
+;g="";
+return root;
+}
+}
+}
+}(__g.a,__g.b,__g.c,__g.d,__g.e,__g.f,__g.g,__g.h,__g.i,__g.j,__g.k,__g.l,__g.m,__g.n,__g.o,__g.p,__g.q,__g.r,__g.s,__g.t,__g.u,__g.v,__g.w,__g.x,__g.y,__g.z,__g.A,__g.B,__g.C,__g.D,__g.E,__g.F,__g.G,__g.H,__g.I,__g.J,__g.K,__g.L,__g.M,__g.N,__g.O,__g.P,__g.Q,__g.R,__g.S,__g.T,__g.U,__g.V,__g.W,__g.X,__g.Y,__g.Z,__g.aa);if(__vd_version_info__.delayedGwx||false)$gwx7_XC_92();	if (__vd_version_info__.delayedGwx) __wxAppCode__['pages/market/stock-national-debt/nationalDebtIndex.wxml'] = [$gwx7_XC_92, './pages/market/stock-national-debt/nationalDebtIndex.wxml'];else __wxAppCode__['pages/market/stock-national-debt/nationalDebtIndex.wxml'] = $gwx7_XC_92( './pages/market/stock-national-debt/nationalDebtIndex.wxml' );
+	;__wxRoute = "pages/market/stock-national-debt/nationalDebtIndex";__wxRouteBegin = true;__wxAppCurrentFile__="pages/market/stock-national-debt/nationalDebtIndex.js";define("pages/market/stock-national-debt/nationalDebtIndex.js",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){
+"use strict";var t,e=require("../../../@babel/runtime/helpers/regeneratorRuntime");require("common/vendor.js"),t=function(t,e,n){return new Promise((function(i,a){var o=function(t){try{c(n.next(t))}catch(t){a(t)}},r=function(t){try{c(n.throw(t))}catch(t){a(t)}},c=function(t){return t.done?i(t.value):Promise.resolve(t.value).then(o,r)};c((n=n.apply(t,e)).next())}))},(global.webpackJsonp=global.webpackJsonp||[]).push([["/pages/market/stock-national-debt/nationalDebtIndex"],{"5aea":function(t,e,n){n.r(e);var i=n("a34a"),a=n.n(i),o=n("991c"),r=n("57fb"),c=n("1bd3");function s(t,e,n,i,a,o,r){try{var c=t[o](r),s=c.value}catch(t){return void n(t)}c.done?e(s):Promise.resolve(s).then(i,a)}function h(t){return function(){var e=this,n=arguments;return new Promise((function(i,a){var o=t.apply(e,n);function r(t){s(o,i,a,r,c,"next",t)}function c(t){s(o,i,a,r,c,"throw",t)}r(void 0)}))}}var d={components:{HeaderView:function(){Promise.all([n.e("/pages/market/stock-national-debt/common/vendor"),n.e("common/vendor"),n.e("/pages/market/stock-national-debt/components/HeaderView")]).then(function(){return resolve(n("a389"))}.bind(null,n)).catch(n.oe)},ListContent:function(){n.e("/pages/market/stock-national-debt/components/ListContent").then(function(){return resolve(n("902a"))}.bind(null,n)).catch(n.oe)},FooterView:function(){n.e("/pages/market/stock-national-debt/components/FooterView").then(function(){return resolve(n("53e7"))}.bind(null,n)).catch(n.oe)}},inject:["hqBridge"],props:{userInfo:{type:Object,default:function(){return{}}},hasBind:{type:Object,default:function(){return{}}},market:{type:String,default:""}},data:function(){return{loaded:!1,showFollowGuide:!1,stockName:"",scode:"",mData:{data:{sz:[],sh:[]},highLight:{zxj:0}},tfChannel:""}},computed:{isAccountOpen:function(){return"wzq_light"===this.hqBridge.ENV?this.userInfo&&this.userInfo.userstate&&("0"===this.userInfo.userstate||"3"===this.userInfo.userstate):"mp"===this.hqBridge.ENV&&this.hasBind.value},dataListForShare:function(){var t,e,n;return null===(t=this.mData)||void 0===t||null===(e=t.data)||void 0===e||null===(n=e.sh)||void 0===n?void 0:n.slice(0,3).map((function(t){return{zxj:"".concat(t.zxj,"%"),name:"沪市".concat(t.term,"天期")}}))}},created:function(){this.loadData(),this.deliveryBind()},activated:function(){this.init()},mounted:function(){this.init()},deactivated:function(){this.clear(),this.hqBridge.report("hq.nationaldebtbuy.page_index_hide")},beforeDestroy:function(){this.clear()},onPullDownRefresh:function(){this.loadData(!0),this.hqBridge.report("hq.nationaldebtbuy.page_index_refresh")},onPageScroll:function(t){var e=this;this.$nextTick((function(){e.isReported||t.scrollTop>200&&(e.isReported=!0,e.hqBridge.report("hq.nationaldebtbuy.teach_more_brow"))}))},methods:{init:function(){var t=this;"mp"!==this.hqBridge.ENV&&"chances"===this.$route.query.tf_channel&&(this.tfChannel="chances"),this.hqBridge.report("hq.nationaldebtbuy".concat(this.tfChannel?"_".concat(this.tfChannel):"",".page_index_brow")),this.intervalTimer&&clearInterval(this.intervalTimer),this.intervalTimer=setInterval((function(){t.loadData()}),5e3),this.isAccountOpen||this.hqBridge.report("hq.nationaldebtbuy".concat(this.tfChannel?"_".concat(this.tfChannel):"",".page_account_btn_brow"),{fchannel_id_fm_i:"I9K00p000b129"})},clear:function(){this.intervalTimer&&clearInterval(this.intervalTimer)},getRencentYearPercent:function(){return this.mData&&this.mData.highLight?this.mData.highLight.zxj:0},handleSubscribe:function(t){var e=this;if("mp"!==this.hqBridge.ENV){var n="";(n=t.hasSubscribed?"订阅成功！":"取消成功！")&&setTimeout((function(){e.hqBridge.toast(n)}),300)}else this.$emit("subscribe",t)},loadData:function(t){var e=this;Object(c.a)().then((function(n){0==+n.code&&(e.mData=n.data,e.loaded=!0),t&&wx.stopPullDownRefresh()})).catch((function(t){e.errInfo=t,e.requestError()}))},onClickTrade:function(t){"mp"===this.hqBridge.ENV?this.$emit("onClickTrade",t):"wzq_light"===this.hqBridge.ENV&&this.gotoTradeWzqPage(t)},gotoTradeWzqPage:function(t){var e=this;this.isAccountOpen?setTimeout((function(){var n=0;"sh"===t.market&&(n=1);var i=r.g.splitSymbol(t.code).scode;e.hqBridge.routeTo({name:"TradeDebt",query:{market:n,code:i}})}),1e3):this.goToTrade()},goToTrade:function(){var t=this;return h(a.a.mark((function e(){var n,i;return a.a.wrap((function(e){for(;;)switch(e.prev=e.next){case 0:n="AssetIndex",i={stat_data:""},t.isAccountOpen||(n="ApplyIndex",i.broker="10100","chances"===t.tfChannel&&(i.broker="10800",i.tf_channel=t.tfChannel),t.$toast("您还没有开通股票账户，请先开通后再申购")),setTimeout((function(){t.hqBridge.routeTo({name:n,query:i})}),1e3);case 4:case"end":return e.stop()}}),e)})))()},onClickAccount:function(){"mp"===this.hqBridge.ENV?this.$emit("onClickAccount"):"wzq_light"===this.hqBridge.ENV&&(this.goToTrade(),this.hqBridge.report("hq.nationaldebtbuy".concat(this.tfChannel?"_".concat(this.tfChannel):"",".open_account_click"),{fchannel_id_fm_i:"I9K00p000b129"}))},goToStockDetail:function(t){var e=r.g.splitSymbol(t.code),n=e.market,i=e.scode;"mp"===this.hqBridge.ENV?this.hqBridge.routeTo({path:"/pages/quote/quote",query:{market:n,scode:i}}):"wzq_light"===this.hqBridge.ENV&&this.hqBridge.routeTo({path:"/quote/detail",query:{market:n,scode:i}}),this.hqBridge.report("hq.nationaldebtbuy.list_item_click",{stockid:t.code})},getHightlightPercent:function(t){this.$emit("getHightlightPercent",t)},deliveryBind:function(){if("mp"!==this.hqBridge.ENV){var t=this.$route.query,e=void 0===t?{}:t;if("chances"===e.tf_channel){var n="".concat(location.origin,"/svr/activity/simple_activity/target_delivery_bind_stat?stat=").concat(e.stat_data||"","&delivery_name=gznhg");this.hqBridge.request(n)}}},padLeft:function(t){return"".concat(t).length<2?"0".concat(t):"".concat(t)},formateTime:function(t){if(!t)return"";var e=t.getFullYear(),n=this.padLeft(t.getMonth()+1),i=this.padLeft(t.getDate()),a=this.padLeft(t.getHours()),o=this.padLeft(t.getMinutes());return"".concat(e,"-").concat(n,"-").concat(i," ").concat(a,":").concat(o)},formateShareImgData:function(){var t=[{type:"image",url:"https://st.gtimg.com/design/a2919bd363e9a2e785f2c800f2c03277.png",width:480,height:384,x:0,y:0},{type:"text",text:this.formateTime(new Date),fontSize:22,color:"#262E40",fontWeight:"normal",textAlign:"left",x:236,y:45.5}];return this.dataListForShare&&this.dataListForShare.length&&this.dataListForShare.forEach((function(e,n){t.push({type:"text",text:e.name,fontSize:22.2,color:"#262E40",fontWeight:"normal",textAlign:"left",x:44,y:213+69*n+6},{type:"text",text:e.zxj,fontSize:22.2,color:"#E63535",fontWeight:"bold",textAlign:"right",x:436,y:213+69*n+6})})),t},handleShareAppMessage:function(){var t=this;return h(a.a.mark((function e(){var n;return a.a.wrap((function(e){for(;;)switch(e.prev=e.next){case 0:return n=t.formateShareImgData(),e.abrupt("return",new Promise((function(t){o.a.renderToImage(n).then((function(e){t({title:"一起轻松躺着赚钱！点击查看今日的国债理财机会",imageUrl:e})}))})));case 2:case"end":return e.stop()}}),e)})))()}}},l=n("2877"),u=Object(l.a)(d,(function(){var t=this,e=(t.$createElement,t._self._c,t.getRencentYearPercent());t.$mp.data=Object.assign({},{$root:{m0:e}})}),[],!1,null,null,null);e.default=u.exports},"934b":function(t,e,n){n.d(e,"b",(function(){return i})),n.d(e,"d",(function(){return a})),n.d(e,"c",(function(){return o})),n.d(e,"a",(function(){return r}));var i="ifzqgtimg/appstock/app/ReverseRepo/get",a="cgi-bin/usersetting.fcgi",o="cgi/cgi-bin/news/info/news",r="ifzqgtimg/appstock/fund/baseInfo/asset"},"991c":function(n,i,a){i.a={offscreenCanvas:null,getOffscreenCanvas:function(){if(!this.offscreenCanvas){this.offscreenCanvas=wx.createOffscreenCanvas({type:"2d",width:480,height:384});var t=this.offscreenCanvas.getContext("2d");t.canvas&&!t.canvas.toDataURL&&(t.canvas.toDataURL=this.offscreenCanvas.toDataURL)}return this.offscreenCanvas},renderToImage:function(){return t(this,arguments,(function(){var t=this,n=arguments.length>0&&void 0!==arguments[0]?arguments[0]:[];return e().mark((function i(){var a,o,r,c,s,h;return e().wrap((function(i){for(;;)switch(i.prev=i.next){case 0:a=t.getOffscreenCanvas(),(o=a.getContext("2d")).clearRect(0,0,480,384),i.t0=e().keys(n);case 3:if((i.t1=i.t0()).done){i.next=14;break}if(r=i.t1.value,c=n[r]||{},"image"!==(s=c.type)){i.next=11;break}return i.next=9,t.drawImage(o,a,c);case 9:i.next=12;break;case 11:"text"===s?t.drawText(o,c):"bar"===s?t.drawBar(o,c):"radiusRect"===s?t.drawRadiusRect(o,c):"circle"===s&&t.drawCircle(o,c);case 12:i.next=3;break;case 14:return i.next=16,t.canvasToTempFilePath(a);case 16:return h=i.sent,i.abrupt("return",(o.clearRect(0,0,480,384),a=null,o=null,h.tempFilePath));case 18:case"end":return i.stop()}}),i)}))()}))},drawText:function(t){var e=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{},n=e.text,i=void 0===n?"":n,a=e.fontSize,o=void 0===a?30:a,r=e.color,c=void 0===r?"#e63535":r,s=e.fontWeight,h=void 0===s?"bold":s,d=e.textAlign,l=void 0===d?"left":d,u=e.x,f=void 0===u?0:u,g=e.y,v=void 0===g?0:g,p=e.textBaseline,m=void 0===p?"top":p;t.font="".concat(h," ").concat(o,"px stockFont"),t.textAlign=l,t.fillStyle=c,t.textBaseline=m,t.fillText(i,f,v)},drawBar:function(t){var e=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{},n=e.color,i=void 0===n?"":n,a=e.x,o=void 0===a?0:a,r=e.y,c=void 0===r?0:r,s=e.width,h=void 0===s?0:s,d=e.height,l=void 0===d?0:d;t.fillStyle=i,t.fillRect(o,c,h,l)},drawRadiusRect:function(t){var e=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{},n=e.color,i=void 0===n?"":n,a=e.x,o=void 0===a?0:a,r=e.y,c=void 0===r?0:r,s=e.width,h=void 0===s?0:s,d=e.height,l=void 0===d?0:d,u=e.borderTopLeftRadius,f=void 0===u?0:u,g=e.borderTopRightRadius,v=void 0===g?0:g,p=e.borderBottomRightRadius,m=void 0===p?0:p,b=e.borderBottomLeftRadius,x=void 0===b?0:b,w=e.strokeStyle,y=void 0===w?"":w,q=e.lineWidth,k=void 0===q?0:q;t.save(),t.translate(o,c),t.beginPath(0),t.arc(h-m,l-m,m,0,Math.PI/2),t.lineTo(x,l),t.arc(x,l-x,x,Math.PI/2,Math.PI),t.lineTo(0,x),t.arc(f,f,f,Math.PI,3*Math.PI/2),t.lineTo(h-v,0),t.arc(h-v,v,v,3*Math.PI/2,2*Math.PI),t.lineTo(h,l-v),t.closePath(),t.lineWidth=k,i&&(t.fillStyle=i,t.fill()),y&&(t.strokeStyle=y,t.stroke()),t.restore()},drawCircle:function(t){var e=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{},n=e.color,i=void 0===n?"":n,a=e.x,o=void 0===a?0:a,r=e.y,c=void 0===r?0:r,s=e.roundRadius,h=void 0===s?0:s,d=e.start,l=void 0===d?0:d,u=e.end,f=void 0===u?0:u,g=e.lineWidth,v=void 0===g?0:g;t.save(),t.strokeStyle=i,t.beginPath(),t.arc(o,c,h,l,f),t.lineWidth=v,t.stroke(),t.restore()},drawImage:function(t,e){var n=arguments.length>2&&void 0!==arguments[2]?arguments[2]:{},i=n.url,a=n.x,o=n.y,r=n.width,c=void 0===r?e.width:r,s=n.height,h=void 0===s?e.height:s,d=n.time,l=void 0===d||d;return new Promise((function(n,r){var s=e.createImage();s.onload=function(){t.drawImage(s,a,o,c,h),t.restore(),n(),s=null},s.onerror=function(t){r(t),s=null},s.src=l?"".concat(i,"?time=").concat(Date.now()):i}))},canvasToTempFilePath:function(t){var e=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{};return new Promise((function(n,i){wx.canvasToTempFilePath({canvas:t,width:e.canvasWidth||480,height:e.canvasHeight||384,destWidth:e.canvasWidth||480,destHeight:e.canvasHeight||384,fileType:e.fileType||"png",quality:e.quality||1,success:n,fail:i})}))},shortString:function(t,e){return t.length>e?"".concat(t.slice(0,e),"..."):t}}}}]),(global.webpackJsonp=global.webpackJsonp||[]).push(["/pages/market/stock-national-debt/nationalDebtIndex-create-component",{"/pages/market/stock-national-debt/nationalDebtIndex-create-component":function(t,e,n){n("543d").createComponent(n("5aea"))}},[["/pages/market/stock-national-debt/nationalDebtIndex-create-component"]]]);
+},{isPage:false,isComponent:true,currentFile:'pages/market/stock-national-debt/nationalDebtIndex.js'});require("pages/market/stock-national-debt/nationalDebtIndex.js");

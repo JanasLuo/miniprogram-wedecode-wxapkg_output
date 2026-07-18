@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"navigationBar":"/components/navigationBar/index","bookingRule":"/components/bookingRule/bookingRule","roomCoupon":"/components/roomCoupon/roomCoupon","van-icon":"/vant-weapp/dist/icon/index"}}

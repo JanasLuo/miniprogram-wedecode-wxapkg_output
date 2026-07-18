@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"loading":"../loading/index","dialog":"../dialog/index","toast":"../toast/toast","tabbar":"../tabbar/tabbar","nav-bar":"../nav-bar/nav-bar"}}

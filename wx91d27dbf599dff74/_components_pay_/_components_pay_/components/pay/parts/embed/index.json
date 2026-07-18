@@ -1,0 +1,1 @@
+{"styleIsolation":"shared","usingComponents":{"freebie":"../../../../pages/components/freebie/pages/index/index","custom-wrapper":"../../custom-wrapper","comp":"../../comp"},"componentPlaceholder":{"freebie":"view"},"__warning__":"invalid page.json [\"styleIsolation\"]、page.json [\"componentPlaceholder\"]"}

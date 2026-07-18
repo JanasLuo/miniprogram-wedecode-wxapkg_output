@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 60.1 (88133) - https://sketch.com -->
+    <title>箭头</title>
+    <desc>Created with Sketch.</desc>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="审核状态" transform="translate(-325.000000, -398.000000)">
+            <g id="编组备份" transform="translate(15.000000, 385.000000)">
+                <g id="箭头" transform="translate(320.000000, 23.000000) scale(1, -1) translate(-320.000000, -23.000000) translate(310.000000, 13.000000)">
+                    <circle id="椭圆形" stroke="#E3E5E7" fill="#FFFFFF" cx="10" cy="10" r="9"></circle>
+                    <path d="M12.000046,14.8100334 L7.17465137,10.4685525 C7.06295538,10.3448026 7,10.1763693 7,10.0002694 C7,9.82408614 7.06295538,9.65566955 7.17465137,9.53190294 L12.000046,5.19010537 C12.230813,4.93457215 12.6027018,4.93678882 12.8305098,5.19590537 C13.0584815,5.45463858 13.0562065,5.87123839 12.8253354,6.12677161 L8.42306817,10.0002694 L12.8253354,13.8733838 C13.0562065,14.1289171 13.0584815,14.5455169 12.8305098,14.8042334 C12.7156765,14.9347667 12.5642505,15 12.4127205,15 C12.2636289,15 12.114463,14.93665 12.000046,14.8100334 Z" id="Fill-1复制备份" fill="#202122" transform="translate(10.000000, 10.000000) scale(1, -1) rotate(-90.000000) translate(-10.000000, -10.000000) "></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

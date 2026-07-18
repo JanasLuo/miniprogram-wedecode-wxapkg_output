@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"animated-view":"../../../../components/display/animated_view","net-work-error":"./network_error","adapter-xr-empty":"../../../../components/common/adapterXrBtn","adder-subtracter":"../display/adder_subtracter"}}

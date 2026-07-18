@@ -1,0 +1,14 @@
+<svg width="1233" height="1024" xmlns="http://www.w3.org/2000/svg" class="icon">
+ <defs>
+  <style type="text/css"/>
+ </defs>
+ <g>
+  <title>background</title>
+  <rect fill="none" id="canvas_background" height="402" width="582" y="-1" x="-1"/>
+ </g>
+ <g>
+  <title>Layer 1</title>
+  <path stroke="null" id="svg_1" fill="#07c160" d="m0,0l1233.421711,1025.062095l0,-602.816071l-508.030195,-422.246023l-725.391516,0z"/>
+  <text style="cursor: move;" font-style="normal" font-weight="bold" transform="rotate(39 785.7578124999998,372.07812500000006) " xml:space="preserve" text-anchor="start" font-family="Arvo, sans-serif" font-size="200" id="svg_3" y="444" x="385.769272" stroke-opacity="null" stroke-width="0" stroke="null" fill="#ffffff">领取成功</text>
+ </g>
+</svg>

@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"normalInfo":"../bubbleItem/NormalInfo/index","textMessage":"../bubbleItem/TextMessage/index","voiceMessage":"../bubbleItem/VoiceMessage/index","imageMessage":"../bubbleItem/ImageMessage/index","wm-im-rich-text":"../wm-im-rich-text/index","custom-message-container":"../custom-message-container/index"}}

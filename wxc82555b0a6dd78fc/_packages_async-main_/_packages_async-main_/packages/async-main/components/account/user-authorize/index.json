@@ -1,0 +1,1 @@
+{"component":true,"usingComponents":{"a":"./auth-modules/common/mobile-and-platform/index","b":"./auth-modules/yz-user-info/index","c":"../protocol/index","d":"./custom-protocol/index","e":"../wx-login/index","f":"../wx-login-button/index","g":"./auth-modules/common/auto-dialog/index","h":"../../../@vant/weapp/dist/button/index","_":"../../../../../components/_/index"}}
